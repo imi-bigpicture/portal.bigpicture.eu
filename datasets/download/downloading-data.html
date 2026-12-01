@@ -282,12 +282,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="install-the-sda-cli-tool" class="level3">
 <h3 class="anchored" data-anchor-id="install-the-sda-cli-tool">Install the sda-cli tool</h3>
-<p>Follow the guidelines in the <a href="https://github.com/NBISweden/sda-cli#installation">sda-cli repository</a> to install the latest version of the sda-cli tool. The following examples are tested in <strong><code>SDA-CLI v0.3.3</code></strong>.</p>
+<p>Follow the guidelines in the <a href="https://github.com/NBISweden/sda-cli#installation">sda-cli repository</a> to install the latest version of the sda-cli tool. The following examples are tested in <strong><code>SDA-CLI v0.3.5</code></strong>.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><p><code>sda-cli</code> can use two versions of the SDA download API: <code>v1</code> (the default) and <code>v2</code>.</p></li>
+<li><p>Choose one with the <code>--api-version</code> flag, available from <code>sda-cli</code> <strong>v0.3.4</strong>.</p></li>
+<li><p>The examples below use download <code>v2</code>.</p></li>
+<li><p>To use <code>v1</code> of download, set the URL to <code>https://download.bp.nbis.se</code>:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a> <span class="ex">./sda-cli</span> <span class="at">--config</span> <span class="op">&lt;</span>CONFIG<span class="op">&gt;</span> <span class="op">&lt;</span>CMD<span class="op">&gt;</span> --url https://download.bp.nbis.se</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div></li>
+</ul>
+</div>
+</div>
 </section>
 <section id="generate-the-public-and-secret-key" class="level3">
 <h3 class="anchored" data-anchor-id="generate-the-public-and-secret-key">Generate the public and secret key</h3>
 <p>The initial step involves creating a Crypt4GH key pair using the <code>sda-cli</code> tool:</p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> createKey <span class="op">&lt;</span>keypair_name<span class="op">&gt;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> createKey <span class="op">&lt;</span>keypair_name<span class="op">&gt;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <p>where <code>&lt;keypair_name&gt;</code> is the base name of the key files. The above command will create two key files named <code>keypair_name.pub.pem</code> and <code>keypair_name.sec.pem</code>. The public key (<code>pub</code>) will be used alongside with <code>sda-cli</code> and will be used by the system for encryption of the files before downloading, while the private one (<code>sec</code>) will be used by the requester for decrypting the files after downloading.</p>
 </section>
 </section>
@@ -297,10 +316,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="list-datasets-and-files" class="level3">
 <h3 class="anchored" data-anchor-id="list-datasets-and-files">List datasets and files</h3>
 <p>For listing the datasets that the user has access to, the user needs to run:</p>
-<div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf list <span class="at">--datasets</span> <span class="at">--url</span> https://download.bp.nbis.se <span class="er">(</span><span class="ex">--bytes</span><span class="kw">)</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf list <span class="at">--datasets</span> <span class="dt">\</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="at">--api-version</span> v2 <span class="dt">\</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">--url</span> https://download-v2.bp.nbis.se</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <p>For listing the files of a specific dataset, the user needs to run:</p>
-<div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf list <span class="at">--dataset</span> <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> --url https://download.bp.nbis.se <span class="er">(</span><span class="ex">--bytes</span><span class="kw">)</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<p>where <code>&lt;DatasetID&gt;</code> is the ID of the dataset for which the user wants to list the files. The <code>--bytes</code> flag is optional; when enabled, the file sizes will be shown in bytes instead of a human-readable format. The dataset ID can be found by running the previous command.</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf list <span class="dt">\</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="at">--dataset</span> <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">--api-version</span> v2 <span class="dt">\</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">--url</span> https://download-v2.bp.nbis.se</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>where <code>&lt;DatasetID&gt;</code> is the ID of the dataset for which the user wants to list the files. The dataset ID can be found by running the previous command.</p>
+<p>The optional flag <code>--bytes</code> lists the file sizes in bytes instead of a human-readable format:</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf list <span class="at">--datasets</span> <span class="dt">\</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="at">--api-version</span> v2 <span class="dt">\</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">--url</span> https://download-v2.bp.nbis.se <span class="dt">\</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">--bytes</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </section>
 </section>
 <section id="download-data" class="level2">
@@ -309,41 +338,74 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h3 class="anchored" data-anchor-id="download-files">Download file(s)</h3>
 <p>After having acquired access to the datasets, the configuration file and the <code>sda-cli</code> tool, the user can download the encrypted data. The user needs to provide the public key that was generated earlier, as well as the configuration file.</p>
 <p>To download the data:</p>
-<div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf download <span class="at">--pubkey</span> <span class="op">&lt;</span>public-key-file<span class="op">&gt;</span> --dataset-id <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> --url https://download.bp.nbis.se <span class="at">--outdir</span> <span class="op">&lt;</span>/path/to/output/directory<span class="op">&gt;</span> <span class="op">&lt;</span>filepath_1_to_download<span class="op">&gt;</span> <span class="op">&lt;</span>filepath_2_to_download<span class="op">&gt;</span> ...</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf download <span class="dt">\</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    <span class="at">--pubkey</span> <span class="op">&lt;</span>public-key-file<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">--dataset-id</span> <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">--api-version</span> v2 <span class="dt">\</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">--url</span> https://download-v2.bp.nbis.se <span class="dt">\</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">--outdir</span> <span class="op">&lt;</span>/path/to/output/directory<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>    <span class="op">&lt;</span>filepath_1_to_download<span class="op">&gt;</span> <span class="op">&lt;</span>filepath_2_to_download<span class="op">&gt;</span> ...</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <p>where:</p>
 <ul>
 <li><code>&lt;public-key-file&gt;</code> is the public key file that was generated earlier (<code>&lt;keypair_name&gt;.pub.pem</code>)</li>
 <li><code>&lt;DatasetID&gt;</code> is the ID of the dataset for which the user wants to download the files</li>
 <li><code>&lt;/path/to/output/directory&gt;</code> is the path to the directory where the files will be downloaded</li>
 <li><code>&lt;filepath_*_to_download&gt;</code> are the file paths of the files which can be found by listing the files of the dataset as described above</li>
+<li><code>--api-version</code> sets the SDA download service’s version (<code>v1</code> or <code>v2</code>)</li>
 </ul>
 </section>
 <section id="download-multiple-files-from-a-list" class="level3">
 <h3 class="anchored" data-anchor-id="download-multiple-files-from-a-list">Download multiple files from a list</h3>
-<p>For bulk downloads, you can provide a list of file paths in a text file (e.g., filepaths.txt) instead of listing them individually.</p>
-<div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf download <span class="at">--pubkey</span> <span class="op">&lt;</span>public-key-file<span class="op">&gt;</span> --dataset-id <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> --url https://download.bp.nbis.se <span class="at">--outdir</span> <span class="op">&lt;</span>/path/to/output/directory<span class="op">&gt;</span> --from-file filepaths.txt</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>For bulk downloads, you can provide a list of file paths in a text file (e.g., <code>filepaths.txt</code>) instead of listing them individually.</p>
+<div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf download <span class="dt">\</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>    <span class="at">--pubkey</span> <span class="op">&lt;</span>public-key-file<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">--dataset-id</span> <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">--api-version</span> v2 <span class="dt">\</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">--url</span> https://download-v2.bp.nbis.se <span class="dt">\</span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">--outdir</span> <span class="op">&lt;</span>/path/to/output/directory<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">--from-file</span> filepaths.txt</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <p><strong>Note:</strong> The <code>filepaths.txt</code> should contain one relative file path per line.</p>
 </section>
 <section id="download-all-files-of-a-dataset" class="level3">
 <h3 class="anchored" data-anchor-id="download-all-files-of-a-dataset">Download all files of a dataset</h3>
 <p>To download all files associated with a specific dataset, use the <code>--dataset</code> flag.</p>
-<div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf download <span class="at">--pubkey</span> <span class="op">&lt;</span>public-key-file<span class="op">&gt;</span> --dataset-id <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> --url https://download.bp.nbis.se <span class="at">--outdir</span> <span class="op">&lt;</span>/path/to/output/directory<span class="op">&gt;</span> --dataset</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf download <span class="dt">\</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    <span class="at">--pubkey</span> <span class="op">&lt;</span>public-key-file<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">--dataset-id</span> <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">--api-version</span> v2 <span class="dt">\</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">--url</span> https://download-v2.bp.nbis.se <span class="dt">\</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">--outdir</span> <span class="op">&lt;</span>/path/to/output/directory<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">--dataset</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </section>
 <section id="skip-existing-files" class="level3">
 <h3 class="anchored" data-anchor-id="skip-existing-files">Skip existing files</h3>
-<p>Use the <code>--continue</code> flag to skip files already present in the output directory. This is ideal for resuming interrupted downloads or updating large datasets.</p>
+<p>Use the <code>--ignore-existing</code> (previously called <code>--continue</code> in versions &lt; <strong><code>v0.3.4</code></strong>) flag to skip files already present in the output directory. This is ideal for resuming interrupted downloads or updating large datasets.</p>
 <p><strong>Note:</strong> This flag skips completed files only; partially downloaded files will be overwritten from the beginning rather than resumed from the break point.</p>
-<div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Example 1: Resuming from a list of specific file paths</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf download <span class="at">--pubkey</span> <span class="op">&lt;</span>public-key-file<span class="op">&gt;</span> --dataset-id <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> --url https://download.bp.nbis.se <span class="at">--outdir</span> <span class="op">&lt;</span>/path/to/output/directory<span class="op">&gt;</span> --from-file filepaths.txt <span class="at">--continue</span></span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Example 2: Resuming an entire dataset download</span></span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf download <span class="at">--pubkey</span> <span class="op">&lt;</span>public-key-file<span class="op">&gt;</span> --dataset-id <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> --url https://download.bp.nbis.se <span class="at">--outdir</span> <span class="op">&lt;</span>/path/to/output/directory<span class="op">&gt;</span> --dataset <span class="at">--continue</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Example 1: Resuming from a list of specific file paths</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf download <span class="dt">\</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">--pubkey</span> <span class="op">&lt;</span>public-key-file<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">--dataset-id</span> <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">--api-version</span> v2 <span class="dt">\</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">--url</span> https://download-v2.bp.nbis.se <span class="dt">\</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">--outdir</span> <span class="op">&lt;</span>/path/to/output/directory<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">--from-file</span> filepaths.txt <span class="dt">\</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">--ignore-existing</span></span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Example 2: Resuming an entire dataset download</span></span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> <span class="at">--config</span> s3cmd-download.conf download <span class="dt">\</span></span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">--pubkey</span> <span class="op">&lt;</span>public-key-file<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">--dataset-id</span> <span class="op">&lt;</span>DatasetID<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>    <span class="at">--api-version</span> v2 <span class="dt">\</span></span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">--url</span> https://download-v2.bp.nbis.se <span class="dt">\</span></span>
+<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">--outdir</span> <span class="op">&lt;</span>/path/to/output/directory<span class="op">&gt;</span> <span class="dt">\</span></span>
+<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a>    <span class="at">--dataset</span> <span class="dt">\</span></span>
+<span id="cb9-19"><a href="#cb9-19" aria-hidden="true" tabindex="-1"></a>    <span class="at">--ignore-existing</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </section>
 </section>
 <section id="decrypt-the-data" class="level2">
 <h2 class="anchored" data-anchor-id="decrypt-the-data">Decrypt the data</h2>
 <p>After downloading the encrypted data, the user can decrypt the files using the private key that was generated earlier by running:</p>
-<div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> decrypt <span class="at">--key</span> <span class="op">&lt;</span>keypair_name<span class="op">&gt;</span>.sec.pem <span class="op">&lt;</span>/path/to/encrypted/file<span class="op">&gt;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode" id="cb10"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./sda-cli</span> decrypt <span class="at">--key</span> <span class="op">&lt;</span>keypair_name<span class="op">&gt;</span>.sec.pem <span class="op">&lt;</span>/path/to/encrypted/file<span class="op">&gt;</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <p>where <code>&lt;/path/to/encrypted/file&gt;</code> is the path to the encrypted file that the user wants to decrypt and <code>&lt;keypair_name&gt;.sec.pem</code> is the private key file that was generated earlier.</p>
 </section>
 <section id="report-new-problems" class="level2">
