@@ -1,3 +1,6 @@
 email:
     bpops: bp-ops@nbis.se
     helpdesk: servicedesk@bigpicture.eu
+url:
+    # LS AAI Registration Guide on the BigPicture SharePoint (to be moved to the portal, #94).
+    lsaai-guide: https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&file=LS%20AAI%20Registration%20Guide.docx&action=default
