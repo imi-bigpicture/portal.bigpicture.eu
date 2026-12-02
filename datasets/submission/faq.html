@@ -847,6 +847,12 @@ Re-run the command with <code>DATASET=&lt;project_dir&gt;/DATASET_&lt;alias&gt;<
 </summary>
 The <code>&lt;project_dir&gt;/DATASET_&lt;alias&gt;</code> value doesn’t match what’s under <code>PIPELINE_OUTBOX_DIR</code>. Confirm <code>&lt;project_dir&gt;</code> from the <code>make export-check</code> output in <a href="../../datasets/submission/bp-submission-pipeline/run-submission.html">Run a submission test</a>, then check the <code>DATASET_&lt;alias&gt;</code> subfolder actually exists inside it. See also <a href="../../datasets/submission/bp-submission-pipeline/upload.html">Upload to BigPicture</a>.
 </details>
+<details id="login-access-denied">
+<summary>
+The login portal says “Access denied”
+</summary>
+Your LS AAI account isn’t set up the way BigPicture needs. Common causes: you aren’t in your site’s Perun group, your LS AAI membership or (for staging) your test-environment registration has expired, or you logged in with a different identity provider than the one you registered with. The Troubleshooting section of the <a href="https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&amp;file=LS%20AAI%20Registration%20Guide.docx&amp;action=default">LS AAI Registration Guide</a> lists the causes and fixes. See <a href="../../datasets/submission/index.html#before-you-start">Before you start</a>.
+</details>
 <details>
 <summary>
 The login portal won’t give me credentials because MFA isn’t set up

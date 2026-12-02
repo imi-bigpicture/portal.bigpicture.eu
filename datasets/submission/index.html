@@ -529,19 +529,36 @@ ul.task-list li input[type="checkbox"] {
 <p>The manual describes metadata v3 (<code>3.0.0</code>). For what changed since v2, see the <a href="https://github.com/imi-bigpicture/bigpicture-metaflex/blob/v3.0.0/CHANGELOG.md">MetaFleX changelog</a> and the <a href="https://github.com/imi-bigpicture/bigpicture-metadata-interface/blob/v3.0.0/UPGRADING.md">bigpicture-metadata-interface upgrade notes</a>.</p>
 <section id="before-you-start" class="level2">
 <h2 class="anchored" data-anchor-id="before-you-start">Before you start</h2>
+<p>Arrange these before you start. Request access and configuration via the <a href="mailto:servicedesk@bigpicture.eu">servicedesk</a>.</p>
 <section id="access" class="level3">
-<h3 class="anchored" data-anchor-id="access">Access</h3>
-<p>All submission paths, except for the <code>metadata submission</code>, use private BigPicture GitHub repositories, and the <code>bp-submission-pipeline</code> also pulls private container images. Your GitHub account must be granted access to them before you start. Request it via the <a href="mailto:servicedesk@bigpicture.eu">servicedesk</a>.</p>
-<p>Without access, signing in with GitHub still succeeds, but cloning fails with “repository not found” or “access denied”, and links to the private repositories show a 404 page.</p>
+<h3 class="anchored" data-anchor-id="access">GitHub access</h3>
+<p>Paths 1, 2 and 4 (see below) use private BigPicture GitHub repositories, and Path 1 also pulls private container images. Your GitHub account must have access to <a href="https://github.com/imi-bigpicture">imi-bigpicture</a>. Email the <a href="mailto:servicedesk@bigpicture.eu">servicedesk</a> your GitHub username and ask to be added to the <code>imi-bigpicture</code> organisation.</p>
 </section>
-<section id="test-in-staging" class="level3">
-<h3 class="anchored" data-anchor-id="test-in-staging">Test in staging</h3>
-<p>BigPicture has two environments: staging for testing, and production for the archive. Submit a test dataset with a small number of slides to staging first. See <a href="../../datasets/submission/bp-submission-pipeline/run-submission.html#do-a-staging-run-first">Do a staging run first</a>.</p>
-<p>Staging is a test environment and is not set up for sensitive personal data. Use only data you may put in such an environment. If sensitive personal data ends up in staging by mistake, email <a href="mailto:bp-ops@nbis.se">bp-ops</a> so we can delete it.</p>
+<section id="sharepoint-access" class="level3">
+<h3 class="anchored" data-anchor-id="sharepoint-access">SharePoint access</h3>
+<p>For now, the steps for your LS AAI account are in the <a href="https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&amp;file=LS%20AAI%20Registration%20Guide.docx&amp;action=default">LS AAI Registration Guide</a> on the BigPicture SharePoint. You need access to the SharePoint to open it.</p>
 </section>
-<section id="production" class="level3">
-<h3 class="anchored" data-anchor-id="production">Production</h3>
-<p>Uploading to production requires a signed Terms of Use and separate production credentials from NBIS. See <a href="../../datasets/submission/bp-submission-pipeline/prepare-for-production.html">Prepare for production</a>.</p>
+<section id="ls-aai-account" class="level3">
+<h3 class="anchored" data-anchor-id="ls-aai-account">LS AAI account</h3>
+<p>You log in to BigPicture services with an LS AAI account that is a member of your site’s Perun group. The <a href="https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&amp;file=LS%20AAI%20Registration%20Guide.docx&amp;action=default">LS AAI Registration Guide</a> describes how to register and how to get added to the group.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>For staging you also need the LS AAI test-environment registration, described in the guide.</p>
+</div>
+</div>
+</section>
+<section id="rems-configuration" class="level3">
+<h3 class="anchored" data-anchor-id="rems-configuration">REMS configuration</h3>
+<p>Before your <strong>first production upload</strong>, you need a REMS configuration: the organisation and workflow IDs for your dataset. You don’t need it to install the tools, get familiar with them, or do a staging test.</p>
+<p>Email the <a href="mailto:servicedesk@bigpicture.eu">servicedesk</a> to request it; they’ll send you the organisation and workflow IDs to use.</p>
 </section>
 </section>
 <section id="choose-a-submission-path" class="level2">
