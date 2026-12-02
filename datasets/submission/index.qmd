@@ -13,30 +13,38 @@ and the [bigpicture-metadata-interface upgrade notes](https://github.com/imi-big
 
 ## Before you start
 
-### Access
+Arrange these before you start. Request access and configuration via the
+[servicedesk](mailto:{{< var email.helpdesk >}}).
 
-All submission paths, except for the `metadata submission`, use private BigPicture
-GitHub repositories, and the `bp-submission-pipeline` also pulls private
-container images. Your GitHub account must be granted access to them before you
-start. Request it via the [servicedesk](mailto:{{< var email.helpdesk >}}).
+### GitHub access (Paths 1, 2 and 4) {#access}
 
-Without access, signing in with GitHub still succeeds, but cloning fails with
-"repository not found" or "access denied", and links to the private
-repositories show a 404 page.
+Paths 1, 2 and 4 use private BigPicture GitHub repositories, and Path 1 also
+pulls private container images. Your GitHub account must be granted access to
+them.
 
-### Test in staging
+### SharePoint access
 
-BigPicture has two environments: staging for testing, and production for the
-archive. Submit a test dataset with a small number of slides to staging first.
-See [Do a staging run first](bp-submission-pipeline/run-submission.qmd#do-a-staging-run-first).
+For now, the steps for your LS AAI account are in the
+[LS AAI Registration Guide]({{< var url.lsaai-guide >}}) on the BigPicture
+SharePoint. You need access to the SharePoint to open it.
 
-{{< include /datasets/submission/_staging-warning.qmd >}}
+### LS AAI account
 
-### Production
+You log in to BigPicture services with an LS AAI account that is a member of
+your site's Perun group. The
+[LS AAI Registration Guide]({{< var url.lsaai-guide >}}) describes how to
+register and how to get added to the group.
 
-Uploading to production requires a signed Terms of Use and separate production
-credentials from NBIS. See
-[Prepare for production](bp-submission-pipeline/prepare-for-production.qmd).
+::: {.callout-note}
+For staging you also need the LS AAI test-environment registration, described
+in the guide. It expires every 90 days.
+:::
+
+### REMS configuration
+
+Before your **first production upload**, you need a REMS configuration: the
+organisation and workflow IDs for your dataset. You don't need it to install
+the tools, get familiar with them, or do a staging test.
 
 ## Choose a submission path
 
