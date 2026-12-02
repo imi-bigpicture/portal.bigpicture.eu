@@ -1,5 +1,7 @@
 /.quarto/
 docs
+# Quarto's dump of the theme when a Sass compile fails
+_quarto_internal_scss_error.scss
 .DS_Store
 
 **/*.quarto_ipynb
