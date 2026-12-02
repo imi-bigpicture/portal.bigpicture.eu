@@ -83,8 +83,8 @@ website:
       style: docked
       collapse-level: 1
       align: left
-      # Four paths. Prev/next stays inside a path: pages at a path's edge set
-      # bp-no-prev / bp-no-next in body-classes (rules in custom.scss).
+      # Four paths. Prev/next stays inside a path: pages at a path's edge hold
+      # an empty bp-no-prev / bp-no-next div (rules in custom.scss).
       contents:
         - text: Submission manual (clinical)
           file: datasets/submission/index.qmd
