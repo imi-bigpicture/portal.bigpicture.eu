@@ -1,5 +1,6 @@
 ---
 title: Validate the bundle
+agent-summary: 'Read when running `make validate-upload` on an exported bundle, or when one of its checks fails.'
 ---
 
 Run `make validate-upload` on your exported bundle before uploading. The gate

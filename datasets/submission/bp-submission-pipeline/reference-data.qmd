@@ -1,5 +1,6 @@
 ---
 title: Reference data
+agent-summary: 'Read for an overview of the reference data the curation UI needs: `model.json`, `mappers.xlsx` and the staining mapping.'
 ---
 
 Two files the **curation stack** (slidetap) reads to understand your site's data

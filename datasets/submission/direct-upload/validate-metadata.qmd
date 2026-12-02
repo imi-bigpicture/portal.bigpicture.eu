@@ -1,5 +1,6 @@
 ---
 title: Validate metadata
+agent-summary: 'Read when checking metadata XML against the BigPicture schemas with xmllint before uploading.'
 ---
 
 You can check whether your metadata will pass BigPicture's validation **before**

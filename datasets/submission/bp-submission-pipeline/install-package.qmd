@@ -1,5 +1,6 @@
 ---
 title: Install package
+agent-summary: 'Read when cloning bp-submission-pipeline and pulling its container images with `make pull`.'
 ---
 
 Clone the submission pipeline repository and pull the prebuilt container images

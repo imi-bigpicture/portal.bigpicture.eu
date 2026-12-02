@@ -1,5 +1,6 @@
 ---
 title: GitHub access
+agent-summary: 'Read when signing in with gh so your machine can clone the private BigPicture repositories and pull images from GHCR, or when cloning or pulling is refused.'
 ---
 
 Sign in with the GitHub CLI (`gh`) so your machine can reach the **private**

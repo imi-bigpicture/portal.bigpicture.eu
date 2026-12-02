@@ -1,5 +1,6 @@
 ---
 title: FAQ
+agent-summary: 'Read when you hit an error or question at any step of any path; entries are grouped by step and link to the full context.'
 subtitle: Common questions and errors across the submission journey
 ---
 

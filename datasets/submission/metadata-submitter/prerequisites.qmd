@@ -1,5 +1,6 @@
 ---
 title: Prerequisites
+agent-summary: 'Read when setting up curl, jq and a login portal account to submit metadata through the SD Submit API.'
 ---
 
 <!-- Keeps prev/next inside the path (first page of Path 3); rules in custom.scss. -->

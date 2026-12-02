@@ -1,5 +1,6 @@
 ---
 title: Prepare data
+agent-summary: 'Read when laying out the dataset folder structure and XML files BigPicture expects.'
 ---
 
 Before you upload anything, your dataset must be laid out in the exact folder
