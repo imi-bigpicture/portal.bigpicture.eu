@@ -16,11 +16,12 @@ and the [bigpicture-metadata-interface upgrade notes](https://github.com/imi-big
 Arrange these before you start. Request access and configuration via the
 [servicedesk](mailto:{{< var email.helpdesk >}}).
 
-### GitHub access (Paths 1, 2 and 4) {#access}
+### GitHub access {#access}
 
-Paths 1, 2 and 4 use private BigPicture GitHub repositories, and Path 1 also
-pulls private container images. Your GitHub account must be granted access to
-them.
+Paths 1, 2 and 4 (see below) use private BigPicture GitHub repositories, and Path 1 also
+pulls private container images. Your GitHub account must have access to [imi-bigpicture](https://github.com/imi-bigpicture).
+Email the [servicedesk](mailto:{{< var email.helpdesk >}}) your GitHub
+username and ask to be added to the `imi-bigpicture` organisation.
 
 ### SharePoint access
 
@@ -37,7 +38,7 @@ register and how to get added to the group.
 
 ::: {.callout-note}
 For staging you also need the LS AAI test-environment registration, described
-in the guide. It expires every 90 days.
+in the guide.
 :::
 
 ### REMS configuration
@@ -45,6 +46,9 @@ in the guide. It expires every 90 days.
 Before your **first production upload**, you need a REMS configuration: the
 organisation and workflow IDs for your dataset. You don't need it to install
 the tools, get familiar with them, or do a staging test.
+
+Email the [servicedesk](mailto:{{< var email.helpdesk >}}) to request it;
+they'll send you the organisation and workflow IDs to use.
 
 ## Choose a submission path
 
