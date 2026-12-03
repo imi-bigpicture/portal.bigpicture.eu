@@ -97,4 +97,4 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 :::
 :::
 
-[Maintenance windows](maintenance_window.qmd) · [About BigPicture](https://bigpicture.eu)
+[Maintenance windows](maintenance_window.qmd) · [About Bigpicture](https://bigpicture.eu)
