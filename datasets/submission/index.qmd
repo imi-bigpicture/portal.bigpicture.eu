@@ -1,7 +1,5 @@
 ---
 title: Submission manual (clinical)
-aliases:
-  - plan-a-contribution.html
 ---
 
 This manual describes four ways to submit a dataset to BigPicture. Each ends
@@ -12,6 +10,9 @@ The manual describes metadata v3 (`3.0.0`). For what changed since v2, see the
 and the [bigpicture-metadata-interface upgrade notes](https://github.com/imi-bigpicture/bigpicture-metadata-interface/blob/v3.0.0/UPGRADING.md).
 
 ## Before you start
+
+Your site also needs approval to contribute a dataset. See
+[Plan a contribution](../plan-a-contribution.qmd).
 
 Arrange these before you start. Request access and configuration via the
 [servicedesk](mailto:{{< var email.helpdesk >}}).
@@ -27,7 +28,8 @@ username and ask to be added to the `imi-bigpicture` organisation.
 
 For now, the steps for your LS AAI account are in the
 [LS AAI Registration Guide]({{< var url.lsaai-guide >}}) on the BigPicture
-SharePoint. You need access to the SharePoint to open it.
+SharePoint. You need access to the SharePoint to open it. No access? Email the
+[servicedesk](mailto:{{< var email.helpdesk >}}).
 
 ### LS AAI account
 
