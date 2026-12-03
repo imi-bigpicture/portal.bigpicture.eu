@@ -1,0 +1,60 @@
+# Submission manual (clinical)
+
+> How to submit a clinical dataset to BigPicture, on four paths from setup to upload, with FAQ and support.
+
+Each link is one page of the manual as Markdown, with the same content as the web page. Read the pages of one path in the order listed.
+
+## Start here
+
+- [Submission manual (clinical)](https://portal.bigpicture.eu/datasets/submission/index.llms.md): Read first: the four submission paths and how to choose one, the GitHub access you need before you start, and the metadata version the manual describes.
+- [Key concepts](https://portal.bigpicture.eu/datasets/submission/key-concepts.llms.md): Read when a term is unclear (batch, bundle, coded attribute, mapper workbook, MSMDAD, outbox, staging vs production, ...): an alphabetical glossary.
+
+## Path 1: bp-submission-pipeline
+
+### Set up
+
+- [Prerequisites](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/prerequisites.llms.md): Read when installing the six tools Path 1 needs (Docker + Compose v2, Git, gh, make, OpenSSL, Python 3.12+), with install and verify commands per OS.
+- [GitHub access](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/github-access.llms.md): Read when signing in with gh so your machine can clone the private BigPicture repositories and pull images from GHCR, or when cloning or pulling is refused.
+- [Install package](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/install-package.llms.md): Read when cloning bp-submission-pipeline and pulling its container images with `make pull`.
+- [Configure](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/configure.llms.md): Read when setting up `.env`, the data directories and the `config.yaml` salt before the first start.
+- [Reference data](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/reference-data.llms.md): Read for an overview of the reference data the curation UI needs: `model.json`, `mappers.xlsx` and the staining mapping.
+  - [model.json](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/reference-data-model.llms.md): Read when placing the default `model.json`, or when building a site-specific one.
+  - [mappers.xlsx](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/reference-data-mappers.llms.md): Read when creating or fixing `mappers.xlsx`, including the `No mapping for "<value>"` error and invalid items in the curation UI.
+  - [Staining mapping](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/reference-data-staining.llms.md): Read when mapping stainings in `mappers.xlsx`: choosing procedure or list mode, SNOMED CT codes and naming conventions.
+- [TLS + credentials](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/tls-credentials.llms.md): Read when creating the TLS certificate and the login account for the web UI.
+- [Preflight + boot](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/boot.llms.md): Read when running the preflight check and starting the pipeline, or when preflight or boot fails.
+
+### Test run
+
+- [Run a submission test](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/run-submission.llms.md): Read when doing a test submission in the Slidetap UI: project, workbook upload, image processing, curating invalid items and exporting a bundle.
+- [Validate the bundle](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/validate.llms.md): Read when running `make validate-upload` on an exported bundle, or when one of its checks fails.
+- [Upload to BigPicture](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/upload.llms.md): Read when encrypting and uploading a validated bundle to the staging inbox with bp-submitter, or when that upload fails.
+
+### Go to production
+
+- [Prepare for production](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/prepare-for-production.llms.md): Read when switching from a successful staging upload to the first production submission: the credentials and settings to change.
+- [Best Practices](https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/best-practices.llms.md): Read when planning a large, real submission: disk budgets, performance tuning and thread settings.
+
+## Path 2: Direct components
+
+- [Direct components overview](https://portal.bigpicture.eu/datasets/submission/direct-components/index.llms.md): Read when you want to run the BigPicture submodules yourself instead of through bp-submission-pipeline: what they are and how they fit together.
+
+## Path 3: Metadata submission
+
+- [Metadata submission: prerequisites](https://portal.bigpicture.eu/datasets/submission/metadata-submitter/prerequisites.llms.md): Read when setting up curl, jq and a login portal account to submit metadata through the SD Submit API.
+- [Upload](https://portal.bigpicture.eu/datasets/submission/metadata-submitter/upload.llms.md): Read when creating, checking, updating and publishing a submission through the SD Submit API, and uploading its data files.
+
+## Path 4: Direct upload (sda-cli)
+
+- [Direct upload: prerequisites](https://portal.bigpicture.eu/datasets/submission/direct-upload/prerequisites.llms.md): Read when installing sda-cli and the other tools to prepare and upload a dataset yourself, without bp-submission-pipeline.
+- [Prepare data](https://portal.bigpicture.eu/datasets/submission/direct-upload/prepare-data.llms.md): Read when laying out the dataset folder structure and XML files BigPicture expects.
+- [Validate metadata](https://portal.bigpicture.eu/datasets/submission/direct-upload/validate-metadata.llms.md): Read when checking metadata XML against the BigPicture schemas with xmllint before uploading.
+- [Test upload (staging)](https://portal.bigpicture.eu/datasets/submission/direct-upload/test-upload.llms.md): Read before the real upload: how to upload a small test dataset to staging first.
+- [Upload (sda-cli)](https://portal.bigpicture.eu/datasets/submission/direct-upload/upload.llms.md): Read when encrypting a prepared dataset and uploading it to your BigPicture inbox with sda-cli.
+
+## Help
+
+- [FAQ](https://portal.bigpicture.eu/datasets/submission/faq.llms.md): Read when you hit an error or question at any step of any path; entries are grouped by step and link to the full context.
+- [Add a landing page](https://portal.bigpicture.eu/datasets/submission/add-landing-page.llms.md): Read when adding a landing page to a dataset that was submitted without one.
+- [Support](https://portal.bigpicture.eu/datasets/submission/support.llms.md): Read when you need a person: which contact route fits which problem.
+- [Community](https://portal.bigpicture.eu/datasets/submission/community.llms.md): Read when looking for the NBIS Slack workspace or other ways to connect with operators and contribute.
