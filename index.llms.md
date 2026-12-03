@@ -54,4 +54,4 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 
 [ Cytomine](models/contribute/cytomine.llms.md)
 
-[Maintenance windows](maintenance_window.llms.md) · [About BigPicture](https://bigpicture.eu)
+[Maintenance windows](maintenance_window.llms.md) · [About Bigpicture](https://bigpicture.eu)
