@@ -48,8 +48,23 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 
 ## []{.bi .bi-diagram-3 aria-hidden="true"} Explore services {.unlisted}
 
-::: {.bp-iconlinks}
-[[]{.bi .bi-diagram-3 aria-hidden="true"} Services](services/index.qmd)
+<!-- Every service as a chip with a status dot; keep in step with services/index.qmd.
+     Styles: .bp-service-chips in custom.scss. -->
+::: {.bp-service-chips}
+[[]{.bp-dot .bp-dot-prod title="In production"} Data transporter](services/data-transporter.qmd)
+[[]{.bp-dot .bp-dot-dev title="In development"} Discovery](services/discovery.qmd)
+[[]{.bp-dot .bp-dot-dev title="In development"} Grafana](services/grafana.qmd)
+[[]{.bp-dot .bp-dot-dev title="In development"} Landing pages](services/landing-pages.qmd)
+[[]{.bp-dot .bp-dot-prod title="In production"} LS AAI](services/lsaai.qmd)
+[[]{.bp-dot .bp-dot-dev title="In development"} Metadata standard](services/metadata-standard.qmd)
+[[]{.bp-dot .bp-dot-dev title="In development"} Metadata standard browser](services/metadata-browser.qmd)
+[[]{.bp-dot .bp-dot-dev title="In development"} Metrics](services/metrics.qmd)
+[[]{.bp-dot .bp-dot-prod title="In production"} Perun](services/perun.qmd)
+[[]{.bp-dot .bp-dot-prod title="In production"} REMS](services/rems.qmd)
+[[]{.bp-dot .bp-dot-prod title="In production"} Repository](services/repository.qmd)
+[[]{.bp-dot .bp-dot-prod title="In production"} Service Desk](services/service-desk.qmd)
+[[]{.bp-dot .bp-dot-prod title="In production"} SlideTap](services/slidetap.qmd)
+[All services →](services/index.qmd){.bp-chips-all}
 :::
 
 ## []{.bi .bi-key aria-hidden="true"} Access data {.unlisted}

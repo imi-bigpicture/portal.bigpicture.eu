@@ -169,6 +169,18 @@ main.content {
     border: 0;
     padding: 0;
     scroll-margin-top: 6rem;
+
+    // Stack all panels in one grid cell: the area is as tall as the tallest
+    // panel whichever choice is open, so the content below never jumps.
+    display: grid;
+
+    > .tab-pane {
+      display: block !important; // beats Quarto's `.tab-pane:not(.active) { display: none !important }`
+      grid-area: 1 / 1;
+      visibility: hidden;
+
+      &.active { visibility: visible; }
+    }
   }
 }
 
@@ -470,6 +482,52 @@ main.content {
   &.bp-status-plan { background: #eceaf3; color: #4b4566; }
 }
 
+// Status dot, same colours as the badges: `[]{.bp-dot .bp-dot-prod}`
+.bp-dot {
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  flex: none;
+
+  &.bp-dot-prod { background: #2e9d5f; }
+  &.bp-dot-dev  { background: #e0a100; }
+  &.bp-dot-plan { background: #8a83a6; }
+}
+
+// Home page Explore services panel: every service as a chip
+.bp-service-chips {
+  max-width: 48rem;
+  margin: 0 0 1rem;
+
+  p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.8rem;
+    border: 1px solid $border-color;
+    border-radius: 999px;
+    color: $body-color;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+
+    &:hover { border-color: $bp-indigo; background: rgba($bp-indigo, 0.06); }
+  }
+
+  a.bp-chips-all {
+    border-color: transparent;
+    background: rgba($bp-indigo, 0.08);
+    color: $bp-indigo;
+  }
+}
 // Mail button (fact sheet Support row)
 a.bp-mail {
   display: inline-block;
