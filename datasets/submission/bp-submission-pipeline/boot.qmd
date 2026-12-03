@@ -1,5 +1,6 @@
 ---
 title: Preflight + boot
+agent-summary: 'Read when running the preflight check and starting the pipeline, or when preflight or boot fails.'
 ---
 
 Everything is now configured. This step runs a **preflight check** to confirm

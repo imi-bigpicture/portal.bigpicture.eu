@@ -1,5 +1,6 @@
 ---
 title: Support
+agent-summary: 'Read when you need a person: which contact route fits which problem.'
 ---
 
 If you get stuck while following the manual, here is where to turn.

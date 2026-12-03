@@ -1,5 +1,6 @@
 ---
 title: Upload to BigPicture
+agent-summary: 'Read when encrypting and uploading a validated bundle to the staging inbox with bp-submitter, or when that upload fails.'
 ---
 
 Encrypt and submit your validated bundle to the NBIS **staging** inbox with

@@ -1,5 +1,6 @@
 ---
 title: Key concepts
+agent-summary: 'Read when a term is unclear (batch, bundle, coded attribute, mapper workbook, MSMDAD, outbox, staging vs production, ...): an alphabetical glossary.'
 ---
 
 A handful of words recur throughout this manual. The terms are listed **alphabetically**, so skim the names

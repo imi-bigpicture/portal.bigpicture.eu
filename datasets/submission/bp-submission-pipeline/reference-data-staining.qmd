@@ -1,5 +1,6 @@
 ---
 title: "Staining mapping"
+agent-summary: 'Read when mapping stainings in `mappers.xlsx`: choosing procedure or list mode, SNOMED CT codes and naming conventions.'
 ---
 
 Two mapping modes exist for staining in `mappers.xlsx`. Which one to use depends

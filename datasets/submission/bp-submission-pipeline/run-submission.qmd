@@ -1,5 +1,6 @@
 ---
 title: Run a submission test
+agent-summary: 'Read when doing a test submission in the Slidetap UI: project, workbook upload, image processing, curating invalid items and exporting a bundle.'
 ---
 
 This step walks you through a complete test submission in the

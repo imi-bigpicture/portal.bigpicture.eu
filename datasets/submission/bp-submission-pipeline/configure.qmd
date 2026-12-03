@@ -1,5 +1,6 @@
 ---
 title: Configure
+agent-summary: 'Read when setting up `.env`, the data directories and the `config.yaml` salt before the first start.'
 ---
 
 Set up your environment file, lay out the data directories, and rotate the

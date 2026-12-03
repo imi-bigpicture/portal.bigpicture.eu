@@ -1,5 +1,6 @@
 ---
 title: Community
+agent-summary: 'Read when looking for the NBIS Slack workspace or other ways to connect with operators and contribute.'
 ---
 
 Beyond the manual and [Support](support.qmd), there are a few ways to connect

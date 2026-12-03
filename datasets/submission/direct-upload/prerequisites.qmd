@@ -1,5 +1,6 @@
 ---
 title: Prerequisites
+agent-summary: 'Read when installing sda-cli and the other tools to prepare and upload a dataset yourself, without bp-submission-pipeline.'
 ---
 
 <!-- Keeps prev/next inside the path (first page of Path 4); rules in custom.scss. -->

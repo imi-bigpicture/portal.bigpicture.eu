@@ -1,9 +1,13 @@
 project:
   type: website
   output-dir: docs
+  # Submission manual extract for operators' AI assistants (see CONTRIBUTING.md)
+  post-render: _scripts/submission-llms-txt.ts
 
 website:
   title: Bigpicture
+  site-url: https://portal.bigpicture.eu
+  llms-txt: true
   favicon: favicon.ico
   description: >
     A central repository of digital pathology slides from biomedical research projects to boost the development of artificial intelligence
