@@ -31,7 +31,7 @@ Support
 : [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
 
 Estimated response time
-: Within 3 working days when the Service Desk can handle the question itself; best effort when it has to contact someone else.
+: Best effort
 
 Related services
 : [Not documented yet]{.bp-none}
