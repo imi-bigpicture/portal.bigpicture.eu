@@ -125,12 +125,13 @@ it says the same as the web page.
 ## Contact addresses
 
 Email addresses are defined once in `_variables.yml` and referenced as Quarto
-variables, never typed inline. Two exist, and they mean different things:
+variables, never typed inline. Three exist, and they mean different things:
 
 | Variable | Address | Use it for |
 |---|---|---|
 | `email.bpops` | `bp-ops@nbis.se` | Server, inbox, and data-archive operations (the WP2 team) |
 | `email.helpdesk` | `servicedesk@bigpicture.eu` | General and technical support, and access requests |
+| `email.lslogin` | `support@aai.lifescience-ri.eu` | The LS Login helpdesk, only on the LS AAI service page |
 
 Write them as `[bp-ops](mailto:{{< var email.bpops >}})`, and make the link text
 match the variable's meaning — a link labelled "helpdesk" pointing at

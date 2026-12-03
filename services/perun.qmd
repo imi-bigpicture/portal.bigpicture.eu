@@ -7,25 +7,28 @@ Status
 : [In production]{.bp-status .bp-status-prod}
 
 What it is
-: Perun manages which BigPicture member organisation your [LS AAI](lsaai.qmd) account belongs to. That membership decides which services you can use.
+: Perun records which BigPicture member organisation your [LS AAI](lsaai.qmd) login belongs to. That membership decides which BigPicture services you can use.
 
 Who it's for
-: [Not documented yet]{.bp-none}
+: Everyone who uses BigPicture's services. Each organisation's Perun managers add and remove their own members.
 
 Provided by
-: [Not documented yet]{.bp-none}
+: Life Science RI, set up by CSC
 
 Before you start
-: [Not documented yet]{.bp-none}
+: An [LS AAI](lsaai.qmd) login.
 
 How to get access
-: [Not documented yet]{.bp-none}
+: Ask your organisation's Perun manager to add you to its group. Your organisation has no Perun manager yet? Write to the Service Desk.
+
+  [Open Perun](https://perun.aai.lifescience-ri.eu/home)
 
 Guides
-: [Not documented yet]{.bp-none}
+: - [About Perun](https://perun-aai.org/)
+  - Perun user guides and group administrator guide [(SharePoint, members)]{.text-muted}
 
 Terms and privacy
-: [Not documented yet]{.bp-none}
+: [Acceptable usage policy](https://www.lifescience-ri.eu/acceptable-usage-policy-and-conditions-of-use/) · [Privacy notice](https://www.lifescience-ri.eu/ls-login-privacy-notice/)
 
 Support
 : [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
@@ -34,13 +37,8 @@ Estimated response time
 : Best effort
 
 Related services
-: [Not documented yet]{.bp-none}
+: [LS AAI](lsaai.qmd), [REMS](rems.qmd), [Repository](repository.qmd), [Discovery](discovery.qmd)
 
 Source code
-: [Not documented yet]{.bp-none}
+: [CESNET/perun](https://github.com/CESNET/perun)
 :::
-
-## Used for
-
-- [Data access services](data-access.qmd)
-- [Data contributing services](data-contributing.qmd)
