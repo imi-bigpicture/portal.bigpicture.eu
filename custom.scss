@@ -417,6 +417,74 @@ main.content {
   }
 }
 
+// Service fact sheet (services/*.qmd): a definition list inside
+// `::: {.bp-facts}`, label left and value right; label above value when narrow.
+.bp-facts dl {
+  display: grid;
+  grid-template-columns: 13rem 1fr;
+  margin: 1rem 0 2rem;
+}
+
+.bp-facts dt {
+  color: $bp-indigo;
+  padding: 0.6rem 1rem 0.6rem 0;
+  border-top: 1px solid $border-color;
+}
+
+.bp-facts dd {
+  margin: 0;
+  padding: 0.6rem 0;
+  border-top: 1px solid $border-color;
+
+  p { margin: 0 0 0.4rem; }
+  p:last-child { margin-bottom: 0; }
+  ul, ol { margin: 0; padding-left: 1.1rem; }
+}
+
+@media (max-width: 45rem) {
+  .bp-facts dl { grid-template-columns: 1fr; }
+  .bp-facts dd { border-top: 0; padding-top: 0; }
+}
+
+// A fact with nothing to say yet: `[Not documented yet]{.bp-none}`
+.bp-none {
+  color: #888;
+  font-style: italic;
+}
+
+// Status badge: `[In production]{.bp-status .bp-status-prod}`, or
+// .bp-status-dev (In development) / .bp-status-plan (Planned)
+.bp-status {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  white-space: nowrap;
+  vertical-align: middle;
+
+  &.bp-status-prod { background: #e3f4ea; color: #15603a; }
+  &.bp-status-dev  { background: #fff1d6; color: #8a5300; }
+  &.bp-status-plan { background: #eceaf3; color: #4b4566; }
+}
+
+// Mail button (fact sheet Support row)
+a.bp-mail {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.5rem;
+  background: rgba($bp-indigo, 0.08);
+  font-weight: 700;
+  text-decoration: none;
+
+  &:hover {
+    background: $bp-indigo;
+    color: #fff;
+  }
+}
+
 // TOC: indigo text, pink active marker, uppercase label
 #TOC a.active,
 nav[role="doc-toc"] a.active {

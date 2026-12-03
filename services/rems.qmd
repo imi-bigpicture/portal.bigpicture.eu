@@ -2,9 +2,43 @@
 title: REMS
 ---
 
-REMS is where you apply for access to a dataset. The data access committee (DAC) reviews your application.
+::: {.bp-facts}
+Status
+: [In production]{.bp-status .bp-status-prod}
 
-[Open REMS](https://bp-rems.sd.csc.fi/)
+What it is
+: REMS is where you apply for access to a dataset. The data access committee (DAC) reviews your application.
+
+Who it's for
+: [Not documented yet]{.bp-none}
+
+Provided by
+: [Not documented yet]{.bp-none}
+
+Before you start
+: [Not documented yet]{.bp-none}
+
+How to get access
+: [Open REMS](https://bp-rems.sd.csc.fi/)
+
+Guides
+: [Not documented yet]{.bp-none}
+
+Terms and privacy
+: [Not documented yet]{.bp-none}
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+Estimated response time
+: Best effort
+
+Related services
+: [Not documented yet]{.bp-none}
+
+Source code
+: [Not documented yet]{.bp-none}
+:::
 
 ## Used for
 
