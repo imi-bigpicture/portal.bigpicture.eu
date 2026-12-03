@@ -19,7 +19,7 @@ Before you start
 : You are onboarded as a BigPicture data contributor.
 
 How to get access
-: Write to the Service Desk. Deciphex installs the Data transporter at your site and writes the metadata scripts your data needs.
+: Write to the Service Desk.
 
 Guides
 : [None public]{.bp-none}

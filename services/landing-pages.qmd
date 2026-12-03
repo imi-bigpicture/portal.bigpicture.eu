@@ -7,7 +7,7 @@ Status
 : [In development]{.bp-status .bp-status-dev}
 
 What it is
-: A public web page for each dataset, made from the metadata submitted with it. It describes the dataset, shows its accession ID and DOI where there is one, and links to [REMS](rems.qmd) to apply for access. No login is needed. Today mostly clinical datasets have one.
+: A public web page for each dataset, made from the metadata submitted with it. It describes the dataset, shows its accession ID and DOI where there is one, and links to [REMS](rems.qmd) to apply for access. No login is needed.
 
 Who it's for
 : Anyone who wants to know what a dataset contains.
