@@ -7,25 +7,26 @@ Status
 : [In development]{.bp-status .bp-status-dev}
 
 What it is
-: The metadata every submission has to follow: the [MetaFleX](https://github.com/imi-bigpicture/bigpicture-metaflex) XML schemas, and the mandatory attributes in [MSMDAD](../datasets/submission/key-concepts.qmd#msmdad).
+: The agreed way to describe every BigPicture dataset: the slides, the samples and the study, in more detail than image files carry themselves, plus administrative details such as which organisation the data comes from. Submissions follow it as XML files. The [MetaFleX](https://github.com/imi-bigpicture/bigpicture-metaflex) XML schemas give the structure, and [MSMdad](../datasets/submission/key-concepts.qmd#msmdad) lists the mandatory attributes. A standard document describes the rest, including ontologies and controlled vocabularies.
 
 Who it's for
-: [Not documented yet]{.bp-none}
+: Data contributors preparing submissions, and data users reading the metadata they downloaded.
 
 Provided by
-: [Not documented yet]{.bp-none}
+: BigPicture metadata task force
 
 Before you start
-: [Not documented yet]{.bp-none}
+: [Nothing needed: the schemas are public]{.bp-none}
 
 How to get access
-: [Not documented yet]{.bp-none}
+: Read the schemas on GitHub, or explore them in the [Metadata standard browser](metadata-browser.qmd).
 
 Guides
-: [Not documented yet]{.bp-none}
+: - [Key concepts](../datasets/submission/key-concepts.qmd) in the Submission manual
+  - The metadata standard document [(SharePoint, members)]{.text-muted}. A publication is planned.
 
 Terms and privacy
-: [Not documented yet]{.bp-none}
+: [Only the general BigPicture terms]{.bp-none}
 
 Support
 : [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
@@ -34,14 +35,8 @@ Estimated response time
 : Best effort
 
 Related services
-: [Not documented yet]{.bp-none}
+: [Metadata standard browser](metadata-browser.qmd), [SlideTap](slidetap.qmd), [Data transporter](data-transporter.qmd), [Repository](repository.qmd), [Discovery](discovery.qmd)
 
 Source code
-: [Not documented yet]{.bp-none}
+: [bigpicture-metaflex](https://github.com/imi-bigpicture/bigpicture-metaflex), [bigpicture-msmdad](https://github.com/imi-bigpicture/bigpicture-msmdad)
 :::
-
-## Used for
-
-- [Data exploration services](data-exploration.qmd)
-- [Data access services](data-access.qmd)
-- [Data contributing services](data-contributing.qmd)
