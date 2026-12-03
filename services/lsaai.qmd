@@ -2,9 +2,45 @@
 title: LS AAI
 ---
 
-LS AAI is the login for BigPicture's services: your BigPicture account. You use it, for example, to get your credentials for downloading or uploading data.
+::: {.bp-facts}
+Status
+: [In production]{.bp-status .bp-status-prod}
 
-## Used for
+What it is
+: Your login for BigPicture. LS AAI (Life Science Login) lets you sign in with an account you already have, at your university, research institute or a commercial provider, linked to one Life Science ID.
 
-- [Data access services](data-access.qmd)
-- [Data contributing services](data-contributing.qmd)
+Who it's for
+: Data contributors, data users, and administrators and support staff.
+
+Provided by
+: Life Science RI, set up by CSC
+
+Before you start
+: An account at your institution, a research organisation or a commercial provider.
+
+How to get access
+: 1. [Create a Life Science ID](https://www.lifescience-ri.eu/ls-login-and-registration-guide/).
+  2. Check your details in [your profile](https://profile.aai.lifescience-ri.eu/profile).
+  3. Ask your organisation's Perun manager to add you to its [Perun](perun.qmd) group.
+
+Guides
+: - [LS Login registration guide](https://www.lifescience-ri.eu/ls-login-and-registration-guide/)
+  - [LS AAI Registration Guide for BigPicture]({{< var url.lsaai-guide >}}) [(SharePoint, members)]{.text-muted}
+
+Terms and privacy
+: [Acceptable usage policy](https://www.lifescience-ri.eu/acceptable-usage-policy-and-conditions-of-use/) · [Privacy notice](https://www.lifescience-ri.eu/ls-login-privacy-notice/)
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+  [For login problems you can also write to the LS Login helpdesk, [{{< var email.lslogin >}}](mailto:{{< var email.lslogin >}}) (Mon–Fri 08:00–16:00 CET).]{.text-muted}
+
+Estimated response time
+: Best effort
+
+Related services
+: [Perun](perun.qmd), [REMS](rems.qmd), [Repository](repository.qmd), [Discovery](discovery.qmd), [Cytomine](../models/access/cytomine.qmd)
+
+Source code
+: [Not applicable: external service]{.bp-none}
+:::

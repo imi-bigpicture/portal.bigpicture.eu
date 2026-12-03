@@ -2,8 +2,40 @@
 title: Data transporter
 ---
 
-Data transporter is the tool for preparing and submitting non-clinical datasets.
+::: {.bp-facts}
+Status
+: [In production]{.bp-status .bp-status-prod}
 
-## Used for
+What it is
+: An application that prepares non-clinical image files and metadata for BigPicture. It removes sensitive information, converts the metadata to the [metadata standard](metadata-standard.qmd), and uploads.
 
-- [Data contributing services](data-contributing.qmd)
+Who it's for
+: Non-clinical data contributors, through the non-clinical node.
+
+Provided by
+: Deciphex
+
+Before you start
+: You are onboarded as a BigPicture data contributor.
+
+How to get access
+: Write to the Service Desk.
+
+Guides
+: [None public]{.bp-none}
+
+Terms and privacy
+: [Only the general BigPicture terms]{.bp-none}
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+Estimated response time
+: Best effort
+
+Related services
+: [SlideTap](slidetap.qmd) (the clinical equivalent), [Metadata standard](metadata-standard.qmd), [Repository](repository.qmd), [LS AAI](lsaai.qmd)
+
+Source code
+: [Not public]{.bp-none}
+:::

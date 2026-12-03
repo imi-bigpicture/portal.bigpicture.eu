@@ -1,0 +1,28 @@
+<!--
+  Services page (services/index.qmd): filter the list by purpose from the URL
+  hash, #exploration | #access | #contributing (anything else: all services).
+  Without JavaScript the full list shows. No-op on other pages.
+-->
+<script>
+(function () {
+  var pills = document.querySelectorAll('.bp-purpose-filter a');
+  if (!pills.length) return;
+
+  function filter() {
+    var want = location.hash.slice(1);
+    if (!Array.prototype.some.call(pills, function (a) { return a.dataset.purpose === want; })) want = 'all';
+    pills.forEach(function (a) {
+      a.classList.toggle('active', a.dataset.purpose === want);
+    });
+    document.querySelectorAll('.bp-purpose-intro').forEach(function (el) {
+      el.classList.toggle('active', el.dataset.purpose === want);
+    });
+    document.querySelectorAll('.bp-service-rows [data-purpose]').forEach(function (el) {
+      el.classList.toggle('bp-hidden', want !== 'all' && el.dataset.purpose.split(' ').indexOf(want) < 0);
+    });
+  }
+
+  window.addEventListener('hashchange', filter);
+  filter();
+})();
+</script>
