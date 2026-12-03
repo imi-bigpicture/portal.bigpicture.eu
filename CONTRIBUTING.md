@@ -116,6 +116,11 @@ Operators' AI assistants use it to pick the right page from the
 [Submission manual extract](https://portal.bigpicture.eu/datasets/submission/llms.txt).
 `_scripts/submission-llms-txt.ts` builds that index after each render, in
 sidebar order, and the render fails if a sidebar page has no `agent-summary`.
+A page that is not in the sidebar is left out of the index without a warning.
+
+Quarto generates each page's Markdown version (`.llms.md`) itself; don't add
+assistant-only content with `content-visible when-format="llms-txt"`, so that
+it says the same as the web page.
 
 ## Contact addresses
 

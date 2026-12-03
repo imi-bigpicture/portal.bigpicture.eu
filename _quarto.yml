@@ -94,6 +94,8 @@ website:
           file: datasets/submission/index.qmd
         - text: Key concepts
           file: datasets/submission/key-concepts.qmd
+        - text: Using an AI assistant
+          file: datasets/submission/ai-assistant.qmd
         - section: "Path 1: bp-submission-pipeline"
           contents:
             - section: Set up
