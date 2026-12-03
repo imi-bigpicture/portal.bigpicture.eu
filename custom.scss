@@ -485,6 +485,52 @@ a.bp-mail {
   }
 }
 
+// Services list (services/index.qmd): one row per service — name, status, line.
+.bp-service-rows > div {
+  position: relative;
+  display: grid;
+  grid-template-columns: 15rem 9rem 1fr;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid $border-color;
+  border-radius: 0.375rem;
+
+  &:hover { background: $bp-lav; }
+  p { margin: 0; }
+  a { font-weight: 700; text-decoration: none; }
+}
+
+@media (max-width: 50rem) {
+  .bp-service-rows > div { grid-template-columns: 1fr; gap: 0.2rem; }
+}
+
+// Purpose pills above the list; _includes/services-filter.html sets .active
+// and hides rows (.bp-hidden). Intros show only for the selected purpose.
+.bp-purpose-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.25rem 0 1rem;
+
+  a {
+    padding: 0.35rem 0.9rem;
+    border: 1px solid $border-color;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    color: $bp-indigo;
+
+    &:hover { border-color: $bp-indigo; }
+    &.active { background: $bp-indigo; border-color: $bp-indigo; color: #fff; }
+  }
+}
+
+.bp-purpose-intro { display: none; color: #6c757d; margin-bottom: 1rem; }
+.bp-purpose-intro.active { display: block; }
+.bp-hidden { display: none !important; }
+
 // TOC: indigo text, pink active marker, uppercase label
 #TOC a.active,
 nav[role="doc-toc"] a.active {
