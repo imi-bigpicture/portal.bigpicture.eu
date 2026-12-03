@@ -2,242 +2,246 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://portal.bigpicture.eu/CONTRIBUTING.html</loc>
-    <lastmod>2026-12-03T10:12:56.166Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.259Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/data-transporter.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/data-contributing.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/landing-pages.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/grafana.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/data-exploration.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/lsaai.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/download/downloading-data.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.260Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/add-landing-page.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/direct-upload/test-upload.html</loc>
-    <lastmod>2026-12-03T10:12:56.168Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.262Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/direct-upload/prepare-data.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/support.html</loc>
-    <lastmod>2026-12-03T10:12:56.169Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.262Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/validate.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/configure.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/prerequisites.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/tls-credentials.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/prepare-for-production.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/run-submission.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/upload.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/index.html</loc>
-    <lastmod>2026-12-03T10:12:56.168Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.262Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/key-concepts.html</loc>
-    <lastmod>2026-12-03T10:12:56.168Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/datasets/submission/direct-components/index.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/datasets/submission/metadata-submitter/upload.html</loc>
-    <lastmod>2026-12-03T10:12:56.169Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/index.html</loc>
-    <lastmod>2026-12-03T10:12:56.170Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/changelogs/changelog-2025-03-03.html</loc>
-    <lastmod>2026-12-03T10:12:56.166Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/changelogs/changelog-2025-06-09.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/changelogs/changelog-2026-06-01.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/maintenance_window.html</loc>
-    <lastmod>2026-12-03T10:12:56.170Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/models/access/source-code.html</loc>
-    <lastmod>2026-12-03T10:12:56.170Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/models/contribute/source-code.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/metrics/index.html</loc>
-    <lastmod>2026-12-03T10:12:56.170Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/models/contribute/cytomine.html</loc>
-    <lastmod>2026-12-03T10:12:56.170Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/models/access/cytomine.html</loc>
-    <lastmod>2026-12-03T10:12:56.170Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/changelogs/changelog-2026-10-05.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/changelogs/changelog-2025-10-06.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/changelogs/changelog-2026-12-07.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/changelogs/changelog-2025-12-16.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/datasets/browse/index.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://portal.bigpicture.eu/datasets/submission/metadata-submitter/prerequisites.html</loc>
-    <lastmod>2026-12-03T10:12:56.168Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.262Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/faq.html</loc>
-    <lastmod>2026-12-03T10:12:56.168Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.262Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/datasets/submission/metadata-submitter/prerequisites.html</loc>
+    <lastmod>2026-12-03T10:39:53.262Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/datasets/browse/index.html</loc>
+    <lastmod>2026-12-03T10:39:53.260Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/changelogs/changelog-2025-12-16.html</loc>
+    <lastmod>2026-12-03T10:39:53.260Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/changelogs/changelog-2026-12-07.html</loc>
+    <lastmod>2026-12-03T10:39:53.260Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/changelogs/changelog-2025-10-06.html</loc>
+    <lastmod>2026-12-03T10:39:53.260Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/changelogs/changelog-2026-10-05.html</loc>
+    <lastmod>2026-12-03T10:39:53.260Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/models/access/cytomine.html</loc>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/models/contribute/cytomine.html</loc>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/metrics/index.html</loc>
+    <lastmod>2026-12-03T10:39:53.263Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/models/contribute/source-code.html</loc>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/models/access/source-code.html</loc>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/maintenance_window.html</loc>
+    <lastmod>2026-12-03T10:39:53.263Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/changelogs/changelog-2026-06-01.html</loc>
+    <lastmod>2026-12-03T10:39:53.260Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/changelogs/changelog-2025-06-09.html</loc>
+    <lastmod>2026-12-03T10:39:53.260Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/changelogs/changelog-2025-03-03.html</loc>
+    <lastmod>2026-12-03T10:39:53.260Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/index.html</loc>
+    <lastmod>2026-12-03T10:39:53.263Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/datasets/submission/metadata-submitter/upload.html</loc>
+    <lastmod>2026-12-03T10:39:53.262Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/datasets/submission/direct-components/index.html</loc>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
+  </url>
+  <url>
+    <loc>https://portal.bigpicture.eu/datasets/submission/ai-assistant.html</loc>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/community.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/reference-data-staining.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/github-access.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/best-practices.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/reference-data-mappers.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/install-package.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/reference-data-model.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/reference-data.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/bp-submission-pipeline/boot.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.261Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/direct-upload/upload.html</loc>
-    <lastmod>2026-12-03T10:12:56.168Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.262Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/direct-upload/validate-metadata.html</loc>
-    <lastmod>2026-12-03T10:12:56.168Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.262Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/submission/direct-upload/prerequisites.html</loc>
-    <lastmod>2026-12-03T10:12:56.168Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.262Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/datasets/index.html</loc>
-    <lastmod>2026-12-03T10:12:56.167Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.260Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/slidetap.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/metrics.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/index.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/metadata-standard.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/data-access.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/rems.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
   <url>
     <loc>https://portal.bigpicture.eu/services/perun.html</loc>
-    <lastmod>2026-12-03T10:12:56.171Z</lastmod>
+    <lastmod>2026-12-03T10:39:53.264Z</lastmod>
   </url>
 </urlset>

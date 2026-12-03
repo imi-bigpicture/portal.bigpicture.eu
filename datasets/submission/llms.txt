@@ -8,6 +8,7 @@ Each link is one page of the manual as Markdown, with the same content as the we
 
 - [Submission manual (clinical)](https://portal.bigpicture.eu/datasets/submission/index.llms.md): Read first: the four submission paths and how to choose one, the GitHub access you need before you start, and the metadata version the manual describes.
 - [Key concepts](https://portal.bigpicture.eu/datasets/submission/key-concepts.llms.md): Read when a term is unclear (batch, bundle, coded attribute, mapper workbook, MSMDAD, outbox, staging vs production, ...): an alphabetical glossary.
+- [Using an AI assistant](https://portal.bigpicture.eu/datasets/submission/ai-assistant.llms.md): Read when setting up an AI assistant to use this manual: the instruction to paste into AGENTS.md, CLAUDE.md or Copilot instructions.
 
 ## Path 1: bp-submission-pipeline
 

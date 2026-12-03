@@ -2,7 +2,7 @@
 
 If you get stuck while following the manual, here is where to turn.
 
-Looking for a quick answer instead of contacting someone? Check the [FAQ](../../datasets/submission/faq.llms.md) first — it collects the recurring questions and errors from across the manual.
+Looking for a quick answer instead of contacting someone? Check the [FAQ](../../datasets/submission/faq.llms.md) first — it collects the recurring questions and errors from across the manual. You can also let an AI assistant read the manual for you: see [Using an AI assistant](../../datasets/submission/ai-assistant.llms.md).
 
 ## Get help
 

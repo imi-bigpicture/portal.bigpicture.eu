@@ -6,6 +6,12 @@ Answers to the questions and error messages that come up most often while submit
 
 Can’t find what you’re looking for, or need to reach a person? See [Support](../../datasets/submission/support.llms.md).
 
+## Any step
+
+Can I use an AI assistant?
+
+Yes, if you want to. Tell it to read this manual with the instruction on [Using an AI assistant](../../datasets/submission/ai-assistant.llms.md); it then answers from the current manual instead of from memory.
+
 ## GitHub access
 
 The browser doesn’t open when I run `gh auth login`

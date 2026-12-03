@@ -343,7 +343,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="the-agent-summary-key" class="level3">
 <h3 class="anchored" data-anchor-id="the-agent-summary-key">4. The <code>agent-summary</code> key</h3>
 <p>Every page in the submission sidebar needs an <code>agent-summary</code> in its front matter: one line that says <strong>when to read the page</strong>, for example <code>'Read when a bundle fails validation.'</code> Keep it on one line and quote it, since it often contains a colon.</p>
-<p>Operators’ AI assistants use it to pick the right page from the <a href="https://portal.bigpicture.eu/datasets/submission/llms.txt">Submission manual extract</a>. <code>_scripts/submission-llms-txt.ts</code> builds that index after each render, in sidebar order, and the render fails if a sidebar page has no <code>agent-summary</code>.</p>
+<p>Operators’ AI assistants use it to pick the right page from the <a href="https://portal.bigpicture.eu/datasets/submission/llms.txt">Submission manual extract</a>. <code>_scripts/submission-llms-txt.ts</code> builds that index after each render, in sidebar order, and the render fails if a sidebar page has no <code>agent-summary</code>. A page that is not in the sidebar is left out of the index without a warning.</p>
+<p>Quarto generates each page’s Markdown version (<code>.llms.md</code>) itself; don’t add assistant-only content with <code>content-visible when-format="llms-txt"</code>, so that it says the same as the web page.</p>
 </section>
 </section>
 <section id="contact-addresses" class="level2">
