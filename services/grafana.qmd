@@ -2,9 +2,43 @@
 title: Grafana
 ---
 
-A live dashboard of data coming into the archive: datasets uploaded and ingested, the archive's growth over time, and a table of every ingested dataset.
+::: {.bp-facts}
+Status
+: [In development]{.bp-status .bp-status-dev}
 
-[Open the Archive status dashboard](https://grafana.bp.nbis.se/public-dashboards/c465fe145d7844b59d7eea87be8e199d#/){target="_blank"}
+What it is
+: A live dashboard of data coming into the archive: datasets uploaded and ingested, the archive's growth over time, and a table of every ingested dataset.
+
+Who it's for
+: [Not documented yet]{.bp-none}
+
+Provided by
+: [Not documented yet]{.bp-none}
+
+Before you start
+: [Not documented yet]{.bp-none}
+
+How to get access
+: [Open the Archive status dashboard](https://grafana.bp.nbis.se/public-dashboards/c465fe145d7844b59d7eea87be8e199d#/){target="_blank"}
+
+Guides
+: [Not documented yet]{.bp-none}
+
+Terms and privacy
+: [Not documented yet]{.bp-none}
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+Estimated response time
+: Within 3 working days when the Service Desk can handle the question itself; best effort when it has to contact someone else.
+
+Related services
+: [Not documented yet]{.bp-none}
+
+Source code
+: [Not documented yet]{.bp-none}
+:::
 
 ## Used for
 

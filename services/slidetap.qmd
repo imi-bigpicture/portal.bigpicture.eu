@@ -2,7 +2,43 @@
 title: Slidetap
 ---
 
-Slidetap is the curation tool for reviewing, correcting, DICOMizing and anonymizing datasets before submission. Use it for clinical uploads: see the [Submission manual (clinical)](../datasets/submission/index.qmd).
+::: {.bp-facts}
+Status
+: [In production]{.bp-status .bp-status-prod}
+
+What it is
+: Slidetap is the curation tool for reviewing, correcting, DICOMizing and anonymizing datasets before submission. Use it for clinical uploads: see the [Submission manual (clinical)](../datasets/submission/index.qmd).
+
+Who it's for
+: [Not documented yet]{.bp-none}
+
+Provided by
+: [Not documented yet]{.bp-none}
+
+Before you start
+: [Not documented yet]{.bp-none}
+
+How to get access
+: [Not documented yet]{.bp-none}
+
+Guides
+: [Not documented yet]{.bp-none}
+
+Terms and privacy
+: [Not documented yet]{.bp-none}
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+Estimated response time
+: Within 3 working days when the Service Desk can handle the question itself; best effort when it has to contact someone else.
+
+Related services
+: [Not documented yet]{.bp-none}
+
+Source code
+: [Not documented yet]{.bp-none}
+:::
 
 ## Used for
 

@@ -2,7 +2,43 @@
 title: Metadata standard
 ---
 
-The metadata every submission has to follow: the [MetaFleX](https://github.com/imi-bigpicture/bigpicture-metaflex) XML schemas, and the mandatory attributes in [MSMDAD](../datasets/submission/key-concepts.qmd#msmdad).
+::: {.bp-facts}
+Status
+: [In development]{.bp-status .bp-status-dev}
+
+What it is
+: The metadata every submission has to follow: the [MetaFleX](https://github.com/imi-bigpicture/bigpicture-metaflex) XML schemas, and the mandatory attributes in [MSMDAD](../datasets/submission/key-concepts.qmd#msmdad).
+
+Who it's for
+: [Not documented yet]{.bp-none}
+
+Provided by
+: [Not documented yet]{.bp-none}
+
+Before you start
+: [Not documented yet]{.bp-none}
+
+How to get access
+: [Not documented yet]{.bp-none}
+
+Guides
+: [Not documented yet]{.bp-none}
+
+Terms and privacy
+: [Not documented yet]{.bp-none}
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+Estimated response time
+: Within 3 working days when the Service Desk can handle the question itself; best effort when it has to contact someone else.
+
+Related services
+: [Not documented yet]{.bp-none}
+
+Source code
+: [Not documented yet]{.bp-none}
+:::
 
 ## Used for
 
