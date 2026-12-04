@@ -6,6 +6,8 @@ The manual describes metadata v3 (`3.0.0`). For what changed since v2, see the [
 
 ## Before you start
 
+Your site also needs approval to contribute a dataset. See [Plan a contribution](../../datasets/plan-a-contribution.llms.md).
+
 Arrange these before you start. Request access and configuration via the [servicedesk](mailto:servicedesk@bigpicture.eu).
 
 ### GitHub access
@@ -14,7 +16,7 @@ Paths 1, 2 and 4 (see below) use private BigPicture GitHub repositories, and Pat
 
 ### SharePoint access
 
-For now, the steps for your LS AAI account are in the [LS AAI Registration Guide](https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&file=LS%20AAI%20Registration%20Guide.docx&action=default) on the BigPicture SharePoint. You need access to the SharePoint to open it.
+For now, the steps for your LS AAI account are in the [LS AAI Registration Guide](https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&file=LS%20AAI%20Registration%20Guide.docx&action=default) on the BigPicture SharePoint. You need access to the SharePoint to open it. No access? Email the [servicedesk](mailto:servicedesk@bigpicture.eu).
 
 ### LS AAI account
 

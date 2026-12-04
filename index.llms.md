@@ -44,6 +44,8 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 
 ##  Contribute data
 
+[ Plan a contribution](datasets/plan-a-contribution.llms.md)
+
 [ Submission manual (clinical)](datasets/submission/index.llms.md)
 
 [ Data contributing services](services/data-contributing.llms.md)
