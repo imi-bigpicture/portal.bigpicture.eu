@@ -69,6 +69,8 @@ website:
             href: models/access/cytomine.qmd
       - text: Contribute data
         menu:
+          - text: Plan a contribution
+            href: datasets/plan-a-contribution.qmd
           - text: Submission manual (clinical)
             href: datasets/submission/index.qmd
           - text: Data contributing services
