@@ -63,7 +63,7 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 ::: {.bp-iconlinks}
 [[]{.bi .bi-images aria-hidden="true"} Browse datasets](https://datasets.bigpicture.eu/)
 
-[[]{.bi .bi-shield-check aria-hidden="true"} Apply in REMS](https://bp-rems.sd.csc.fi/)
+[[]{.bi .bi-shield-check aria-hidden="true"} Apply in REMS](datasets/apply/applying-for-access.qmd)
 
 [[]{.bi .bi-cloud-arrow-down aria-hidden="true"} Download guide](datasets/download/downloading-data.qmd)
 

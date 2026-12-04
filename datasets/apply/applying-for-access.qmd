@@ -1,0 +1,49 @@
+---
+title: Apply in REMS
+---
+
+You apply for access to BigPicture datasets in [REMS](https://bp-rems.sd.csc.fi/).
+
+This page explains what applying involves. The data access committee (DAC) reviews every application, and you can download a dataset only after your application for it has been approved.
+
+## Log in with LS AAI
+
+You log in to REMS with your [LS AAI](../../services/lsaai.qmd) account. LS AAI is your BigPicture account; you also use it later to get your credentials for downloading.
+
+To register for an LS AAI account, follow the [LS AAI Registration Guide]({{< var url.lsaai-guide >}}) on the BigPicture SharePoint. You need access to the SharePoint to open it. If you cannot open it, ask the [helpdesk](mailto:{{< var email.helpdesk >}}).
+
+## Choose datasets and send the application
+
+To see what a dataset contains before you apply, [browse the datasets](https://datasets.bigpicture.eu/). Then, in REMS:
+
+1. Choose the datasets you are interested in and add them to the cart.
+2. From the cart, apply for access.
+3. Fill in the form and send the application.
+
+## What happens to your application
+
+After you send it, your application goes to the DAC, which reviews it. You wait for the DAC's decision.
+
+Once the DAC has approved your application, you can download the datasets. The [Download guide](../download/downloading-data.qmd) takes you from there.
+
+## FAQ
+
+<details>
+<summary>I can't see a dataset in `sda-cli`</summary>
+
+`sda-cli` lists only the datasets you have access to, so a dataset appears there only after the DAC has approved your application for it. See [Check access](../download/downloading-data.qmd#check-access) in the Download guide.
+</details>
+
+<details>
+<summary>The login asks me for MFA</summary>
+
+Logging in to get your download credentials requires multi-factor authentication (MFA). If your home organization doesn't already provide MFA, [set it up in LS AAI](https://docs.google.com/document/d/1l_RLIeVmZZNccU0fwDuSSHaSMVlnMA4XddyZULw7zN4/edit#heading=h.b3p1rl8mrgjf), then log in again.
+</details>
+
+<details>
+<summary>The login says "Access denied"</summary>
+
+If the login portal for your download credentials says "Access denied", your LS AAI account isn't set up the way BigPicture needs. Common causes: your LS AAI membership has expired, or you logged in with a different identity provider than the one you registered with. The Troubleshooting section of the [LS AAI Registration Guide]({{< var url.lsaai-guide >}}) lists the causes and fixes.
+</details>
+
+For other questions about applying, contact the [helpdesk](mailto:{{< var email.helpdesk >}}).
