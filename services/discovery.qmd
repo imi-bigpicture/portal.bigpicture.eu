@@ -22,7 +22,7 @@ How to get access
 : Sign in at [discovery.bigpicture.eu](https://discovery.bigpicture.eu).
 
 Guides
-: [None yet]{.bp-none}
+: [Search in Discovery](../datasets/find/finding-a-dataset.qmd#search-in-discovery)
 
 Terms and privacy
 : [BigPicture privacy notice](https://bigpicture.eu/bigpicture-privacy-notice)

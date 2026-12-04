@@ -22,7 +22,8 @@ How to get access
 : [Browse the dataset landing pages](https://datasets.bigpicture.eu)
 
 Guides
-: [Add a landing page](../datasets/submission/add-landing-page.qmd), for data contributors
+: - [Browse the landing pages](../datasets/find/finding-a-dataset.qmd#browse-the-landing-pages)
+  - [Add a landing page](../datasets/submission/add-landing-page.qmd), for data contributors
 
 Terms and privacy
 : [Only the general BigPicture terms]{.bp-none}
