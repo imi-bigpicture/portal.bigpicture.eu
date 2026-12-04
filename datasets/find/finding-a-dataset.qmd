@@ -1,0 +1,33 @@
+---
+title: Find a dataset
+---
+
+You apply for access to a whole dataset: a set of images with their metadata. Before you apply, find the datasets you want. There are two ways.
+
+## Browse the landing pages
+
+No login is needed.
+
+Every dataset has a public landing page. It describes the dataset and shows its accession ID, and its DOI where it has one. [Browse the landing pages](https://datasets.bigpicture.eu/).
+
+## Search in Discovery
+
+You need an [LS AAI](../../services/lsaai.qmd) login.
+
+[Discovery](https://discovery.bigpicture.eu/) searches all datasets by their metadata.
+
+1. Log in with your LS AAI account.
+2. Set the search filters you need.
+3. Press **Search**. The results appear at the bottom of the page.
+4. When you have found a dataset you want, press **Apply**. This opens REMS, where you apply for access.
+
+About the filters:
+
+- You can also search on a unit's code. The code is shown in parentheses after the unit.
+- The ⓘ icon next to an option explains it.
+- **Clinical** returns human data only. **Non-clinical** returns non-human data only.
+- **Observation type** says how far an observation applies to the images in an image set. **Distinct** means it applies to every image in the set.
+
+## Next step
+
+When you know which datasets you want, [apply for access in REMS](../apply/applying-for-access.qmd).

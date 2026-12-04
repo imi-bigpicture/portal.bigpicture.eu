@@ -53,8 +53,8 @@ website:
             href: services/data-contributing.qmd
       - text: Access data
         menu:
-          - text: Browse datasets
-            href: https://datasets.bigpicture.eu/
+          - text: Find a dataset
+            href: datasets/find/finding-a-dataset.qmd
           - text: Apply in REMS
             href: datasets/apply/applying-for-access.qmd
           - text: Download guide
