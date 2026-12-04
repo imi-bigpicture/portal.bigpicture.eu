@@ -56,7 +56,7 @@ website:
           - text: Browse datasets
             href: https://datasets.bigpicture.eu/
           - text: Apply in REMS
-            href: https://bp-rems.sd.csc.fi/
+            href: datasets/apply/applying-for-access.qmd
           - text: Download guide
             href: datasets/download/downloading-data.qmd
           - text: Data access services
