@@ -24,7 +24,7 @@ To see what a dataset contains before you apply, [browse the datasets](https://d
 
 After you send it, your application goes to the DAC, which reviews it. You wait for the DAC's decision.
 
-Once the DAC has approved your application, you can download the datasets. The [Download guide](../download/downloading-data.qmd) takes you from there.
+Once the DAC has approved your application, you will receive an email from REMS. It will contain link to the  the [Download guide](../download/downloading-data.qmd) as well. DAC may also request for more information or reject the application.
 
 ## FAQ
 
