@@ -48,10 +48,4 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 
 [ Data contributing services](services/data-contributing.llms.md)
 
-##  Contribute models
-
-[ Source code](models/contribute/source-code.llms.md)
-
-[ Cytomine](models/contribute/cytomine.llms.md)
-
 [Maintenance windows](maintenance_window.llms.md) · [About Bigpicture](https://bigpicture.eu)
