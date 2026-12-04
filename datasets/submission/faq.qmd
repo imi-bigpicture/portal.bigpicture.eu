@@ -1,5 +1,6 @@
 ---
 title: FAQ
+agent-summary: 'Read when you hit an error or question at any step of any path; entries are grouped by step and link to the full context.'
 subtitle: Common questions and errors across the submission journey
 ---
 
@@ -15,6 +16,16 @@ from, so you can jump to the full context.
 
 Can't find what you're looking for, or need to reach a person? See
 [Support](support.qmd).
+
+## Any step
+
+<details>
+<summary>Can I use an AI assistant?</summary>
+
+Yes, if you want to. Tell it to read this manual with the instruction on
+[Using an AI assistant](ai-assistant.qmd); it then answers from the current
+manual instead of from memory.
+</details>
 
 ## GitHub access
 

@@ -1,5 +1,6 @@
 ---
 title: Submission manual (clinical)
+agent-summary: 'Read first: the four submission paths and how to choose one, the GitHub access you need before you start, and the metadata version the manual describes.'
 ---
 
 This manual describes four ways to submit a dataset to BigPicture. Each ends

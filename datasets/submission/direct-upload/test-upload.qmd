@@ -1,5 +1,6 @@
 ---
 title: Test upload (staging)
+agent-summary: 'Read before the real upload: how to upload a small test dataset to staging first.'
 ---
 
 Before the real upload, upload a small test dataset to the **staging**

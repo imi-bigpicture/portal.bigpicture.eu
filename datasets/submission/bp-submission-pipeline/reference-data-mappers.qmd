@@ -1,5 +1,6 @@
 ---
 title: "mappers.xlsx"
+agent-summary: 'Read when creating or fixing `mappers.xlsx`, including the `No mapping for "<value>"` error and invalid items in the curation UI.'
 ---
 
 `mappers.xlsx` translates your site's local short codes (staining names,

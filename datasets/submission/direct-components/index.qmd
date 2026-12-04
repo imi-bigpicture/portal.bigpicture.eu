@@ -1,5 +1,6 @@
 ---
 title: Direct components
+agent-summary: 'Read when you want to run the BigPicture submodules yourself instead of through bp-submission-pipeline: what they are and how they fit together.'
 subtitle: Run the BigPicture submodules yourself, without the pipeline orchestration
 ---
 

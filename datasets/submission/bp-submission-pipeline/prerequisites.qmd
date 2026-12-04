@@ -1,5 +1,6 @@
 ---
 title: Prerequisites
+agent-summary: 'Read when installing the six tools Path 1 needs (Docker + Compose v2, Git, gh, make, OpenSSL, Python 3.12+), with install and verify commands per OS.'
 ---
 
 Before you can run the submission pipeline your machine needs six tools:

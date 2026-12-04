@@ -1,5 +1,6 @@
 ---
 title: Prepare for production
+agent-summary: 'Read when switching from a successful staging upload to the first production submission: the credentials and settings to change.'
 ---
 
 Once you have successfully uploaded a **staging** test dataset, you need to switch

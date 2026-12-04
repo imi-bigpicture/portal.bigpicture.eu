@@ -1,5 +1,6 @@
 ---
 title: Upload (sda-cli)
+agent-summary: 'Read when encrypting a prepared dataset and uploading it to your BigPicture inbox with sda-cli.'
 ---
 
 <!-- Keeps prev/next inside the path (last page of Path 4); rules in custom.scss. -->

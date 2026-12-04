@@ -83,6 +83,7 @@ Start every operator page from this shape:
 ```markdown
 ---
 title: <Short imperative title>
+agent-summary: 'Read when <the situation this page is for>.'
 ---
 
 One or two sentences: what this step accomplishes and why.
@@ -103,6 +104,23 @@ One or two sentences: what this step accomplishes and why.
 
 The **« Prev / Next »** navigation is automatic — it comes from the sidebar order
 in `_quarto.yml`, so you never hand-write next-step links.
+
+### 4. The `agent-summary` key
+
+Every page in the submission sidebar needs an `agent-summary` in its front
+matter: one line that says **when to read the page**, for example
+`'Read when a bundle fails validation.'` Keep it on one line and quote it, since
+it often contains a colon.
+
+Operators' AI assistants use it to pick the right page from the
+[Submission manual extract](https://portal.bigpicture.eu/datasets/submission/llms.txt).
+`_scripts/submission-llms-txt.ts` builds that index after each render, in
+sidebar order, and the render fails if a sidebar page has no `agent-summary`.
+A page that is not in the sidebar is left out of the index without a warning.
+
+Quarto generates each page's Markdown version (`.llms.md`) itself; don't add
+assistant-only content with `content-visible when-format="llms-txt"`, so that
+it says the same as the web page.
 
 ## Contact addresses
 

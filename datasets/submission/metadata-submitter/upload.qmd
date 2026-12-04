@@ -1,5 +1,6 @@
 ---
 title: Upload
+agent-summary: 'Read when creating, checking, updating and publishing a submission through the SD Submit API, and uploading its data files.'
 ---
 
 <!-- Keeps prev/next inside the path (last page of Path 3); rules in custom.scss. -->

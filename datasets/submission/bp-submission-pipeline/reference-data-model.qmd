@@ -1,5 +1,6 @@
 ---
 title: "model.json"
+agent-summary: 'Read when placing the default `model.json`, or when building a site-specific one.'
 ---
 
 Place the provided default `model.json` in `PIPELINE_REFDATA_DIR` so the
