@@ -4,7 +4,7 @@ This section provides guidelines on the necessary steps to download data from Bi
 
 ## Get access to a dataset
 
-The first step to download data from Big Picture is to get access to the dataset the user is interested in. This can be done by visiting REMS [here](https://bp-rems.sd.csc.fi/). Log in, choose the datasets of interest and add them to the cart. After that, the user can apply for access, fill in the form and send the application. The user needs to wait for approval from the data access committee (DAC) and after it has been approved the user can download the datasets.
+The first step to download data from BigPicture is to get access to the dataset the user is interested in. [Apply in REMS](../../datasets/apply/applying-for-access.llms.md) explains how to apply and what happens to the application.
 
 ## Preparation for downloading data
 

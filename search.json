@@ -171,7 +171,7 @@
     "href": "datasets/download/downloading-data.html#get-access-to-a-dataset",
     "title": "Download guide",
     "section": "Get access to a dataset",
-    "text": "Get access to a dataset\nThe first step to download data from Big Picture is to get access to the dataset the user is interested in. This can be done by visiting REMS here. Log in, choose the datasets of interest and add them to the cart. After that, the user can apply for access, fill in the form and send the application. The user needs to wait for approval from the data access committee (DAC) and after it has been approved the user can download the datasets."
+    "text": "Get access to a dataset\nThe first step to download data from BigPicture is to get access to the dataset the user is interested in. Apply in REMS explains how to apply and what happens to the application."
   },
   {
     "objectID": "datasets/download/downloading-data.html#preparation-for-downloading-data",
@@ -1221,137 +1221,256 @@
     ]
   },
   {
-    "objectID": "datasets/browse/index.html",
-    "href": "datasets/browse/index.html",
-    "title": "Browse",
+    "objectID": "datasets/apply/applying-for-access.html",
+    "href": "datasets/apply/applying-for-access.html",
+    "title": "Apply in REMS",
     "section": "",
-    "text": "Landing pages website root"
+    "text": "You apply for access to BigPicture datasets in REMS.\nThis page explains what applying involves. The data access committee (DAC) reviews every application, and you can download a dataset only after your application for it has been approved."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Bigpicture",
+    "objectID": "datasets/apply/applying-for-access.html#log-in-with-ls-aai",
+    "href": "datasets/apply/applying-for-access.html#log-in-with-ls-aai",
+    "title": "Apply in REMS",
+    "section": "Log in with LS AAI",
+    "text": "Log in with LS AAI\nYou log in to REMS with your LS AAI account. LS AAI is your BigPicture account; you also use it later to get your credentials for downloading.\nTo register for an LS AAI account, follow the LS AAI Registration Guide on the BigPicture SharePoint. You need access to the SharePoint to open it. If you cannot open it, ask the Service Desk."
+  },
+  {
+    "objectID": "datasets/apply/applying-for-access.html#choose-datasets-and-send-the-application",
+    "href": "datasets/apply/applying-for-access.html#choose-datasets-and-send-the-application",
+    "title": "Apply in REMS",
+    "section": "Choose datasets and send the application",
+    "text": "Choose datasets and send the application\nTo see what a dataset contains before you apply, browse the datasets. Then, in REMS:\n\nChoose the datasets you are interested in and add them to the cart.\nFrom the cart, apply for access.\nFill in the form and send the application."
+  },
+  {
+    "objectID": "datasets/apply/applying-for-access.html#what-happens-to-your-application",
+    "href": "datasets/apply/applying-for-access.html#what-happens-to-your-application",
+    "title": "Apply in REMS",
+    "section": "What happens to your application",
+    "text": "What happens to your application\nAfter you send it, your application goes to the DAC, which reviews it. You wait for the DAC’s decision.\nOnce the DAC has approved your application, you will receive an email from REMS. It will contain link to the the Download guide as well. DAC may also request for more information or reject the application."
+  },
+  {
+    "objectID": "datasets/apply/applying-for-access.html#faq",
+    "href": "datasets/apply/applying-for-access.html#faq",
+    "title": "Apply in REMS",
+    "section": "FAQ",
+    "text": "FAQ\n\n\nI can’t see a dataset in sda-cli\n\nsda-cli lists only the datasets you have access to, so a dataset appears there only after the DAC has approved your application for it. See Check access in the Download guide.\n\n\n\nThe login asks me for MFA\n\nLogging in to get your download credentials requires multi-factor authentication (MFA). If your home organization doesn’t already provide MFA, set it up in LS AAI, then log in again.\n\n\n\nThe login says “Access denied”\n\nIf the login portal for your download credentials says “Access denied”, your LS AAI account isn’t set up the way BigPicture needs. Common causes: your LS AAI membership has expired, or you logged in with a different identity provider than the one you registered with. The Troubleshooting section of the LS AAI Registration Guide lists the causes and fixes.\n\nFor other questions about applying, contact the Service Desk."
+  },
+  {
+    "objectID": "datasets/plan-a-contribution.html",
+    "href": "datasets/plan-a-contribution.html",
+    "title": "Plan a contribution",
     "section": "",
-    "text": "Maintenence Window 2026-12-07\n\nUpcomming maintenance window\nUploads and downloads will temporarily be halted during the maintenence stop (you will get a connection error), it will be possible to resume once we are done.\n\n\nWhat changes →\n\n\n\n\n Explore data Explore services Access data Access models Contribute data\n\n\n\n Browse datasets\n\n Archive status\n Data exploration services\n\n\n\n\n All services\n Data exploration services\n Data access services\n Data contributing services\n\n\n\n\n Browse datasets\n Apply in REMS\n Download guide\n Data access services\n\n\n\n\n Source code\n Cytomine\n\n\n\n\n Plan a contribution\n Submission manual (clinical)\n Data contributing services\n\n\n\n\n\nMaintenance windows · About Bigpicture"
+    "text": "Before your site contributes a dataset, it needs approval and a few agreements in place. The Data Contribution Guideline describes every step. It’s on the BigPicture SharePoint. No access? Email the servicedesk.\nThe guideline is the authoritative version. This page only gives an overview."
   },
   {
-    "objectID": "changelogs/changelog-2025-03-03.html",
-    "href": "changelogs/changelog-2025-03-03.html",
-    "title": "BigPicture Changelog 2025-03-03",
+    "objectID": "datasets/plan-a-contribution.html#start-with-the-checklist",
+    "href": "datasets/plan-a-contribution.html#start-with-the-checklist",
+    "title": "Plan a contribution",
+    "section": "Start with the checklist",
+    "text": "Start with the checklist\nThe guideline opens with a checklist. Its five sections:\n\nApplication for data submission: check that your dataset fits BigPicture, and get approval to start preparing it.\nEthical & legal requirements: the approvals, checks and agreements your site arranges before submitting.\nRegistration, authentication & authorization: set up your organisation so its people can log in to BigPicture services. For individual accounts, see Before you start.\nData preparation: extract, curate and convert the slides and metadata. Your technical person does this, following the Submission manual.\nUploading data: upload the dataset to the archive. Also done by your technical person, with the Submission manual."
+  },
+  {
+    "objectID": "changelogs/changelog-2025-12-16.html",
+    "href": "changelogs/changelog-2025-12-16.html",
+    "title": "BigPicture Changelog 2025-12-16",
     "section": "",
-    "text": "Update OIDC library by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/946\nServer public key as a base64 encoded string by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/947\nMake the TTL of the resigned token configurable by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/944\nEnable configurable TTL for resigned OIDC token by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1109"
+    "text": "[sda-admin] Using UUID for ingest and finalize by @kostas-kou in https://github.com/neicnordic/sensitive-data-archive/pull/2026\n[SDA] ingestion pipeline database improvements by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2115\n[SDA] bugfix fix sda-download range header issues by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2126\n[SDA] bugfix correlation_id_deprecation_mig_fix by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2134\n[SDA] Prevent starting with an old DB schema by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/2138\n\nFull Changelog: https://github.com/neicnordic/sensitive-data-archive/compare/v3.0.31…v3.1.0"
   },
   {
-    "objectID": "changelogs/changelog-2025-03-03.html#auth",
-    "href": "changelogs/changelog-2025-03-03.html#auth",
-    "title": "BigPicture Changelog 2025-03-03",
+    "objectID": "changelogs/changelog-2025-12-16.html#whats-changed",
+    "href": "changelogs/changelog-2025-12-16.html#whats-changed",
+    "title": "BigPicture Changelog 2025-12-16",
     "section": "",
-    "text": "Update OIDC library by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/946\nServer public key as a base64 encoded string by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/947\nMake the TTL of the resigned token configurable by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/944\nEnable configurable TTL for resigned OIDC token by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1109"
+    "text": "[sda-admin] Using UUID for ingest and finalize by @kostas-kou in https://github.com/neicnordic/sensitive-data-archive/pull/2026\n[SDA] ingestion pipeline database improvements by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2115\n[SDA] bugfix fix sda-download range header issues by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2126\n[SDA] bugfix correlation_id_deprecation_mig_fix by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2134\n[SDA] Prevent starting with an old DB schema by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/2138\n\nFull Changelog: https://github.com/neicnordic/sensitive-data-archive/compare/v3.0.31…v3.1.0"
   },
   {
-    "objectID": "changelogs/changelog-2025-03-03.html#download",
-    "href": "changelogs/changelog-2025-03-03.html#download",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "Download",
-    "text": "Download\n\nFeat: configurable allow uncrypted download by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/887\nUpdate the metadata from the sda-download API by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/923\nIgnore trailing slashes in ISS and JKU URLs by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/949\nHealth head request for download by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/978\nUpdate readme for the download api by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/967\nAdd grpc healthcheck by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/988\nUpgrade ristretto to v1.0.0 by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1081"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-03-03.html#admin-api",
-    "href": "changelogs/changelog-2025-03-03.html#admin-api",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "Admin API",
-    "text": "Admin API\n\nAdmin API Service by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/955, https://github.com/neicnordic/sensitive-data-archive/pull/956, https://github.com/neicnordic/sensitive-data-archive/pull/983\nAdd some basic sanity checking when creating a dataset by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1111\nExpand key hash actions by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1107\nAdd c4gh hash keys by @kostas-kou in https://github.com/neicnordic/sensitive-data-archive/pull/1084\nAdd a RBAC solution by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1115\nAdd sanity checks when releasing a dataset. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1080"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-03-03.html#s3inbox",
-    "href": "changelogs/changelog-2025-03-03.html#s3inbox",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "S3Inbox",
-    "text": "S3Inbox\n\nSupport http head requests to s3inbox’s healthcheck by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/977\nTls for the health endpoint by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/993\nRun healthchecks in main process by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1025\nDisallow reserved characters by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/965"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-03-03.html#sda-admin-cli",
-    "href": "changelogs/changelog-2025-03-03.html#sda-admin-cli",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "sda-admin CLI",
-    "text": "sda-admin CLI\n\nSda-admin cli by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1026\nAdd key hash handling by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1108\nAdd user to create dataset command by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1114"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-03-03.html#sda",
-    "href": "changelogs/changelog-2025-03-03.html#sda",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "SDA",
-    "text": "SDA\n\nAdd timestamp to MQ messages by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/943\nImport LICENSE from previous repository by @viklund in https://github.com/neicnordic/sensitive-data-archive/pull/1039\nUpdate CONTRIBUTING to be on par with the NeIC handbook by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1006\nUpdate api.md by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1016\nUse go 1.23 by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1046\nResolve deprecation in AWS library by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/894\nAdd checks for integer overflows by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1001"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-03-03.html#github-actions",
-    "href": "changelogs/changelog-2025-03-03.html#github-actions",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "Github actions",
-    "text": "Github actions\n\nRemove obsolete doc update workflow by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/969"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-03-03.html#database",
-    "href": "changelogs/changelog-2025-03-03.html#database",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "Database",
-    "text": "Database\n\nAdd key hash to the files table by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/994\nGrant select permission to role “download” on dataset_event_log table by @Parisa68 in https://github.com/neicnordic/sensitive-data-archive/pull/989\nRestore lega_in and lega_out password setting by @Parisa68 in https://github.com/neicnordic/sensitive-data-archive/pull/916\nAdd missing entry from dbschema_version by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1110"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-03-03.html#sftp-inbox",
-    "href": "changelogs/changelog-2025-03-03.html#sftp-inbox",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "SFTP-inbox",
-    "text": "SFTP-inbox\n\nChange sftp-inbox path to sda-sftp-inbox by @Parisa68 in https://github.com/neicnordic/sensitive-data-archive/pull/1015"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-03-03.html#sda-doa",
-    "href": "changelogs/changelog-2025-03-03.html#sda-doa",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "SDA-DOA",
-    "text": "SDA-DOA\n\nMerge sda-doa by @Parisa68 in https://github.com/neicnordic/sensitive-data-archive/pull/876"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-03-03.html#ingest",
-    "href": "changelogs/changelog-2025-03-03.html#ingest",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "Ingest",
-    "text": "Ingest\n\nStore keyhash for ingested files by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1126\nFix: prevent endless logging from finalize by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1082"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-03-03.html#charts",
-    "href": "changelogs/changelog-2025-03-03.html#charts",
-    "title": "BigPicture Changelog 2025-03-03",
-    "section": "Charts",
-    "text": "Charts\n\nFix sync and sync-api deployments by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/867\nAdd charts install instructions readme by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/971\nFeature/admin api charts by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/972\nAdd nginx-affinity label to ingress templates in the SDA-SVC chart. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/904\nAdd more review suggestions for chart README by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/984"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-06-09.html",
-    "href": "changelogs/changelog-2025-06-09.html",
-    "title": "BigPicture Changelog 2025-06-09",
+    "objectID": "changelogs/changelog-2026-12-07.html",
+    "href": "changelogs/changelog-2026-12-07.html",
+    "title": "BigPicture Changelog 2026-12-07",
     "section": "",
-    "text": "List datasets by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1119\nAdd endpoint to re-verify an entire dataset by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1121\nEnable re-verification of a file by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1120\nDelete file by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/1122"
+    "text": "Release of metadata-submitter for use by submitters\n\nIn 2027-02, the current submission processes will be deprecated and will be replaced solely by the use of the metadata-submitter, until then the two processes will operate in parallel.\n\nRelease of the download UI\n\nAvailable at https://download-ui.bp.nbis.se/\n\nAdd deployment of Dataset On Demand Backend service for pilot testing\nEnable additional operational observability features\nPrepare download-v1 for deprecation by updating the download URLs\n\nMove “download v1” URL from https://download.bp.nbis.se to https://download-v1.bp.nbis.se\nMove “download v2” URL from https://download-v2.bp.nbis.se to https://download.bp.nbis.se"
   },
   {
-    "objectID": "changelogs/changelog-2025-06-09.html#admin-api",
-    "href": "changelogs/changelog-2025-06-09.html#admin-api",
-    "title": "BigPicture Changelog 2025-06-09",
+    "objectID": "changelogs/changelog-2026-12-07.html#sda",
+    "href": "changelogs/changelog-2026-12-07.html#sda",
+    "title": "BigPicture Changelog 2026-12-07",
+    "section": "sda",
+    "text": "sda\nUpgrade from v4.0.2 to v4.1.0\nSee the v4.1.0 changelog for full detailed list of changes."
+  },
+  {
+    "objectID": "changelogs/changelog-2026-12-07.html#sda-helm-chart",
+    "href": "changelogs/changelog-2026-12-07.html#sda-helm-chart",
+    "title": "BigPicture Changelog 2026-12-07",
+    "section": "sda helm chart:",
+    "text": "sda helm chart:\nUpgrade from 5.0.1 to 5.1.0\nSee the v5.1.0 changelog for full detailed list of changes."
+  },
+  {
+    "objectID": "changelogs/changelog-2025-10-06.html",
+    "href": "changelogs/changelog-2025-10-06.html",
+    "title": "BigPicture Changelog 2025-10-06",
     "section": "",
-    "text": "List datasets by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1119\nAdd endpoint to re-verify an entire dataset by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1121\nEnable re-verification of a file by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1120\nDelete file by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/1122"
+    "text": "Return stable ID as part of the file info response. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1506\nDownload re-encrypted file from the inbox by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1627\nOptimize db queries for /users and /files by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1792\nReduce verbose logging from GIN by @zeidlitz in https://github.com/neicnordic/sensitive-data-archive/pull/1799\nExplicit audit trail in the logs by @zeidlitz in https://github.com/neicnordic/sensitive-data-archive/issues/1847\nUse fileids instead of paths when working with the repository by @kostas-kou in https://github.com/neicnordic/sensitive-data-archive/pull/1934\nSpecify dataset when listing files by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1903"
   },
   {
-    "objectID": "changelogs/changelog-2025-06-09.html#auth",
-    "href": "changelogs/changelog-2025-06-09.html#auth",
-    "title": "BigPicture Changelog 2025-06-09",
+    "objectID": "changelogs/changelog-2025-10-06.html#admin-api",
+    "href": "changelogs/changelog-2025-10-06.html#admin-api",
+    "title": "BigPicture Changelog 2025-10-06",
+    "section": "",
+    "text": "Return stable ID as part of the file info response. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1506\nDownload re-encrypted file from the inbox by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1627\nOptimize db queries for /users and /files by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1792\nReduce verbose logging from GIN by @zeidlitz in https://github.com/neicnordic/sensitive-data-archive/pull/1799\nExplicit audit trail in the logs by @zeidlitz in https://github.com/neicnordic/sensitive-data-archive/issues/1847\nUse fileids instead of paths when working with the repository by @kostas-kou in https://github.com/neicnordic/sensitive-data-archive/pull/1934\nSpecify dataset when listing files by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1903"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-10-06.html#auth",
+    "href": "changelogs/changelog-2025-10-06.html#auth",
+    "title": "BigPicture Changelog 2025-10-06",
     "section": "Auth",
-    "text": "Auth\n\nSave userinfo to db by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1099"
+    "text": "Auth\n\nServe both raw (for download) and resigned (for upload) tokens by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1362\nFix blank page on failed ega login by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1460"
   },
   {
-    "objectID": "changelogs/changelog-2025-06-09.html#ingest",
-    "href": "changelogs/changelog-2025-06-09.html#ingest",
-    "title": "BigPicture Changelog 2025-06-09",
+    "objectID": "changelogs/changelog-2025-10-06.html#finalize",
+    "href": "changelogs/changelog-2025-10-06.html#finalize",
+    "title": "BigPicture Changelog 2025-10-06",
+    "section": "Finalize",
+    "text": "Finalize\n\nAllow starting without backup enabled by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1879"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-10-06.html#download",
+    "href": "changelogs/changelog-2025-10-06.html#download",
+    "title": "BigPicture Changelog 2025-10-06",
+    "section": "Download",
+    "text": "Download\n\nConfigurable s3 endpoint for download by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1163\nTidier gin logs by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1266\nFix/latest linter suggestions by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1790"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-10-06.html#ingest",
+    "href": "changelogs/changelog-2025-10-06.html#ingest",
+    "title": "BigPicture Changelog 2025-10-06",
     "section": "Ingest",
-    "text": "Ingest\n\nCheck for keyhash on startup by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/1189"
+    "text": "Ingest\n\nSupport multiple C4GH keys by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1197\nWait for delays from s3 by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1483\nRefactor main work loop by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1526\nEnsure cryp4gh keys are loaded on startup. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1663\nRegister configured C4GH keys on startup by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1794"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-10-06.html#s3inbox",
+    "href": "changelogs/changelog-2025-10-06.html#s3inbox",
+    "title": "BigPicture Changelog 2025-10-06",
+    "section": "S3Inbox",
+    "text": "S3Inbox\n\nPersist fileID over changes of the service instance by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1357\nSend remove message on overwrite by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1543\nStore uploaded file size in db by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1571"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-10-06.html#verify",
+    "href": "changelogs/changelog-2025-10-06.html#verify",
+    "title": "BigPicture Changelog 2025-10-06",
+    "section": "Verify",
+    "text": "Verify\n\nSupport multiple private keys by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1235\nMore robust against getting stuck in broker message loops by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1600"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-10-06.html#common",
+    "href": "changelogs/changelog-2025-10-06.html#common",
+    "title": "BigPicture Changelog 2025-10-06",
+    "section": "Common",
+    "text": "Common\n\nUpdate Go to version 1.24 by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1429\nAdd test step to append files to a dataset. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1507\nUpdate constraint to also include the submission user by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1594\nAdjust log levels by @zeidlitz in https://github.com/neicnordic/sensitive-data-archive/pull/1764\nRemove string concatenations from SQL queries. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1797\nEnsure all switches have a default case by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1818\nInclude file-id in loginfo by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1857\nDo not leak submitter ids from download by @jbygdell and @MalinAhlberg https://github.com/neicnordic/sensitive-data-archive/pull/1601\nInclude fileid in log information by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1857"
+  },
+  {
+    "objectID": "changelogs/changelog-2026-10-05.html",
+    "href": "changelogs/changelog-2026-10-05.html",
+    "title": "BigPicture Changelog 2026-10-05",
+    "section": "",
+    "text": "Add support for submission of datasets following Metadata Standard v3.0.0\nAdd deployment of metadata-submitter service for pilot testing\nAdd MFA requirement when logging in to acquire download or upload token\nAdd deployment of download-v2 service along side download(v1)\nDownload(v1) can utilize multiple buckets so no need for the download2.bp.nbis.se endpoint\nUse finalize backup functionality for file backups instead of sync service"
+  },
+  {
+    "objectID": "changelogs/changelog-2026-10-05.html#sda",
+    "href": "changelogs/changelog-2026-10-05.html#sda",
+    "title": "BigPicture Changelog 2026-10-05",
+    "section": "sda",
+    "text": "sda\nUpgrade from v3.1.66 to v4.0.2\nSee\n\nv3.1.67 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.67\nv3.1.68 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.68\nv3.1.69 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.69\nv3.1.70 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.70\nv3.1.71 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.71\nv3.1.72 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.72\nv3.1.73 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.73\nv4.0.0 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v4.0.0\nv4.0.1 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v4.0.1\nv4.0.2 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v4.0.2\n\nfor full detailed list of changes."
+  },
+  {
+    "objectID": "changelogs/changelog-2026-10-05.html#sda-helm-chart",
+    "href": "changelogs/changelog-2026-10-05.html#sda-helm-chart",
+    "title": "BigPicture Changelog 2026-10-05",
+    "section": "sda helm chart:",
+    "text": "sda helm chart:\nUpgrade from 3.4.1 to 5.0.1\nSee\n\n3.4.2 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-3.4.2\n3.4.3 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-3.4.3\n3.4.4 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-3.4.4\n4.0.0 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-4.0.0\n5.0.0 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-5.0.0\n5.0.1 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-5.0.1\n\nfor full detailed list of changes."
+  },
+  {
+    "objectID": "models/access/cytomine.html",
+    "href": "models/access/cytomine.html",
+    "title": "Models on Cytomine",
+    "section": "",
+    "text": "More information will follow."
+  },
+  {
+    "objectID": "metrics/index.html",
+    "href": "metrics/index.html",
+    "title": "Repository Metrics",
+    "section": "",
+    "text": "Metrics displayed for datasets that are clinical and anonymized. Datasets that are non-clinical or contain personal data currently not included."
+  },
+  {
+    "objectID": "models/access/source-code.html",
+    "href": "models/access/source-code.html",
+    "title": "Model source code",
+    "section": "",
+    "text": "More information will follow."
+  },
+  {
+    "objectID": "maintenance_window.html",
+    "href": "maintenance_window.html",
+    "title": "Maintenance windows",
+    "section": "",
+    "text": "On Monday 7th of December, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished.\nMain user facing changes:\n\nRelease of metadata-submitter for use by submitters\n\nIn 2027-02, the current submission processes will be deprecated and will be replaced solely by the use of the metadata-submitter, until then the two processes will operate in parallel.\n\nRelease of the download UI\n\nAvailable at https://download-ui.bp.nbis.se/\n\nPrepare download-v1 for deprecation by updating the download URLs\n\nMove “download v1” URL from https://download.bp.nbis.se to https://download-v1.bp.nbis.se\nMove “download v2” URL from https://download-v2.bp.nbis.se to https://download.bp.nbis.se\n\n\nDetailed Changelog"
+  },
+  {
+    "objectID": "maintenance_window.html#section",
+    "href": "maintenance_window.html#section",
+    "title": "Maintenance windows",
+    "section": "",
+    "text": "On Monday 7th of December, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished.\nMain user facing changes:\n\nRelease of metadata-submitter for use by submitters\n\nIn 2027-02, the current submission processes will be deprecated and will be replaced solely by the use of the metadata-submitter, until then the two processes will operate in parallel.\n\nRelease of the download UI\n\nAvailable at https://download-ui.bp.nbis.se/\n\nPrepare download-v1 for deprecation by updating the download URLs\n\nMove “download v1” URL from https://download.bp.nbis.se to https://download-v1.bp.nbis.se\nMove “download v2” URL from https://download-v2.bp.nbis.se to https://download.bp.nbis.se\n\n\nDetailed Changelog"
+  },
+  {
+    "objectID": "maintenance_window.html#section-1",
+    "href": "maintenance_window.html#section-1",
+    "title": "Maintenance windows",
+    "section": "2026-10-05",
+    "text": "2026-10-05\nOn Monday 5th of October, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished.\nMain user facing changes: * MFA is required when logging in to acquire download or upload token. * Download(v1) can utilize multiple buckets so no need for the download2.bp.nbis.se endpoint.\nDetailed Changelog"
+  },
+  {
+    "objectID": "maintenance_window.html#section-2",
+    "href": "maintenance_window.html#section-2",
+    "title": "Maintenance windows",
+    "section": "2026-06-01",
+    "text": "2026-06-01\nThis update focuses on backend scalability (enabling multiple storage backends) and enhanced security (key rotation and expiry). There are no major functional changes for end-users, though some API error handling and download stability improvements are included.\nWe’re also planning to start demo a new download service, but the current download will continue to be the primary method for download of datasets.\nDetailed Changelog"
+  },
+  {
+    "objectID": "maintenance_window.html#section-3",
+    "href": "maintenance_window.html#section-3",
+    "title": "Maintenance windows",
+    "section": "2025-12-16",
+    "text": "2025-12-16\nExtraordinary maintenence window on the 16th to improve database performance. This will speed up submission handling a lot. Detailed changelog will come.\nDetailed Changelog"
+  },
+  {
+    "objectID": "maintenance_window.html#section-4",
+    "href": "maintenance_window.html#section-4",
+    "title": "Maintenance windows",
+    "section": "2025-10-06",
+    "text": "2025-10-06\nOn Monday 6th of October, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished. Maintenance work will mainly consist of updating running services to their latest stable version.\nThis time there will be no user facing changes, we will add an option for administrators to be able to re-verify uploaded files in the system.\nDetailed Changelog"
+  },
+  {
+    "objectID": "maintenance_window.html#section-5",
+    "href": "maintenance_window.html#section-5",
+    "title": "Maintenance windows",
+    "section": "2025-06-09",
+    "text": "2025-06-09\nOn Monday 9th of June, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished. Maintenance work will mainly consist of updating running services to their latest stable version.\nThis time there will be no user facing changes, we will add an option for administrators to be able to re-verify uploaded files in the system.\nDetailed Changelog"
+  },
+  {
+    "objectID": "maintenance_window.html#section-6",
+    "href": "maintenance_window.html#section-6",
+    "title": "Maintenance windows",
+    "section": "2025-03-03",
+    "text": "2025-03-03\nOn Monday 3rd of March, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished. Maintenance work will mainly consist of updating running services to their latest stable version.\nWhile this update is mostly for updating our internal services to improve submission automation there is on change to services that are relevant to BigPicture users are listed below.\n\nThe repository’s public key is now available as a base64 encoded string form the login pages info endpoint https://login.bp.nbis.se/info\n\nDetailed Changelog"
+  },
+  {
+    "objectID": "maintenance_window.html#section-7",
+    "href": "maintenance_window.html#section-7",
+    "title": "Maintenance windows",
+    "section": "2024-09-30",
+    "text": "2024-09-30\nOn Monday 30th of September, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished. Maintenance work will mainly consist of updating running services to their latest stable version.\nChanges to services that are relevant to BigPicture users and/or the helpdesk team are listed below.\n\nSDA Download: New service for accessing datasets in the BigPicture repository. Now it’s not necessary to use the work-around with sending emails and public keys but instead once you’ve gotten access to a dataset in REMS you can access it directly via sda-cli (version 0.1.2). The download service currently supports downloading both decrypted files or files encrypted with your public key directly to your environment.\nSDA CLI: It is now possible to provide the the authentication token in the environment instead of having it in the configuration file (version 0.1.3).\nSDA Login: Correct branding for authentication services in the login portal"
   },
   {
     "objectID": "changelogs/changelog-2026-06-01.html",
@@ -1445,221 +1564,137 @@
     "text": "Common\n\nUpdate Go to version 1.25. By @jBygdell in https://github.com/neicnordic/sensitive-data-archive/pull/2276\nNew multiple storage backends library. By @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2162\n\nFix bug in library to support TLS. By @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2217\n\nFix linter issues across multiple services. By @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2257\nAdd RotateKey service documentation to the sda documentation. By @jBygdell in https://github.com/neicnordic/sensitive-data-archive/pull/2288"
   },
   {
-    "objectID": "maintenance_window.html",
-    "href": "maintenance_window.html",
-    "title": "Maintenance windows",
+    "objectID": "changelogs/changelog-2025-06-09.html",
+    "href": "changelogs/changelog-2025-06-09.html",
+    "title": "BigPicture Changelog 2025-06-09",
     "section": "",
-    "text": "On Monday 7th of December, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished.\nMain user facing changes:\n\nRelease of metadata-submitter for use by submitters\n\nIn 2027-02, the current submission processes will be deprecated and will be replaced solely by the use of the metadata-submitter, until then the two processes will operate in parallel.\n\nRelease of the download UI\n\nAvailable at https://download-ui.bp.nbis.se/\n\nPrepare download-v1 for deprecation by updating the download URLs\n\nMove “download v1” URL from https://download.bp.nbis.se to https://download-v1.bp.nbis.se\nMove “download v2” URL from https://download-v2.bp.nbis.se to https://download.bp.nbis.se\n\n\nDetailed Changelog"
+    "text": "List datasets by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1119\nAdd endpoint to re-verify an entire dataset by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1121\nEnable re-verification of a file by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1120\nDelete file by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/1122"
   },
   {
-    "objectID": "maintenance_window.html#section",
-    "href": "maintenance_window.html#section",
-    "title": "Maintenance windows",
+    "objectID": "changelogs/changelog-2025-06-09.html#admin-api",
+    "href": "changelogs/changelog-2025-06-09.html#admin-api",
+    "title": "BigPicture Changelog 2025-06-09",
     "section": "",
-    "text": "On Monday 7th of December, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished.\nMain user facing changes:\n\nRelease of metadata-submitter for use by submitters\n\nIn 2027-02, the current submission processes will be deprecated and will be replaced solely by the use of the metadata-submitter, until then the two processes will operate in parallel.\n\nRelease of the download UI\n\nAvailable at https://download-ui.bp.nbis.se/\n\nPrepare download-v1 for deprecation by updating the download URLs\n\nMove “download v1” URL from https://download.bp.nbis.se to https://download-v1.bp.nbis.se\nMove “download v2” URL from https://download-v2.bp.nbis.se to https://download.bp.nbis.se\n\n\nDetailed Changelog"
+    "text": "List datasets by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1119\nAdd endpoint to re-verify an entire dataset by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1121\nEnable re-verification of a file by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1120\nDelete file by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/1122"
   },
   {
-    "objectID": "maintenance_window.html#section-1",
-    "href": "maintenance_window.html#section-1",
-    "title": "Maintenance windows",
-    "section": "2026-10-05",
-    "text": "2026-10-05\nOn Monday 5th of October, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished.\nMain user facing changes: * MFA is required when logging in to acquire download or upload token. * Download(v1) can utilize multiple buckets so no need for the download2.bp.nbis.se endpoint.\nDetailed Changelog"
-  },
-  {
-    "objectID": "maintenance_window.html#section-2",
-    "href": "maintenance_window.html#section-2",
-    "title": "Maintenance windows",
-    "section": "2026-06-01",
-    "text": "2026-06-01\nThis update focuses on backend scalability (enabling multiple storage backends) and enhanced security (key rotation and expiry). There are no major functional changes for end-users, though some API error handling and download stability improvements are included.\nWe’re also planning to start demo a new download service, but the current download will continue to be the primary method for download of datasets.\nDetailed Changelog"
-  },
-  {
-    "objectID": "maintenance_window.html#section-3",
-    "href": "maintenance_window.html#section-3",
-    "title": "Maintenance windows",
-    "section": "2025-12-16",
-    "text": "2025-12-16\nExtraordinary maintenence window on the 16th to improve database performance. This will speed up submission handling a lot. Detailed changelog will come.\nDetailed Changelog"
-  },
-  {
-    "objectID": "maintenance_window.html#section-4",
-    "href": "maintenance_window.html#section-4",
-    "title": "Maintenance windows",
-    "section": "2025-10-06",
-    "text": "2025-10-06\nOn Monday 6th of October, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished. Maintenance work will mainly consist of updating running services to their latest stable version.\nThis time there will be no user facing changes, we will add an option for administrators to be able to re-verify uploaded files in the system.\nDetailed Changelog"
-  },
-  {
-    "objectID": "maintenance_window.html#section-5",
-    "href": "maintenance_window.html#section-5",
-    "title": "Maintenance windows",
-    "section": "2025-06-09",
-    "text": "2025-06-09\nOn Monday 9th of June, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished. Maintenance work will mainly consist of updating running services to their latest stable version.\nThis time there will be no user facing changes, we will add an option for administrators to be able to re-verify uploaded files in the system.\nDetailed Changelog"
-  },
-  {
-    "objectID": "maintenance_window.html#section-6",
-    "href": "maintenance_window.html#section-6",
-    "title": "Maintenance windows",
-    "section": "2025-03-03",
-    "text": "2025-03-03\nOn Monday 3rd of March, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished. Maintenance work will mainly consist of updating running services to their latest stable version.\nWhile this update is mostly for updating our internal services to improve submission automation there is on change to services that are relevant to BigPicture users are listed below.\n\nThe repository’s public key is now available as a base64 encoded string form the login pages info endpoint https://login.bp.nbis.se/info\n\nDetailed Changelog"
-  },
-  {
-    "objectID": "maintenance_window.html#section-7",
-    "href": "maintenance_window.html#section-7",
-    "title": "Maintenance windows",
-    "section": "2024-09-30",
-    "text": "2024-09-30\nOn Monday 30th of September, we will begin maintenance work on the BigPicuture infrastructure. During this time, disruptions to the availability of SDA services may be observed. We will do our best to keep the downtime to a minimum. A notification will be sent out when work is finished. Maintenance work will mainly consist of updating running services to their latest stable version.\nChanges to services that are relevant to BigPicture users and/or the helpdesk team are listed below.\n\nSDA Download: New service for accessing datasets in the BigPicture repository. Now it’s not necessary to use the work-around with sending emails and public keys but instead once you’ve gotten access to a dataset in REMS you can access it directly via sda-cli (version 0.1.2). The download service currently supports downloading both decrypted files or files encrypted with your public key directly to your environment.\nSDA CLI: It is now possible to provide the the authentication token in the environment instead of having it in the configuration file (version 0.1.3).\nSDA Login: Correct branding for authentication services in the login portal"
-  },
-  {
-    "objectID": "models/access/source-code.html",
-    "href": "models/access/source-code.html",
-    "title": "Model source code",
-    "section": "",
-    "text": "More information will follow."
-  },
-  {
-    "objectID": "metrics/index.html",
-    "href": "metrics/index.html",
-    "title": "Repository Metrics",
-    "section": "",
-    "text": "Metrics displayed for datasets that are clinical and anonymized. Datasets that are non-clinical or contain personal data currently not included."
-  },
-  {
-    "objectID": "models/access/cytomine.html",
-    "href": "models/access/cytomine.html",
-    "title": "Models on Cytomine",
-    "section": "",
-    "text": "More information will follow."
-  },
-  {
-    "objectID": "changelogs/changelog-2026-10-05.html",
-    "href": "changelogs/changelog-2026-10-05.html",
-    "title": "BigPicture Changelog 2026-10-05",
-    "section": "",
-    "text": "Add support for submission of datasets following Metadata Standard v3.0.0\nAdd deployment of metadata-submitter service for pilot testing\nAdd MFA requirement when logging in to acquire download or upload token\nAdd deployment of download-v2 service along side download(v1)\nDownload(v1) can utilize multiple buckets so no need for the download2.bp.nbis.se endpoint\nUse finalize backup functionality for file backups instead of sync service"
-  },
-  {
-    "objectID": "changelogs/changelog-2026-10-05.html#sda",
-    "href": "changelogs/changelog-2026-10-05.html#sda",
-    "title": "BigPicture Changelog 2026-10-05",
-    "section": "sda",
-    "text": "sda\nUpgrade from v3.1.66 to v4.0.2\nSee\n\nv3.1.67 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.67\nv3.1.68 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.68\nv3.1.69 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.69\nv3.1.70 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.70\nv3.1.71 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.71\nv3.1.72 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.72\nv3.1.73 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v3.1.73\nv4.0.0 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v4.0.0\nv4.0.1 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v4.0.1\nv4.0.2 changelog at https://github.com/neicnordic/sensitive-data-archive/releases/tag/v4.0.2\n\nfor full detailed list of changes."
-  },
-  {
-    "objectID": "changelogs/changelog-2026-10-05.html#sda-helm-chart",
-    "href": "changelogs/changelog-2026-10-05.html#sda-helm-chart",
-    "title": "BigPicture Changelog 2026-10-05",
-    "section": "sda helm chart:",
-    "text": "sda helm chart:\nUpgrade from 3.4.1 to 5.0.1\nSee\n\n3.4.2 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-3.4.2\n3.4.3 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-3.4.3\n3.4.4 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-3.4.4\n4.0.0 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-4.0.0\n5.0.0 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-5.0.0\n5.0.1 changelog at https://github.com/neicnordic/sensitive-data-archive/releases#release-sda-svc-5.0.1\n\nfor full detailed list of changes."
-  },
-  {
-    "objectID": "changelogs/changelog-2025-10-06.html",
-    "href": "changelogs/changelog-2025-10-06.html",
-    "title": "BigPicture Changelog 2025-10-06",
-    "section": "",
-    "text": "Return stable ID as part of the file info response. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1506\nDownload re-encrypted file from the inbox by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1627\nOptimize db queries for /users and /files by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1792\nReduce verbose logging from GIN by @zeidlitz in https://github.com/neicnordic/sensitive-data-archive/pull/1799\nExplicit audit trail in the logs by @zeidlitz in https://github.com/neicnordic/sensitive-data-archive/issues/1847\nUse fileids instead of paths when working with the repository by @kostas-kou in https://github.com/neicnordic/sensitive-data-archive/pull/1934\nSpecify dataset when listing files by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1903"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-10-06.html#admin-api",
-    "href": "changelogs/changelog-2025-10-06.html#admin-api",
-    "title": "BigPicture Changelog 2025-10-06",
-    "section": "",
-    "text": "Return stable ID as part of the file info response. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1506\nDownload re-encrypted file from the inbox by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1627\nOptimize db queries for /users and /files by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1792\nReduce verbose logging from GIN by @zeidlitz in https://github.com/neicnordic/sensitive-data-archive/pull/1799\nExplicit audit trail in the logs by @zeidlitz in https://github.com/neicnordic/sensitive-data-archive/issues/1847\nUse fileids instead of paths when working with the repository by @kostas-kou in https://github.com/neicnordic/sensitive-data-archive/pull/1934\nSpecify dataset when listing files by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1903"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-10-06.html#auth",
-    "href": "changelogs/changelog-2025-10-06.html#auth",
-    "title": "BigPicture Changelog 2025-10-06",
+    "objectID": "changelogs/changelog-2025-06-09.html#auth",
+    "href": "changelogs/changelog-2025-06-09.html#auth",
+    "title": "BigPicture Changelog 2025-06-09",
     "section": "Auth",
-    "text": "Auth\n\nServe both raw (for download) and resigned (for upload) tokens by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1362\nFix blank page on failed ega login by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1460"
+    "text": "Auth\n\nSave userinfo to db by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1099"
   },
   {
-    "objectID": "changelogs/changelog-2025-10-06.html#finalize",
-    "href": "changelogs/changelog-2025-10-06.html#finalize",
-    "title": "BigPicture Changelog 2025-10-06",
-    "section": "Finalize",
-    "text": "Finalize\n\nAllow starting without backup enabled by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1879"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-10-06.html#download",
-    "href": "changelogs/changelog-2025-10-06.html#download",
-    "title": "BigPicture Changelog 2025-10-06",
-    "section": "Download",
-    "text": "Download\n\nConfigurable s3 endpoint for download by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1163\nTidier gin logs by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1266\nFix/latest linter suggestions by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1790"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-10-06.html#ingest",
-    "href": "changelogs/changelog-2025-10-06.html#ingest",
-    "title": "BigPicture Changelog 2025-10-06",
+    "objectID": "changelogs/changelog-2025-06-09.html#ingest",
+    "href": "changelogs/changelog-2025-06-09.html#ingest",
+    "title": "BigPicture Changelog 2025-06-09",
     "section": "Ingest",
-    "text": "Ingest\n\nSupport multiple C4GH keys by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1197\nWait for delays from s3 by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1483\nRefactor main work loop by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1526\nEnsure cryp4gh keys are loaded on startup. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1663\nRegister configured C4GH keys on startup by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1794"
+    "text": "Ingest\n\nCheck for keyhash on startup by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/1189"
   },
   {
-    "objectID": "changelogs/changelog-2025-10-06.html#s3inbox",
-    "href": "changelogs/changelog-2025-10-06.html#s3inbox",
-    "title": "BigPicture Changelog 2025-10-06",
+    "objectID": "changelogs/changelog-2025-03-03.html",
+    "href": "changelogs/changelog-2025-03-03.html",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "",
+    "text": "Update OIDC library by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/946\nServer public key as a base64 encoded string by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/947\nMake the TTL of the resigned token configurable by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/944\nEnable configurable TTL for resigned OIDC token by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1109"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-03-03.html#auth",
+    "href": "changelogs/changelog-2025-03-03.html#auth",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "",
+    "text": "Update OIDC library by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/946\nServer public key as a base64 encoded string by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/947\nMake the TTL of the resigned token configurable by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/944\nEnable configurable TTL for resigned OIDC token by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1109"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-03-03.html#download",
+    "href": "changelogs/changelog-2025-03-03.html#download",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "Download",
+    "text": "Download\n\nFeat: configurable allow uncrypted download by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/887\nUpdate the metadata from the sda-download API by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/923\nIgnore trailing slashes in ISS and JKU URLs by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/949\nHealth head request for download by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/978\nUpdate readme for the download api by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/967\nAdd grpc healthcheck by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/988\nUpgrade ristretto to v1.0.0 by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1081"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-03-03.html#admin-api",
+    "href": "changelogs/changelog-2025-03-03.html#admin-api",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "Admin API",
+    "text": "Admin API\n\nAdmin API Service by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/955, https://github.com/neicnordic/sensitive-data-archive/pull/956, https://github.com/neicnordic/sensitive-data-archive/pull/983\nAdd some basic sanity checking when creating a dataset by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1111\nExpand key hash actions by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1107\nAdd c4gh hash keys by @kostas-kou in https://github.com/neicnordic/sensitive-data-archive/pull/1084\nAdd a RBAC solution by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1115\nAdd sanity checks when releasing a dataset. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1080"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-03-03.html#s3inbox",
+    "href": "changelogs/changelog-2025-03-03.html#s3inbox",
+    "title": "BigPicture Changelog 2025-03-03",
     "section": "S3Inbox",
-    "text": "S3Inbox\n\nPersist fileID over changes of the service instance by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1357\nSend remove message on overwrite by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1543\nStore uploaded file size in db by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1571"
+    "text": "S3Inbox\n\nSupport http head requests to s3inbox’s healthcheck by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/977\nTls for the health endpoint by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/993\nRun healthchecks in main process by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1025\nDisallow reserved characters by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/965"
   },
   {
-    "objectID": "changelogs/changelog-2025-10-06.html#verify",
-    "href": "changelogs/changelog-2025-10-06.html#verify",
-    "title": "BigPicture Changelog 2025-10-06",
-    "section": "Verify",
-    "text": "Verify\n\nSupport multiple private keys by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1235\nMore robust against getting stuck in broker message loops by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1600"
+    "objectID": "changelogs/changelog-2025-03-03.html#sda-admin-cli",
+    "href": "changelogs/changelog-2025-03-03.html#sda-admin-cli",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "sda-admin CLI",
+    "text": "sda-admin CLI\n\nSda-admin cli by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1026\nAdd key hash handling by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1108\nAdd user to create dataset command by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1114"
   },
   {
-    "objectID": "changelogs/changelog-2025-10-06.html#common",
-    "href": "changelogs/changelog-2025-10-06.html#common",
-    "title": "BigPicture Changelog 2025-10-06",
-    "section": "Common",
-    "text": "Common\n\nUpdate Go to version 1.24 by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1429\nAdd test step to append files to a dataset. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1507\nUpdate constraint to also include the submission user by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1594\nAdjust log levels by @zeidlitz in https://github.com/neicnordic/sensitive-data-archive/pull/1764\nRemove string concatenations from SQL queries. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1797\nEnsure all switches have a default case by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1818\nInclude file-id in loginfo by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1857\nDo not leak submitter ids from download by @jbygdell and @MalinAhlberg https://github.com/neicnordic/sensitive-data-archive/pull/1601\nInclude fileid in log information by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1857"
+    "objectID": "changelogs/changelog-2025-03-03.html#sda",
+    "href": "changelogs/changelog-2025-03-03.html#sda",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "SDA",
+    "text": "SDA\n\nAdd timestamp to MQ messages by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/943\nImport LICENSE from previous repository by @viklund in https://github.com/neicnordic/sensitive-data-archive/pull/1039\nUpdate CONTRIBUTING to be on par with the NeIC handbook by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1006\nUpdate api.md by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/1016\nUse go 1.23 by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1046\nResolve deprecation in AWS library by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/894\nAdd checks for integer overflows by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/1001"
   },
   {
-    "objectID": "changelogs/changelog-2026-12-07.html",
-    "href": "changelogs/changelog-2026-12-07.html",
-    "title": "BigPicture Changelog 2026-12-07",
+    "objectID": "changelogs/changelog-2025-03-03.html#github-actions",
+    "href": "changelogs/changelog-2025-03-03.html#github-actions",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "Github actions",
+    "text": "Github actions\n\nRemove obsolete doc update workflow by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/969"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-03-03.html#database",
+    "href": "changelogs/changelog-2025-03-03.html#database",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "Database",
+    "text": "Database\n\nAdd key hash to the files table by @nanjiangshu in https://github.com/neicnordic/sensitive-data-archive/pull/994\nGrant select permission to role “download” on dataset_event_log table by @Parisa68 in https://github.com/neicnordic/sensitive-data-archive/pull/989\nRestore lega_in and lega_out password setting by @Parisa68 in https://github.com/neicnordic/sensitive-data-archive/pull/916\nAdd missing entry from dbschema_version by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/1110"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-03-03.html#sftp-inbox",
+    "href": "changelogs/changelog-2025-03-03.html#sftp-inbox",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "SFTP-inbox",
+    "text": "SFTP-inbox\n\nChange sftp-inbox path to sda-sftp-inbox by @Parisa68 in https://github.com/neicnordic/sensitive-data-archive/pull/1015"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-03-03.html#sda-doa",
+    "href": "changelogs/changelog-2025-03-03.html#sda-doa",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "SDA-DOA",
+    "text": "SDA-DOA\n\nMerge sda-doa by @Parisa68 in https://github.com/neicnordic/sensitive-data-archive/pull/876"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-03-03.html#ingest",
+    "href": "changelogs/changelog-2025-03-03.html#ingest",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "Ingest",
+    "text": "Ingest\n\nStore keyhash for ingested files by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1126\nFix: prevent endless logging from finalize by @MalinAhlberg in https://github.com/neicnordic/sensitive-data-archive/pull/1082"
+  },
+  {
+    "objectID": "changelogs/changelog-2025-03-03.html#charts",
+    "href": "changelogs/changelog-2025-03-03.html#charts",
+    "title": "BigPicture Changelog 2025-03-03",
+    "section": "Charts",
+    "text": "Charts\n\nFix sync and sync-api deployments by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/867\nAdd charts install instructions readme by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/971\nFeature/admin api charts by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/972\nAdd nginx-affinity label to ingress templates in the SDA-SVC chart. by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/904\nAdd more review suggestions for chart README by @aaperis in https://github.com/neicnordic/sensitive-data-archive/pull/984"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Bigpicture",
     "section": "",
-    "text": "Release of metadata-submitter for use by submitters\n\nIn 2027-02, the current submission processes will be deprecated and will be replaced solely by the use of the metadata-submitter, until then the two processes will operate in parallel.\n\nRelease of the download UI\n\nAvailable at https://download-ui.bp.nbis.se/\n\nAdd deployment of Dataset On Demand Backend service for pilot testing\nEnable additional operational observability features\nPrepare download-v1 for deprecation by updating the download URLs\n\nMove “download v1” URL from https://download.bp.nbis.se to https://download-v1.bp.nbis.se\nMove “download v2” URL from https://download-v2.bp.nbis.se to https://download.bp.nbis.se"
+    "text": "Maintenence Window 2026-12-07\n\nUpcomming maintenance window\nUploads and downloads will temporarily be halted during the maintenence stop (you will get a connection error), it will be possible to resume once we are done.\n\n\nWhat changes →\n\n\n\n\n Explore data Explore services Access data Access models Contribute data\n\n\n\n Browse datasets\n\n Archive status\n Data exploration services\n\n\n\n\n All services\n Data exploration services\n Data access services\n Data contributing services\n\n\n\n\n Browse datasets\n Apply in REMS\n Download guide\n Data access services\n\n\n\n\n Source code\n Cytomine\n\n\n\n\n Plan a contribution\n Submission manual (clinical)\n Data contributing services\n\n\n\n\n\nMaintenance windows · About Bigpicture"
   },
   {
-    "objectID": "changelogs/changelog-2026-12-07.html#sda",
-    "href": "changelogs/changelog-2026-12-07.html#sda",
-    "title": "BigPicture Changelog 2026-12-07",
-    "section": "sda",
-    "text": "sda\nUpgrade from v4.0.2 to v4.1.0\nSee the v4.1.0 changelog for full detailed list of changes."
-  },
-  {
-    "objectID": "changelogs/changelog-2026-12-07.html#sda-helm-chart",
-    "href": "changelogs/changelog-2026-12-07.html#sda-helm-chart",
-    "title": "BigPicture Changelog 2026-12-07",
-    "section": "sda helm chart:",
-    "text": "sda helm chart:\nUpgrade from 5.0.1 to 5.1.0\nSee the v5.1.0 changelog for full detailed list of changes."
-  },
-  {
-    "objectID": "changelogs/changelog-2025-12-16.html",
-    "href": "changelogs/changelog-2025-12-16.html",
-    "title": "BigPicture Changelog 2025-12-16",
+    "objectID": "datasets/browse/index.html",
+    "href": "datasets/browse/index.html",
+    "title": "Browse",
     "section": "",
-    "text": "[sda-admin] Using UUID for ingest and finalize by @kostas-kou in https://github.com/neicnordic/sensitive-data-archive/pull/2026\n[SDA] ingestion pipeline database improvements by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2115\n[SDA] bugfix fix sda-download range header issues by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2126\n[SDA] bugfix correlation_id_deprecation_mig_fix by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2134\n[SDA] Prevent starting with an old DB schema by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/2138\n\nFull Changelog: https://github.com/neicnordic/sensitive-data-archive/compare/v3.0.31…v3.1.0"
-  },
-  {
-    "objectID": "changelogs/changelog-2025-12-16.html#whats-changed",
-    "href": "changelogs/changelog-2025-12-16.html#whats-changed",
-    "title": "BigPicture Changelog 2025-12-16",
-    "section": "",
-    "text": "[sda-admin] Using UUID for ingest and finalize by @kostas-kou in https://github.com/neicnordic/sensitive-data-archive/pull/2026\n[SDA] ingestion pipeline database improvements by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2115\n[SDA] bugfix fix sda-download range header issues by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2126\n[SDA] bugfix correlation_id_deprecation_mig_fix by @KarlG-nbis in https://github.com/neicnordic/sensitive-data-archive/pull/2134\n[SDA] Prevent starting with an old DB schema by @jbygdell in https://github.com/neicnordic/sensitive-data-archive/pull/2138\n\nFull Changelog: https://github.com/neicnordic/sensitive-data-archive/compare/v3.0.31…v3.1.0"
-  },
-  {
-    "objectID": "datasets/plan-a-contribution.html",
-    "href": "datasets/plan-a-contribution.html",
-    "title": "Plan a contribution",
-    "section": "",
-    "text": "Before your site contributes a dataset, it needs approval and a few agreements in place. The Data Contribution Guideline describes every step. It’s on the BigPicture SharePoint. No access? Email the servicedesk.\nThe guideline is the authoritative version. This page only gives an overview."
-  },
-  {
-    "objectID": "datasets/plan-a-contribution.html#start-with-the-checklist",
-    "href": "datasets/plan-a-contribution.html#start-with-the-checklist",
-    "title": "Plan a contribution",
-    "section": "Start with the checklist",
-    "text": "Start with the checklist\nThe guideline opens with a checklist. Its five sections:\n\nApplication for data submission: check that your dataset fits BigPicture, and get approval to start preparing it.\nEthical & legal requirements: the approvals, checks and agreements your site arranges before submitting.\nRegistration, authentication & authorization: set up your organisation so its people can log in to BigPicture services. For individual accounts, see Before you start.\nData preparation: extract, curate and convert the slides and metadata. Your technical person does this, following the Submission manual.\nUploading data: upload the dataset to the archive. Also done by your technical person, with the Submission manual."
+    "text": "Landing pages website root"
   },
   {
     "objectID": "datasets/submission/metadata-submitter/upload.html",

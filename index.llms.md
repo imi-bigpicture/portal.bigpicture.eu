@@ -30,7 +30,7 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 
 [ Browse datasets](https://datasets.bigpicture.eu/)
 
-[ Apply in REMS](https://bp-rems.sd.csc.fi/)
+[ Apply in REMS](datasets/apply/applying-for-access.llms.md)
 
 [ Download guide](datasets/download/downloading-data.llms.md)
 
