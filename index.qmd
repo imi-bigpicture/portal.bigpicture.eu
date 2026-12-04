@@ -27,7 +27,7 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 [What changes →](maintenance_window.qmd){.bp-notice-link}
 :::
 
-<!-- Six choices as tabs, each with a row of linked icons. Styles: .bp-home-choices
+<!-- Five choices as tabs, each with a row of linked icons. Styles: .bp-home-choices
      in custom.scss; scroll-on-click: _includes/home-choices.html. -->
 ::: {.bp-home-choices}
 ::: {.panel-tabset}
@@ -84,14 +84,6 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 [[]{.bi .bi-journal-text aria-hidden="true"} Submission manual (clinical)](datasets/submission/index.qmd)
 
 [[]{.bi .bi-upload aria-hidden="true"} Data contributing services](services/data-contributing.qmd)
-:::
-
-## []{.bi .bi-cpu aria-hidden="true"} Contribute models {.unlisted}
-
-::: {.bp-iconlinks}
-[[]{.bi .bi-code-slash aria-hidden="true"} Source code](models/contribute/source-code.qmd)
-
-[[]{.bi .bi-box-seam aria-hidden="true"} Cytomine](models/contribute/cytomine.qmd)
 :::
 
 :::

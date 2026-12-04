@@ -98,7 +98,7 @@ main.content {
   ul > li::marker { color: $bp-pink; }
 }
 
-// Home page (index.qmd): the large logo, then six choices as a Quarto
+// Home page (index.qmd): the large logo, then five choices as a Quarto
 // panel-tabset restyled into tiles. The open choice shows a row of linked icons.
 .bp-home-logo {
   display: block;
@@ -172,7 +172,7 @@ main.content {
   }
 }
 
-// Wide enough: the six choices in one row of equal tiles, icon on top.
+// Wide enough: the five choices in one row of equal tiles, icon on top.
 @container (min-width: 52rem) {
   .bp-home-choices .panel-tabset .nav-tabs {
     grid-template-columns: none;
