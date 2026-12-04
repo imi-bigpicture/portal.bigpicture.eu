@@ -28,7 +28,7 @@ website:
     left:
       - href: index.qmd
         text: Home
-      # The six choices of the home page (index.qmd), with the same links.
+      # The five choices of the home page (index.qmd), with the same links.
       - text: Explore data
         menu:
           - text: Browse datasets
@@ -73,12 +73,6 @@ website:
             href: datasets/submission/index.qmd
           - text: Data contributing services
             href: services/data-contributing.qmd
-      - text: Contribute models
-        menu:
-          - text: Source code
-            href: models/contribute/source-code.qmd
-          - text: Cytomine
-            href: models/contribute/cytomine.qmd
 
   
   sidebar:
