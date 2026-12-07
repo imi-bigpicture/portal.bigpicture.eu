@@ -55,6 +55,8 @@ website:
         menu:
           - text: Browse datasets
             href: https://datasets.bigpicture.eu/
+          - text: Set up your account
+            href: datasets/lsaai-account.qmd
           - text: Apply in REMS
             href: datasets/apply/applying-for-access.qmd
           - text: Download guide
@@ -71,6 +73,8 @@ website:
         menu:
           - text: Plan a contribution
             href: datasets/plan-a-contribution.qmd
+          - text: Set up your account
+            href: datasets/lsaai-account.qmd
           - text: Submission manual (clinical)
             href: datasets/submission/index.qmd
           - text: Data contributing services
