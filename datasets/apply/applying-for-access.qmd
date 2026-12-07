@@ -10,7 +10,7 @@ This page explains what applying involves. The data access committee (DAC) revie
 
 You log in to REMS with your [LS AAI](../../services/lsaai.qmd) account. LS AAI is your BigPicture account; you also use it later to get your credentials for downloading.
 
-To register for an LS AAI account, follow the [LS AAI Registration Guide]({{< var url.lsaai-guide >}}) on the BigPicture SharePoint. You need access to the SharePoint to open it. If you cannot open it, ask the [Service Desk](mailto:{{< var email.helpdesk >}}).
+To register for an LS AAI account, follow [Set up your LS AAI account](../lsaai-account.qmd).
 
 ## Choose datasets and send the application
 
@@ -43,7 +43,7 @@ Logging in to get your download credentials requires multi-factor authentication
 <details>
 <summary>The login says "Access denied"</summary>
 
-If the login portal for your download credentials says "Access denied", your LS AAI account isn't set up the way BigPicture needs. Common causes: your LS AAI membership has expired, or you logged in with a different identity provider than the one you registered with. The Troubleshooting section of the [LS AAI Registration Guide]({{< var url.lsaai-guide >}}) lists the causes and fixes.
+If the login portal for your download credentials says "Access denied", your LS AAI account isn't set up the way BigPicture needs. Common causes: your LS AAI membership has expired, or you logged in with a different identity provider than the one you registered with. [Troubleshooting](../lsaai-account.qmd#troubleshooting) lists the causes and fixes.
 </details>
 
 For other questions about applying, contact the [Service Desk](mailto:{{< var email.helpdesk >}}).
