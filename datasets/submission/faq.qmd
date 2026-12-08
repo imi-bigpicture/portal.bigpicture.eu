@@ -431,9 +431,9 @@ output in [Run a submission test](bp-submission-pipeline/run-submission.qmd), th
 Your LS AAI account isn't set up the way BigPicture needs. Common causes: you
 aren't in your site's Perun group, your LS AAI membership or (for staging) your
 test-environment registration has expired, or you logged in with a different
-identity provider than the one you registered with. The Troubleshooting section
-of the [LS AAI Registration Guide]({{< var url.lsaai-guide >}}) lists the causes
-and fixes. See [Before you start](index.qmd#before-you-start).
+identity provider than the one you registered with.
+[Troubleshooting](../lsaai-account.qmd#troubleshooting) lists the causes and
+fixes. See [Before you start](index.qmd#before-you-start).
 </details>
 
 <details>
