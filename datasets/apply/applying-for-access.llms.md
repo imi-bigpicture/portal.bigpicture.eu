@@ -8,7 +8,7 @@ This page explains what applying involves. The data access committee (DAC) revie
 
 You log in to REMS with your [LS AAI](../../services/lsaai.llms.md) account. LS AAI is your BigPicture account; you also use it later to get your credentials for downloading.
 
-To register for an LS AAI account, follow the [LS AAI Registration Guide](https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&file=LS%20AAI%20Registration%20Guide.docx&action=default) on the BigPicture SharePoint. You need access to the SharePoint to open it. If you cannot open it, ask the [Service Desk](mailto:servicedesk@bigpicture.eu).
+To register for an LS AAI account, follow [Set up your LS AAI account](../../datasets/lsaai-account.llms.md).
 
 ## Choose datasets and send the application
 
@@ -36,6 +36,6 @@ Logging in to get your download credentials requires multi-factor authentication
 
 The login says “Access denied”
 
-If the login portal for your download credentials says “Access denied”, your LS AAI account isn’t set up the way BigPicture needs. Common causes: your LS AAI membership has expired, or you logged in with a different identity provider than the one you registered with. The Troubleshooting section of the [LS AAI Registration Guide](https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&file=LS%20AAI%20Registration%20Guide.docx&action=default) lists the causes and fixes.
+If the login portal for your download credentials says “Access denied”, your LS AAI account isn’t set up the way BigPicture needs. Common causes: your LS AAI membership has expired, or you logged in with a different identity provider than the one you registered with. [Troubleshooting](../../datasets/lsaai-account.llms.md#troubleshooting) lists the causes and fixes.
 
 For other questions about applying, contact the [Service Desk](mailto:servicedesk@bigpicture.eu).

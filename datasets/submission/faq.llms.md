@@ -206,7 +206,7 @@ The `<project_dir>/DATASET_<alias>` value doesn’t match what’s under `PIPELI
 
 The login portal says “Access denied”
 
-Your LS AAI account isn’t set up the way BigPicture needs. Common causes: you aren’t in your site’s Perun group, your LS AAI membership or (for staging) your test-environment registration has expired, or you logged in with a different identity provider than the one you registered with. The Troubleshooting section of the [LS AAI Registration Guide](https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&file=LS%20AAI%20Registration%20Guide.docx&action=default) lists the causes and fixes. See [Before you start](../../datasets/submission/index.llms.md#before-you-start).
+Your LS AAI account isn’t set up the way BigPicture needs. Common causes: you aren’t in your site’s Perun group, your LS AAI membership or (for staging) your test-environment registration has expired, or you logged in with a different identity provider than the one you registered with. [Troubleshooting](../../datasets/lsaai-account.llms.md#troubleshooting) lists the causes and fixes. See [Before you start](../../datasets/submission/index.llms.md#before-you-start).
 
 The login portal won’t give me credentials because MFA isn’t set up
 

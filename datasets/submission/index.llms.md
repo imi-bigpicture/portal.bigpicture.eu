@@ -14,17 +14,13 @@ Arrange these before you start. Request access and configuration via the [servic
 
 Paths 1, 2 and 4 (see below) use private BigPicture GitHub repositories, and Path 1 also pulls private container images. Your GitHub account must have access to [imi-bigpicture](https://github.com/imi-bigpicture). Email the [servicedesk](mailto:servicedesk@bigpicture.eu) your GitHub username and ask to be added to the `imi-bigpicture` organisation.
 
-### SharePoint access
-
-For now, the steps for your LS AAI account are in the [LS AAI Registration Guide](https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&file=LS%20AAI%20Registration%20Guide.docx&action=default) on the BigPicture SharePoint. You need access to the SharePoint to open it. No access? Email the [servicedesk](mailto:servicedesk@bigpicture.eu).
-
 ### LS AAI account
 
-You log in to BigPicture services with an LS AAI account that is a member of your site’s Perun group. The [LS AAI Registration Guide](https://bigpictureeu.sharepoint.com/:w:/r/sites/wp1/_layouts/15/Doc.aspx?sourcedoc=%7B31778CC4-75DD-46AA-810B-651C1C89CF86%7D&file=LS%20AAI%20Registration%20Guide.docx&action=default) describes how to register and how to get added to the group.
+You log in to BigPicture services with an LS AAI account that is a member of your site’s Perun group. [Set up your LS AAI account](../../datasets/lsaai-account.llms.md) describes how to register and how to get added to the group.
 
 > **NOTE:**
 >
-> For staging you also need the LS AAI test-environment registration, described in the guide.
+> For staging you also need the [LS AAI test-environment registration](../../datasets/lsaai-account.llms.md#test-environment).
 
 ### REMS configuration
 

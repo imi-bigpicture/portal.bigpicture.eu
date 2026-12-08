@@ -30,6 +30,8 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 
 [ Browse datasets](https://datasets.bigpicture.eu/)
 
+[ Set up your account](datasets/lsaai-account.llms.md)
+
 [ Apply in REMS](datasets/apply/applying-for-access.llms.md)
 
 [ Download guide](datasets/download/downloading-data.llms.md)
@@ -45,6 +47,8 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 ##  Contribute data
 
 [ Plan a contribution](datasets/plan-a-contribution.llms.md)
+
+[ Set up your account](datasets/lsaai-account.llms.md)
 
 [ Submission manual (clinical)](datasets/submission/index.llms.md)
 

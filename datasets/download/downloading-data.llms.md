@@ -10,7 +10,7 @@ The first step to download data from BigPicture is to get access to the dataset 
 
 ### Download configuration file
 
-Before downloading the data, the user needs to download the configuration file by logging in [here](https://login.bp.nbis.se/). Follow the dialogue to get authenticated and then click on `Download credentials to access the Archive` to download the configuration file named `s3cmd-download.conf`. Logging in requires multi-factor authentication (MFA). If your home organization doesn’t already provide MFA, [set it up in LS AAI](https://docs.google.com/document/d/1l_RLIeVmZZNccU0fwDuSSHaSMVlnMA4XddyZULw7zN4/edit#heading=h.b3p1rl8mrgjf).
+Before downloading the data, the user needs to download the configuration file by logging in [here](https://login.bp.nbis.se/) with an [LS AAI account](../../datasets/lsaai-account.llms.md). Follow the dialogue to get authenticated and then click on `Download credentials to access the Archive` to download the configuration file named `s3cmd-download.conf`. Logging in requires multi-factor authentication (MFA). If your home organization doesn’t already provide MFA, [set it up in LS AAI](https://docs.google.com/document/d/1l_RLIeVmZZNccU0fwDuSSHaSMVlnMA4XddyZULw7zN4/edit#heading=h.b3p1rl8mrgjf).
 
 ### Install the sda-cli tool
 
