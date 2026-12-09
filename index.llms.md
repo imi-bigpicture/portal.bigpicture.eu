@@ -1,13 +1,5 @@
 ![BigPicture](images/bp-logo.png)
 
-Maintenence Window 2026-12-07
-
-Upcomming maintenance window
-
-Uploads and downloads will temporarily be halted during the maintenence stop (you will get a connection error), it will be possible to resume once we are done.
-
-[What changes →](maintenance_window.llms.md)
-
 ##  Explore data
 
 [ Browse datasets](https://datasets.bigpicture.eu/)
