@@ -14,17 +14,11 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 
 [ Archive status](https://grafana.bp.nbis.se/public-dashboards/c465fe145d7844b59d7eea87be8e199d#/)
 
-[ Data exploration services](services/data-exploration.llms.md)
+[ Data exploration services](services/index.llms.md#exploration)
 
 ##  Explore services
 
-[ All services](services/index.llms.md)
-
-[ Data exploration services](services/data-exploration.llms.md)
-
-[ Data access services](services/data-access.llms.md)
-
-[ Data contributing services](services/data-contributing.llms.md)
+[ Data transporter](services/data-transporter.llms.md) [ Discovery](services/discovery.llms.md) [ Grafana](services/grafana.llms.md) [ Landing pages](services/landing-pages.llms.md) [ LS AAI](services/lsaai.llms.md) [ Metadata standard](services/metadata-standard.llms.md) [ Metadata standard browser](services/metadata-browser.llms.md) [ Metrics](services/metrics.llms.md) [ Perun](services/perun.llms.md) [ REMS](services/rems.llms.md) [ Repository](services/repository.llms.md) [ Service Desk](services/service-desk.llms.md) [ SlideTap](services/slidetap.llms.md) [All services →](services/index.llms.md)
 
 ##  Access data
 
@@ -36,7 +30,7 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 
 [ Download guide](datasets/download/downloading-data.llms.md)
 
-[ Data access services](services/data-access.llms.md)
+[ Data access services](services/index.llms.md#access)
 
 ##  Access models
 
@@ -52,6 +46,6 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 
 [ Submission manual (clinical)](datasets/submission/index.llms.md)
 
-[ Data contributing services](services/data-contributing.llms.md)
+[ Data contributing services](services/index.llms.md#contributing)
 
 [Maintenance windows](maintenance_window.llms.md) · [About Bigpicture](https://bigpicture.eu)

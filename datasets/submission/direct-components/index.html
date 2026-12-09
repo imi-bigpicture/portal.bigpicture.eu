@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-4b1251c1ea92ccdf27285a8d325a056b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-0c90a7ccf073865eec141d424bc8e746.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -112,34 +112,15 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Archive status</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../../../services/data-exploration.html">
+    <a class="dropdown-item" href="../../../services/index.html#exploration">
  <span class="dropdown-text">Data exploration services</span></a>
   </li>  
     </ul>
   </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-explore-services" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Explore services</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-explore-services">    
-        <li>
-    <a class="dropdown-item" href="../../../services/index.html">
- <span class="dropdown-text">All services</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="../../../services/index.html"> 
+<span class="menu-text">Explore services</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="../../../services/data-exploration.html">
- <span class="dropdown-text">Data exploration services</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../../../services/data-access.html">
- <span class="dropdown-text">Data access services</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../../../services/data-contributing.html">
- <span class="dropdown-text">Data contributing services</span></a>
-  </li>  
-    </ul>
-  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-access-data" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Access data</span>
@@ -162,7 +143,7 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Download guide</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../../../services/data-access.html">
+    <a class="dropdown-item" href="../../../services/index.html#access">
  <span class="dropdown-text">Data access services</span></a>
   </li>  
     </ul>
@@ -200,7 +181,7 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Submission manual (clinical)</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../../../services/data-contributing.html">
+    <a class="dropdown-item" href="../../../services/index.html#contributing">
  <span class="dropdown-text">Data contributing services</span></a>
   </li>  
     </ul>
@@ -670,6 +651,34 @@ Note
     var delta = Math.min(needed, limit);
     if (delta > 0) window.scrollBy({ top: delta, behavior: 'smooth' });
   });
+})();
+</script>
+<!--
+  Services page (services/index.qmd): filter the list by purpose from the URL
+  hash, #exploration | #access | #contributing (anything else: all services).
+  Without JavaScript the full list shows. No-op on other pages.
+-->
+<script>
+(function () {
+  var pills = document.querySelectorAll('.bp-purpose-filter a');
+  if (!pills.length) return;
+
+  function filter() {
+    var want = location.hash.slice(1);
+    if (!Array.prototype.some.call(pills, function (a) { return a.dataset.purpose === want; })) want = 'all';
+    pills.forEach(function (a) {
+      a.classList.toggle('active', a.dataset.purpose === want);
+    });
+    document.querySelectorAll('.bp-purpose-intro').forEach(function (el) {
+      el.classList.toggle('active', el.dataset.purpose === want);
+    });
+    document.querySelectorAll('.bp-service-rows [data-purpose]').forEach(function (el) {
+      el.classList.toggle('bp-hidden', want !== 'all' && el.dataset.purpose.split(' ').indexOf(want) < 0);
+    });
+  }
+
+  window.addEventListener('hashchange', filter);
+  filter();
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

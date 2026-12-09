@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-4b1251c1ea92ccdf27285a8d325a056b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0c90a7ccf073865eec141d424bc8e746.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -111,34 +111,15 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Archive status</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./services/data-exploration.html">
+    <a class="dropdown-item" href="./services/index.html#exploration">
  <span class="dropdown-text">Data exploration services</span></a>
   </li>  
     </ul>
   </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-explore-services" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Explore services</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-explore-services">    
-        <li>
-    <a class="dropdown-item" href="./services/index.html">
- <span class="dropdown-text">All services</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./services/index.html"> 
+<span class="menu-text">Explore services</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="./services/data-exploration.html">
- <span class="dropdown-text">Data exploration services</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./services/data-access.html">
- <span class="dropdown-text">Data access services</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./services/data-contributing.html">
- <span class="dropdown-text">Data contributing services</span></a>
-  </li>  
-    </ul>
-  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-access-data" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Access data</span>
@@ -161,7 +142,7 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Download guide</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./services/data-access.html">
+    <a class="dropdown-item" href="./services/index.html#access">
  <span class="dropdown-text">Data access services</span></a>
   </li>  
     </ul>
@@ -199,7 +180,7 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Submission manual (clinical)</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./services/data-contributing.html">
+    <a class="dropdown-item" href="./services/index.html#contributing">
  <span class="dropdown-text">Data contributing services</span></a>
   </li>  
     </ul>
@@ -248,15 +229,14 @@ ul.task-list li input[type="checkbox"] {
 [[]{.bi .bi-bar-chart-line aria-hidden="true"} Metrics](metrics/index.qmd)
 -->
 <p><a href="https://grafana.bp.nbis.se/public-dashboards/c465fe145d7844b59d7eea87be8e199d#/" target="_blank"><span class="bi bi-speedometer2" aria-hidden="true"></span> Archive status</a></p>
-<p><a href="./services/data-exploration.html"><span class="bi bi-binoculars" aria-hidden="true"></span> Data exploration services</a></p>
+<p><a href="./services/index.html#exploration"><span class="bi bi-binoculars" aria-hidden="true"></span> Data exploration services</a></p>
 </div>
 </div>
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
-<div class="bp-iconlinks">
-<p><a href="./services/index.html"><span class="bi bi-diagram-3" aria-hidden="true"></span> All services</a></p>
-<p><a href="./services/data-exploration.html"><span class="bi bi-binoculars" aria-hidden="true"></span> Data exploration services</a></p>
-<p><a href="./services/data-access.html"><span class="bi bi-key" aria-hidden="true"></span> Data access services</a></p>
-<p><a href="./services/data-contributing.html"><span class="bi bi-upload" aria-hidden="true"></span> Data contributing services</a></p>
+<!-- Every service as a chip with a status dot; keep in step with services/index.qmd.
+     Styles: .bp-service-chips in custom.scss. -->
+<div class="bp-service-chips">
+<p><a href="./services/data-transporter.html"><span class="bp-dot bp-dot-prod" title="In production"></span> Data transporter</a> <a href="./services/discovery.html"><span class="bp-dot bp-dot-dev" title="In development"></span> Discovery</a> <a href="./services/grafana.html"><span class="bp-dot bp-dot-dev" title="In development"></span> Grafana</a> <a href="./services/landing-pages.html"><span class="bp-dot bp-dot-dev" title="In development"></span> Landing pages</a> <a href="./services/lsaai.html"><span class="bp-dot bp-dot-prod" title="In production"></span> LS AAI</a> <a href="./services/metadata-standard.html"><span class="bp-dot bp-dot-dev" title="In development"></span> Metadata standard</a> <a href="./services/metadata-browser.html"><span class="bp-dot bp-dot-dev" title="In development"></span> Metadata standard browser</a> <a href="./services/metrics.html"><span class="bp-dot bp-dot-dev" title="In development"></span> Metrics</a> <a href="./services/perun.html"><span class="bp-dot bp-dot-prod" title="In production"></span> Perun</a> <a href="./services/rems.html"><span class="bp-dot bp-dot-prod" title="In production"></span> REMS</a> <a href="./services/repository.html"><span class="bp-dot bp-dot-prod" title="In production"></span> Repository</a> <a href="./services/service-desk.html"><span class="bp-dot bp-dot-prod" title="In production"></span> Service Desk</a> <a href="./services/slidetap.html"><span class="bp-dot bp-dot-prod" title="In production"></span> SlideTap</a> <a href="./services/index.html" class="bp-chips-all">All services →</a></p>
 </div>
 </div>
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
@@ -265,7 +245,7 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="./datasets/lsaai-account.html"><span class="bi bi-person-check" aria-hidden="true"></span> Set up your account</a></p>
 <p><a href="./datasets/apply/applying-for-access.html"><span class="bi bi-shield-check" aria-hidden="true"></span> Apply in REMS</a></p>
 <p><a href="./datasets/download/downloading-data.html"><span class="bi bi-cloud-arrow-down" aria-hidden="true"></span> Download guide</a></p>
-<p><a href="./services/data-access.html"><span class="bi bi-key" aria-hidden="true"></span> Data access services</a></p>
+<p><a href="./services/index.html#access"><span class="bi bi-key" aria-hidden="true"></span> Data access services</a></p>
 </div>
 </div>
 <div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
@@ -279,7 +259,7 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="./datasets/plan-a-contribution.html"><span class="bi bi-clipboard-check" aria-hidden="true"></span> Plan a contribution</a></p>
 <p><a href="./datasets/lsaai-account.html"><span class="bi bi-person-check" aria-hidden="true"></span> Set up your account</a></p>
 <p><a href="./datasets/submission/index.html"><span class="bi bi-journal-text" aria-hidden="true"></span> Submission manual (clinical)</a></p>
-<p><a href="./services/data-contributing.html"><span class="bi bi-upload" aria-hidden="true"></span> Data contributing services</a></p>
+<p><a href="./services/index.html#contributing"><span class="bi bi-upload" aria-hidden="true"></span> Data contributing services</a></p>
 </div>
 </div>
 </div>
@@ -359,6 +339,34 @@ ul.task-list li input[type="checkbox"] {
     var delta = Math.min(needed, limit);
     if (delta > 0) window.scrollBy({ top: delta, behavior: 'smooth' });
   });
+})();
+</script>
+<!--
+  Services page (services/index.qmd): filter the list by purpose from the URL
+  hash, #exploration | #access | #contributing (anything else: all services).
+  Without JavaScript the full list shows. No-op on other pages.
+-->
+<script>
+(function () {
+  var pills = document.querySelectorAll('.bp-purpose-filter a');
+  if (!pills.length) return;
+
+  function filter() {
+    var want = location.hash.slice(1);
+    if (!Array.prototype.some.call(pills, function (a) { return a.dataset.purpose === want; })) want = 'all';
+    pills.forEach(function (a) {
+      a.classList.toggle('active', a.dataset.purpose === want);
+    });
+    document.querySelectorAll('.bp-purpose-intro').forEach(function (el) {
+      el.classList.toggle('active', el.dataset.purpose === want);
+    });
+    document.querySelectorAll('.bp-service-rows [data-purpose]').forEach(function (el) {
+      el.classList.toggle('bp-hidden', want !== 'all' && el.dataset.purpose.split(' ').indexOf(want) < 0);
+    });
+  }
+
+  window.addEventListener('hashchange', filter);
+  filter();
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
