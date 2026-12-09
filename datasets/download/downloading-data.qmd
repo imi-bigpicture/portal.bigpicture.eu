@@ -5,14 +5,13 @@ title: Download guide
 This section provides guidelines on the necessary steps to download data from BigPicture.
 
 ## Get access to a dataset
-The first step to download data from Big Picture is to get access to the dataset the user is interested in. This can be done by visiting REMS [here](https://bp-rems.sd.csc.fi/).
-Log in, choose the datasets of interest and add them to the cart. After that, the user can apply for access, fill in the form and send the application.
-The user needs to wait for approval from the data access committee (DAC) and after it has been approved the user can download the datasets.
+The first step to download data from BigPicture is to get access to the dataset the user is interested in.
+[Apply in REMS](../apply/applying-for-access.qmd) explains how to apply and what happens to the application.
 
 ## Preparation for downloading data
 
 ### Download configuration file
-Before downloading the data, the user needs to download the configuration file by logging in [here](https://login.bp.nbis.se/).
+Before downloading the data, the user needs to download the configuration file by logging in [here](https://login.bp.nbis.se/) with an [LS AAI account](../lsaai-account.qmd).
 Follow the dialogue to get authenticated and then click on `Download credentials to access the Archive` to download the configuration file named `s3cmd-download.conf`.
 Logging in requires multi-factor authentication (MFA). If your home organization doesn't already provide MFA, [set it up in LS AAI](https://docs.google.com/document/d/1l_RLIeVmZZNccU0fwDuSSHaSMVlnMA4XddyZULw7zN4/edit#heading=h.b3p1rl8mrgjf).
 

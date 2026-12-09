@@ -27,7 +27,7 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 [What changes →](maintenance_window.qmd){.bp-notice-link}
 :::
 
-<!-- Six choices as tabs, each with a row of linked icons. Styles: .bp-home-choices
+<!-- Five choices as tabs, each with a row of linked icons. Styles: .bp-home-choices
      in custom.scss; scroll-on-click: _includes/home-choices.html. -->
 ::: {.bp-home-choices}
 ::: {.panel-tabset}
@@ -72,7 +72,9 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 ::: {.bp-iconlinks}
 [[]{.bi .bi-images aria-hidden="true"} Browse datasets](https://datasets.bigpicture.eu/)
 
-[[]{.bi .bi-shield-check aria-hidden="true"} Apply in REMS](https://bp-rems.sd.csc.fi/)
+[[]{.bi .bi-person-check aria-hidden="true"} Set up your account](datasets/lsaai-account.qmd)
+
+[[]{.bi .bi-shield-check aria-hidden="true"} Apply in REMS](datasets/apply/applying-for-access.qmd)
 
 [[]{.bi .bi-cloud-arrow-down aria-hidden="true"} Download guide](datasets/download/downloading-data.qmd)
 
@@ -90,20 +92,16 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 ## []{.bi .bi-upload aria-hidden="true"} Contribute data {.unlisted}
 
 ::: {.bp-iconlinks}
+[[]{.bi .bi-clipboard-check aria-hidden="true"} Plan a contribution](datasets/plan-a-contribution.qmd)
+
+[[]{.bi .bi-person-check aria-hidden="true"} Set up your account](datasets/lsaai-account.qmd)
+
 [[]{.bi .bi-journal-text aria-hidden="true"} Submission manual (clinical)](datasets/submission/index.qmd)
 
 [[]{.bi .bi-upload aria-hidden="true"} Data contributing services](services/index.qmd#contributing)
 :::
 
-## []{.bi .bi-cpu aria-hidden="true"} Contribute models {.unlisted}
-
-::: {.bp-iconlinks}
-[[]{.bi .bi-code-slash aria-hidden="true"} Source code](models/contribute/source-code.qmd)
-
-[[]{.bi .bi-box-seam aria-hidden="true"} Cytomine](models/contribute/cytomine.qmd)
-:::
-
 :::
 :::
 
-[Maintenance windows](maintenance_window.qmd) · [About BigPicture](https://bigpicture.eu)
+[Maintenance windows](maintenance_window.qmd) · [About Bigpicture](https://bigpicture.eu)

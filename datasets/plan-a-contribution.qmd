@@ -1,0 +1,29 @@
+---
+title: Plan a contribution
+aliases:
+  - submission/plan-a-contribution.html
+---
+
+Before your site contributes a dataset, it needs approval and a few agreements
+in place. The [Data Contribution Guideline]({{< var url.contribution-guideline >}})
+describes every step. It's on the BigPicture SharePoint. No access? Email the
+[servicedesk](mailto:{{< var email.helpdesk >}}).
+
+The guideline is the authoritative version. This page only gives an overview.
+
+## Start with the checklist
+
+The guideline opens with a checklist. Its five sections:
+
+- **Application for data submission:** check that your dataset fits BigPicture,
+  and get approval to start preparing it.
+- **Ethical & legal requirements:** the approvals, checks and agreements your
+  site arranges before submitting.
+- **Registration, authentication & authorization:** set up your organisation so
+  its people can log in to BigPicture services. For individual accounts, see
+  [Before you start](submission/index.qmd#before-you-start).
+- **Data preparation:** extract, curate and convert the slides and metadata.
+  Your technical person does this, following the
+  [Submission manual](submission/index.qmd).
+- **Uploading data:** upload the dataset to the archive. Also done by your
+  technical person, with the [Submission manual](submission/index.qmd).

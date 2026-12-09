@@ -28,7 +28,7 @@ website:
     left:
       - href: index.qmd
         text: Home
-      # The six choices of the home page (index.qmd), with the same links.
+      # The five choices of the home page (index.qmd), with the same links.
       - text: Explore data
         menu:
           - text: Browse datasets
@@ -47,8 +47,10 @@ website:
         menu:
           - text: Browse datasets
             href: https://datasets.bigpicture.eu/
+          - text: Set up your account
+            href: datasets/lsaai-account.qmd
           - text: Apply in REMS
-            href: https://bp-rems.sd.csc.fi/
+            href: datasets/apply/applying-for-access.qmd
           - text: Download guide
             href: datasets/download/downloading-data.qmd
           - text: Data access services
@@ -61,16 +63,14 @@ website:
             href: models/access/cytomine.qmd
       - text: Contribute data
         menu:
+          - text: Plan a contribution
+            href: datasets/plan-a-contribution.qmd
+          - text: Set up your account
+            href: datasets/lsaai-account.qmd
           - text: Submission manual (clinical)
             href: datasets/submission/index.qmd
           - text: Data contributing services
             href: services/index.qmd#contributing
-      - text: Contribute models
-        menu:
-          - text: Source code
-            href: models/contribute/source-code.qmd
-          - text: Cytomine
-            href: models/contribute/cytomine.qmd
 
   
   sidebar:
