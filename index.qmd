@@ -63,6 +63,8 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 ::: {.bp-iconlinks}
 [[]{.bi .bi-search aria-hidden="true"} Find a dataset](datasets/find/finding-a-dataset.qmd)
 
+[[]{.bi .bi-person-check aria-hidden="true"} Set up your account](datasets/lsaai-account.qmd)
+
 [[]{.bi .bi-shield-check aria-hidden="true"} Apply in REMS](datasets/apply/applying-for-access.qmd)
 
 [[]{.bi .bi-cloud-arrow-down aria-hidden="true"} Download guide](datasets/download/downloading-data.qmd)
@@ -82,6 +84,8 @@ Uploads and downloads will temporarily be halted during the maintenence stop (yo
 
 ::: {.bp-iconlinks}
 [[]{.bi .bi-clipboard-check aria-hidden="true"} Plan a contribution](datasets/plan-a-contribution.qmd)
+
+[[]{.bi .bi-person-check aria-hidden="true"} Set up your account](datasets/lsaai-account.qmd)
 
 [[]{.bi .bi-journal-text aria-hidden="true"} Submission manual (clinical)](datasets/submission/index.qmd)
 
