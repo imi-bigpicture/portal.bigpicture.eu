@@ -57,7 +57,7 @@ function walk(items: Item[], level: number, indent: string) {
 lines.push(
   `# ${sidebar.title}`,
   "",
-  "> How to submit a clinical dataset to BigPicture, on four paths from setup to upload, with FAQ and support.",
+  "> How to submit a clinical dataset to BigPicture, on three paths from setup to upload, with FAQ and support.",
   "",
   "Each link is one page of the manual as Markdown, with the same content as the web page. Read the pages of one path in the order listed.",
   "",

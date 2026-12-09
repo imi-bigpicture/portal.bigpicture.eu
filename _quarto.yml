@@ -79,7 +79,7 @@ website:
       style: docked
       collapse-level: 1
       align: left
-      # Four paths. Prev/next stays inside a path: pages at a path's edge hold
+      # Three paths. Prev/next stays inside a path: pages at a path's edge hold
       # an empty bp-no-prev / bp-no-next div (rules in custom.scss).
       contents:
         - text: Submission manual (clinical)
@@ -131,24 +131,22 @@ website:
           contents:
             - text: Direct components overview
               file: datasets/submission/direct-components/index.qmd
-        - section: "Path 3: Metadata submission"
+        - section: "Path 3: Command-line submission"
           contents:
-            - text: "Metadata submission: prerequisites"
-              file: datasets/submission/metadata-submitter/prerequisites.qmd
-            - text: Upload
-              file: datasets/submission/metadata-submitter/upload.qmd
-        - section: "Path 4: Direct upload (sda-cli)"
-          contents:
-            - text: "Direct upload: prerequisites"
-              file: datasets/submission/direct-upload/prerequisites.qmd
-            - text: Prepare data
-              file: datasets/submission/direct-upload/prepare-data.qmd
+            - text: "Command-line submission: prerequisites"
+              file: datasets/submission/command-line/prerequisites.qmd
+            - text: Prepare metadata
+              file: datasets/submission/command-line/prepare-metadata.qmd
             - text: Validate metadata
-              file: datasets/submission/direct-upload/validate-metadata.qmd
-            - text: Test upload (staging)
-              file: datasets/submission/direct-upload/test-upload.qmd
-            - text: Upload (sda-cli)
-              file: datasets/submission/direct-upload/upload.qmd
+              file: datasets/submission/command-line/validate-metadata.qmd
+            - text: Test submission (staging)
+              file: datasets/submission/command-line/test-submission.qmd
+            - text: Create the submission
+              file: datasets/submission/command-line/create-submission.qmd
+            - text: Upload the data files
+              file: datasets/submission/command-line/upload.qmd
+            - text: Publish the submission
+              file: datasets/submission/command-line/publish.qmd
         - section: Help
           contents:
             - text: FAQ

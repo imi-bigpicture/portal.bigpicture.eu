@@ -15,8 +15,8 @@ through the `bp-submission-pipeline`'s Make targets and Docker Compose stack.
 
 If you'd rather have the wiring done for you, use the
 [bp-submission-pipeline path](../bp-submission-pipeline/prerequisites.qmd) instead. If you don't need the
-curation UI ([Slidetap](../../../services/slidetap.qmd)) at all and just want to prepare and upload a dataset by hand, see
-[Direct upload (sda-cli)](../direct-upload/prerequisites.qmd).
+curation UI ([Slidetap](../../../services/slidetap.qmd)) at all and just want to prepare and submit a dataset by hand, see
+[Command-line submission](../command-line/prerequisites.qmd).
 
 ## What "Direct components" means
 
@@ -38,7 +38,7 @@ operating these yourself; each has its own documentation in its repository.
 | [`slidetap`](https://github.com/imi-bigpicture/slidetap) | The base Slidetap application — the framework the curation UI is built on. |
 | [`bigpicture-slidetap`](https://github.com/imi-bigpicture/bigpicture-slidetap) | The BigPicture-specific Slidetap extension — the **curation UI** you use to review and fix metadata. |
 | [`bigpicture-metadata-interface`](https://github.com/imi-bigpicture/bigpicture-metadata-interface) | The metadata tooling — generates and manages the dataset metadata. |
-| [`bp-submitter`](https://github.com/imi-bigpicture/bp-submitter) | Uploads the validated bundle to BigPicture. `sda-cli` is an alternative for the upload step — see [Direct upload (sda-cli)](../direct-upload/prerequisites.qmd). |
+| [`bp-submitter`](https://github.com/imi-bigpicture/bp-submitter) | Uploads the validated bundle to BigPicture. `sda-cli` is an alternative for the upload step — see [Upload the data files](../command-line/upload.qmd). |
 
 ::: {.callout-note}
 Several of these are **private** repositories — see
@@ -63,7 +63,7 @@ own slidetap deployment expects them.
 Each submodule's own README is the source of truth for running it. Start from the
 repositories above, decide which components you need — the curation UI
 (`bigpicture-slidetap`) is the main thing this path gives you over
-[Direct upload (sda-cli)](../direct-upload/prerequisites.qmd) — and wire them
+[Command-line submission](../command-line/prerequisites.qmd) — and wire them
 together for your environment.
 
 ## Need help?

@@ -1,0 +1,75 @@
+---
+title: Publish the submission
+agent-summary: 'Read when publishing a submission through the SD Submit API once its data files are in the Inbox, or when publishing fails.'
+aliases:
+  - /datasets/submission/metadata-submitter/upload.html#publish-the-submission
+  - /datasets/submission/metadata-submitter/upload.html#if-publishing-fails
+  - /datasets/submission/metadata-submitter/upload.html#inspect-the-registrations
+---
+
+<!-- Keeps prev/next inside the path (last page of Path 3); rules in custom.scss. -->
+::: {.bp-no-next}
+:::
+
+Publishing is the last step. It checks the uploaded files, registers the
+dataset, and starts its processing. You don't need to email anyone afterwards.
+
+::: {.callout-warning}
+A published submission cannot be updated or deleted.
+:::
+
+## Publish
+
+Once the metadata is final and all data files are in the Inbox, publish the
+submission with the PATCH `publish` command, using the `TOKEN`, `API_URL` and
+`SUBMISSION_ID` from [Create the submission](create-submission.qmd):
+
+```bash
+curl --request PATCH "$API_URL/v1/publish/$SUBMISSION_ID" \
+     --header "Authorization: Bearer $TOKEN" | jq
+```
+
+The response contains the submission ID. Publishing:
+
+1. **Checks the Inbox**: every data file named in the XML files must be
+   present, and the dataset directory must not contain any other files.
+   Missing or unexpected files are listed in the error message.
+2. If the `datacite.xml` is present, **registers a DOI** for the dataset with
+   DataCite. For a dataset with a clinical policy, **creates the access
+   application in REMS**.
+3. **Writes the Crypt4GH-encrypted metadata** XML files to
+   `DATASET_<SUBMISSION_ID>/METADATA/` and
+   `DATASET_<SUBMISSION_ID>/LANDING_PAGE/` **in the Inbox**. The landing page
+   XML includes the DOI and REMS links.
+4. **Marks the submission published**.
+
+After the request returns, the data and metadata files are ingested into SDA
+and the dataset is released in the background. This can take a while, and no
+further action is needed from you. A successful response (HTTP 200) means the
+submission is published, not that the data is in the archive yet.
+
+## If publishing fails
+
+If publishing fails, the response shows an error instead of the submission ID.
+Its `status` field holds the HTTP status code, and the rest of the response
+says what went wrong:
+
+- `status`: `4xx` means something in the submission or the request must be
+  fixed. Check the `errors` field for details.
+- `5xx` means the server or an external service (DataCite, REMS) failed; try
+  again later. Check the `detail` field.
+
+Fix the problem and run the same command again. Identifiers already registered
+by the failed attempt (DOI, REMS) are reused rather than created again, and
+they are updated to match the current metadata. Publishing a submission that is
+already being published fails at once with HTTP status 409.
+
+## Inspect the registrations
+
+After publishing, the DOI and REMS identifiers of the dataset can be retrieved
+with:
+
+```bash
+curl --request GET "$API_URL/v1/submissions/$SUBMISSION_ID/registrations" \
+     --header "Authorization: Bearer $TOKEN" | jq
+```

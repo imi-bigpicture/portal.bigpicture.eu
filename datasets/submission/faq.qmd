@@ -9,7 +9,7 @@ subtitle: Common questions and errors across the submission journey
 :::
 
 Answers to the questions and error messages that come up most often while
-submitting data, on any [submission path](index.qmd#choose-a-path). Most
+submitting data, on any [submission path](index.qmd#choose-a-submission-path). Most
 sections follow the steps of the bp-submission-pipeline path; entries that
 apply to every path say so. Each entry links back to the step it's drawn
 from, so you can jump to the full context.
@@ -362,7 +362,7 @@ errors. See [Validate the bundle](bp-submission-pipeline/validate.qmd).
 A metadata XML file doesn't conform to the BigPicture XSD schema — usually a
 mismatch between your `model.json` or `mappers.xlsx` and the current
 metaflex schema. Check the named file and element, or pinpoint it by hand
-with `xmllint` — see [Validate metadata](direct-upload/validate-metadata.qmd).
+with `xmllint` — see [Validate metadata](command-line/validate-metadata.qmd).
 See also [Validate the bundle](bp-submission-pipeline/validate.qmd).
 </details>
 

@@ -1,0 +1,155 @@
+---
+title: Upload the data files
+agent-summary: 'Read when encrypting the data files and uploading them with sda-cli to DATASET_<SUBMISSION_ID> in your BigPicture inbox.'
+aliases:
+  - /datasets/submission/direct-upload/upload.html
+  - /datasets/submission/metadata-submitter/upload.html#upload-files
+  - /datasets/submission/metadata-submitter/upload.html#general-instructions
+  - /datasets/submission/metadata-submitter/upload.html#upload-with-sda-cli
+---
+
+Before publishing, upload the dataset's data files to your BigPicture Inbox.
+All files must be encrypted with
+[Crypt4GH](https://www.ga4gh.org/product/genetic-data-encryption-crypt4gh/#).
+This page does both with `sda-cli`. Other tools work too, as long as the files
+end up in the Inbox as described in [Where the files go](#layout).
+
+::: {.callout-note}
+You need the `SUBMISSION_ID` from [Create the submission](create-submission.qmd).
+Do the [Test submission (staging)](test-submission.qmd) first.
+:::
+
+## Where the files go {#layout}
+
+Whichever tool you use, the files in the Inbox must follow the layout and rules
+below, so that publishing finds every file and nothing else.
+
+- Each file must be under the directory `DATASET_<SUBMISSION_ID>`, at the path
+  given by its `filename` attribute in the XML files, with the `.c4gh` suffix
+  added. The exact paths are listed by
+  [List files in the submission](create-submission.qmd#list-files-in-the-submission).
+
+| Files                    | Path in the Inbox                                                       |
+|--------------------------|-------------------------------------------------------------------------|
+| Images (`image.xml`)     | `DATASET_<SUBMISSION_ID>/IMAGES/IMAGE_<image alias>/<file>.dcm.c4gh`    |
+| Annotations              | `DATASET_<SUBMISSION_ID>/ANNOTATIONS/<file>.c4gh`                       |
+| Ontologies               | `DATASET_<SUBMISSION_ID>/ONTOLOGIES/<file>.c4gh`                        |
+| Annotation tasks         | `DATASET_<SUBMISSION_ID>/ANNOTATION_TASKS/<file>.c4gh`                  |
+| Thumbnails (optional)    | `DATASET_<SUBMISSION_ID>/LANDING_PAGE/THUMBNAILS/<file>.jpg.c4gh`       |
+
+- Do not upload the metadata XML files: publishing writes them to the Inbox
+  itself.
+- Nothing in the `DATASET_<SUBMISSION_ID>/LANDING_PAGE/` directory is ingested
+  into SDA. Thumbnails may be uploaded there, and will not be ingested into
+  SDA, but **will be copied in a public bucket, decrypted, thus becoming
+  publicly visible**.
+- Publishing writes `landing_page.xml.c4gh` to `LANDING_PAGE/` if the
+  submission includes a landing page (required for datasets with a clinical
+  policy).
+
+## 1. Download the encryption key
+
+For BigPicture to read your files, they must be encrypted with the correct
+**public key**. Download it:
+
+::: {.panel-tabset}
+## Windows
+```powershell
+curl.exe -OL https://raw.githubusercontent.com/NBISweden/EGA-SE-user-docs/main/crypt4gh_bp_key.pub
+```
+## macOS
+```bash
+curl -OL https://raw.githubusercontent.com/NBISweden/EGA-SE-user-docs/main/crypt4gh_bp_key.pub
+```
+## Linux
+```bash
+curl -OL https://raw.githubusercontent.com/NBISweden/EGA-SE-user-docs/main/crypt4gh_bp_key.pub
+```
+:::
+
+::: {.callout-tip}
+## Verify
+
+```bash
+ls crypt4gh_bp_key.pub
+```
+
+The file should be present in your working directory.
+:::
+
+## 2. Download your configuration file
+
+Log in at the [BigPicture login portal](https://login.bp.nbis.se/) with your
+[LS AAI](../../../services/lsaai.qmd) account. Click **Download credentials to
+upload to the Inbox** to get your `s3cmd-inbox.conf` file. For the
+[test submission](test-submission.qmd), use the
+[staging login portal](https://login.staging.bp.nbis.se/) instead.
+
+## 3. Encrypt and upload the files
+
+From your data folder (the one that holds `IMAGES`, see
+[Prepare metadata](prepare-metadata.qmd#the-data-files)), encrypt and upload
+the data folders in one command. Replace `<SUBMISSION_ID>` with the ID from
+[Create the submission](create-submission.qmd), and list only the folders your
+dataset has: `IMAGES`, and any of `ANNOTATIONS`, `ANNOTATION_TASKS`,
+`ONTOLOGIES` and `LANDING_PAGE`.
+
+::: {.panel-tabset}
+## Windows
+```powershell
+sda-cli --config <configuration_file> upload -r --encrypt-with-key crypt4gh_bp_key.pub --target-directory DATASET_<SUBMISSION_ID> IMAGES ANNOTATIONS
+```
+## macOS
+```bash
+./sda-cli --config <configuration_file> upload -r \
+    --encrypt-with-key crypt4gh_bp_key.pub \
+    --target-directory DATASET_<SUBMISSION_ID> \
+    IMAGES ANNOTATIONS
+```
+## Linux
+```bash
+./sda-cli --config <configuration_file> upload -r \
+    --encrypt-with-key crypt4gh_bp_key.pub \
+    --target-directory DATASET_<SUBMISSION_ID> \
+    IMAGES ANNOTATIONS
+```
+:::
+
+- `-r` uploads each folder with the folder structure inside it.
+- `--encrypt-with-key` encrypts each file with the public key while uploading,
+  and adds the `.c4gh` suffix. Give it only unencrypted files.
+- `--target-directory` puts the folders under `DATASET_<SUBMISSION_ID>`.
+
+`sda-cli` also writes four checksum files to your working directory
+(`checksum_encrypted.md5`, `checksum_encrypted.sha256`,
+`checksum_unencrypted.md5` and `checksum_unencrypted.sha256`). Keep them, but
+don't upload them.
+
+::: {.callout-tip}
+## Verify
+
+List what arrived in the Inbox under your submission's folder:
+
+::: {.panel-tabset}
+## Windows
+```powershell
+sda-cli --config <configuration_file> list DATASET_<SUBMISSION_ID>
+```
+## macOS
+```bash
+./sda-cli --config <configuration_file> list DATASET_<SUBMISSION_ID>
+```
+## Linux
+```bash
+./sda-cli --config <configuration_file> list DATASET_<SUBMISSION_ID>
+```
+:::
+
+Every `path` from
+[List files in the submission](create-submission.qmd#list-files-in-the-submission)
+should be listed, with `.c4gh` added, and nothing else. For all commands and
+flags, see `sda-cli help upload`.
+:::
+
+When every data file is in the Inbox, continue to
+[Publish the submission](publish.qmd).

@@ -1,0 +1,128 @@
+---
+title: Prerequisites
+agent-summary: 'Read when installing sda-cli, curl and jq and setting up a login portal account to submit a dataset from the command line, without bp-submission-pipeline.'
+aliases:
+  - /datasets/submission/direct-upload/prerequisites.html
+  - /datasets/submission/metadata-submitter/prerequisites.html
+---
+
+<!-- Keeps prev/next inside the path (first page of Path 3); rules in custom.scss. -->
+::: {.bp-no-prev}
+:::
+
+On this path you do every step of the submission yourself, from the command
+line, without `bp-submission-pipeline` or a curation UI:
+
+1. [Prepare](prepare-metadata.qmd) and [validate](validate-metadata.qmd) the
+   metadata XML files and the data files.
+2. [Test the submission](test-submission.qmd) on staging with a small dataset.
+3. [Create the submission](create-submission.qmd) from the XML files through
+   the [SD Submit API](https://github.com/CSCfi/metadata-submitter).
+4. [Upload the data files](upload.qmd) to your Inbox with `sda-cli`.
+5. [Publish the submission](publish.qmd).
+
+::: {.callout-note}
+This path assumes a more technical, command-line-comfortable reader than
+[Path 1: bp-submission-pipeline](../bp-submission-pipeline/prerequisites.qmd).
+If you'd rather run an automated, guided flow, use that path instead.
+:::
+
+## Tools
+
+Use **at least** the minimum version listed. Older versions are missing
+commands this guide relies on.
+
+| Tool | Minimum version | Purpose |
+|------|-----------------|---------|
+| [`sda-cli`](https://github.com/NBISweden/sda-cli/releases/tag/v0.3.1) | v0.3.1 | Encrypt the data files and upload them to your Inbox |
+| [`curl`](https://curl.se) | Any | Send requests to the SD Submit API |
+| [`jq`](https://jqlang.org) | Any | Read the JSON responses, and pick out the submission ID when creating the submission |
+
+You install `xmllint` on [Validate metadata](validate-metadata.qmd). To
+generate the metadata XML you can use `bigpicture-metadata-interface`, but you
+don't have to: see [Prepare metadata](prepare-metadata.qmd#generate).
+
+::: {.callout-note}
+Uploads go through `sda-cli`, which speaks S3 to the BigPicture inbox itself.
+You do **not** need to install `s3cmd` to upload. The `s3cmd-inbox.conf` file you
+download from the portal is just the credentials file `sda-cli` reads, not a sign
+that the `s3cmd` tool is required. You only need `s3cmd` to
+[delete files from your inbox](../faq.qmd#remove-upload) before ingestion.
+:::
+
+## sda-cli
+
+Download the release that matches your operating system from the
+[`sda-cli` releases page](https://github.com/NBISweden/sda-cli/releases/latest),
+then extract the binary. The executable ends up in the same directory as the
+downloaded archive.
+
+::: {.panel-tabset}
+## Windows
+
+Download the `..._Windows_x86_64.zip` asset, then extract it:
+
+```powershell
+Expand-Archive sda-cli_vX_Windows_x86_64.zip -DestinationPath .
+```
+
+## macOS
+
+Download the `..._Darwin_x86_64.tar.gz` asset, then extract it:
+
+```bash
+tar -xvzf sda-cli_vX_Darwin_x86_64.tar.gz
+```
+
+## Linux
+
+Download the `..._Linux_x86_64.tar.gz` asset, then extract it:
+
+```bash
+tar -xvzf sda-cli_vX_Linux_x86_64.tar.gz
+```
+:::
+
+::: {.callout-tip}
+## Verify
+
+Run the binary's built-in help to confirm it executes:
+
+::: {.panel-tabset}
+## Windows
+```powershell
+sda-cli help
+```
+## macOS
+```bash
+./sda-cli help
+```
+## Linux
+```bash
+./sda-cli help
+```
+:::
+
+You should see the usage text listing the `upload` command. Check that you
+downloaded **v0.3.1 or later** from the releases page.
+:::
+
+::: {.callout-note}
+Full `sda-cli` user documentation lives in its
+[GitHub repository](https://github.com/NBISweden/sda-cli). This guide includes
+everything needed to encrypt and upload to BigPicture.
+:::
+
+## Login portal account
+
+You get the access token for the SD Submit API and the credentials for the
+Inbox from the [BigPicture login portal](https://login.bp.nbis.se/). You log in
+there with your [LS AAI](../../../services/lsaai.qmd) account, set up as
+described in [Before you start](../index.qmd#before-you-start). Logging in
+requires multi-factor authentication (MFA). If your home organization doesn't
+already provide MFA,
+[set it up in LS AAI](https://docs.google.com/document/d/1l_RLIeVmZZNccU0fwDuSSHaSMVlnMA4XddyZULw7zN4/edit#heading=h.b3p1rl8mrgjf).
+Uploading to production also requires a signed Terms of Use.
+
+Once `sda-cli`, `curl` and `jq` are installed, continue to
+[Prepare metadata](prepare-metadata.qmd).

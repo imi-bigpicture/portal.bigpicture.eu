@@ -1,14 +1,22 @@
 ---
 title: Submission manual (clinical)
-agent-summary: 'Read first: the four submission paths and how to choose one, the GitHub access you need before you start, and the metadata version the manual describes.'
+agent-summary: 'Read first: the three submission paths and how to choose one, the GitHub access you need before you start, and the metadata version a submission must follow.'
 ---
 
-This manual describes four ways to submit a dataset to BigPicture. Each ends
+This manual describes three ways to submit a dataset to BigPicture. Each ends
 with a validated dataset uploaded to the BigPicture archive.
 
-The manual describes metadata v3 (`3.0.0`). For what changed since v2, see the
+Your dataset's metadata must follow version 3.0.0 of the
+[BigPicture metadata standard](../../services/metadata-standard.qmd). Every
+path in this manual expects metadata in that version.
+
+::: {.callout-note}
+## Submitted under v2 before?
+
+For what changed since v2, see the
 [MetaFleX changelog](https://github.com/imi-bigpicture/bigpicture-metaflex/blob/v3.0.0/CHANGELOG.md)
 and the [bigpicture-metadata-interface upgrade notes](https://github.com/imi-bigpicture/bigpicture-metadata-interface/blob/v3.0.0/UPGRADING.md).
+:::
 
 ## Before you start
 
@@ -20,8 +28,9 @@ Arrange these before you start. Request access and configuration via the
 
 ### GitHub access {#access}
 
-Paths 1, 2 and 4 (see below) use private BigPicture GitHub repositories, and Path 1 also
-pulls private container images. Your GitHub account must have access to [imi-bigpicture](https://github.com/imi-bigpicture).
+Paths 1 and 2 (see below) use private BigPicture GitHub repositories, and Path 1 also
+pulls private container images. Path 3 needs them only if you generate the
+metadata with `bigpicture-metadata-interface`. Your GitHub account must have access to [imi-bigpicture](https://github.com/imi-bigpicture).
 Email the [servicedesk](mailto:{{< var email.helpdesk >}}) your GitHub
 username and ask to be added to the `imi-bigpicture` organisation.
 
@@ -52,12 +61,11 @@ they'll send you the organisation and workflow IDs to use.
 |------|-----------------|
 | [**1. bp-submission-pipeline**](bp-submission-pipeline/prerequisites.qmd) | You want a guided set-up: the pipeline installs and connects the components for you. |
 | [**2. Direct components**](direct-components/index.qmd) | You already run the components yourself and want to connect them your own way. |
-| [**3. Metadata submission**](metadata-submitter/prerequisites.qmd) | You have the metadata XML files ready and want to submit them yourself through the SD Submit API. |
-| [**4. Direct data upload (sda-cli)**](direct-upload/prerequisites.qmd) | Submit your data files directly to the Inbox. You're comfortable on the command line and don't need a curation UI. |
+| [**3. Command-line submission**](command-line/prerequisites.qmd) | You have, or can generate, the metadata XML files, and want to do each step yourself on the command line: create the submission through the SD Submit API, upload the data files with `sda-cli`, and publish. |
 
 Paths 1 and 2 include the curation UI ([Slidetap](../../services/slidetap.qmd)),
 a browser interface for reviewing and correcting metadata before submission.
-Path 3 makes use of Path 4 for the data upload and encryption steps.
+Path 3 has no curation UI.
 
 ## Terminology
 

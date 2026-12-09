@@ -50,7 +50,7 @@ attribute empty and makes the item [invalid](#invalid-item).
 The [Slidetap](../../services/slidetap.qmd) web interface where you review and fix your metadata before
 submission — mapping values, catching [invalid items](#invalid-item), and
 correcting them in the browser. The bp-submission-pipeline path and the Direct
-components path both run it; only the Direct upload (sda-cli) path skips it.
+components path both run it; only the Command-line submission path skips it.
 </details>
 
 <details id="dataset">
@@ -81,8 +81,8 @@ submission's time is spent here.
 
 The tools that encrypt the [bundle](#bundle) and send it to BigPicture's inbox.
 `crypt4gh` is the encryption format (encrypted files end in `.c4gh`);
-`bp-submitter` (used by the pipeline's `make upload`) and `sda-cli` (the manual
-Direct upload path) are two alternative uploaders for the same job.
+`bp-submitter` (used by the pipeline's `make upload`) and `sda-cli` (the
+Command-line submission path) are two alternative uploaders for the same job.
 
 → [**Upload to BigPicture**](bp-submission-pipeline/upload.qmd).
 </details>
@@ -158,8 +158,8 @@ validation. This manual targets MetaFlex v3: the dataset's metadata standard
 in the UI is `3.0.0`.
 
 → [**Validate the bundle**](bp-submission-pipeline/validate.qmd), and
-[**Validate metadata**](direct-upload/validate-metadata.qmd) on the Direct upload
-path. See also the [Metadata standard](../../services/metadata-standard.qmd)
+[**Validate metadata**](command-line/validate-metadata.qmd) on the Command-line
+submission path. See also the [Metadata standard](../../services/metadata-standard.qmd)
 service.
 </details>
 
