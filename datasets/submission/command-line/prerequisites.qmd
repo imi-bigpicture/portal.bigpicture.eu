@@ -1,5 +1,5 @@
 ---
-title: Prerequisites
+title: "Command-line submission: prerequisites"
 agent-summary: 'Read when installing sda-cli, curl and jq and setting up a login portal account to submit a dataset from the command line, without bp-submission-pipeline.'
 aliases:
   - /datasets/submission/direct-upload/prerequisites.html
