@@ -2,26 +2,124 @@
 title: Explore services
 ---
 
-BigPicture is built from a set of services. Pick what you want to do to see the services involved.
+<!-- One list, filtered by purpose via #exploration | #access | #contributing
+     (_includes/services-filter.html). Each row's purpose="..." sets its purposes. -->
 
-::: {.bp-tiles}
+BigPicture is built from a set of services. Filter by what you want to do, or open any service for its details.
 
-::: {.bp-tile}
-[]{.bi .bi-binoculars .bp-tile-icon aria-hidden="true"}
+[In production]{.bp-status .bp-status-prod} means BigPicture actively supports the service; [In development]{.bp-status .bp-status-dev} means it is not actively supported.
 
-[Data exploration services](data-exploration.qmd){.stretched-link .bp-tile-title}
+```{=html}
+<div class="bp-purpose-filter" role="group" aria-label="Filter by purpose">
+<a href="#all" data-purpose="all">Services</a>
+<a href="#exploration" data-purpose="exploration">Data exploration</a>
+<a href="#access" data-purpose="access">Data access</a>
+<a href="#contributing" data-purpose="contributing">Data contributing</a>
+</div>
+```
+
+::: {.bp-purpose-intro purpose="exploration"}
+You can look around BigPicture without an account. These services show what is in the archive, how much of it there is, and how it is described.
 :::
 
-::: {.bp-tile}
-[]{.bi .bi-key .bp-tile-icon aria-hidden="true"}
-
-[Data access services](data-access.qmd){.stretched-link .bp-tile-title}
+::: {.bp-purpose-intro purpose="access"}
+Getting data takes a login, permission for a dataset, and knowing what you are asking for. These services handle each part.
 :::
 
-::: {.bp-tile}
-[]{.bi .bi-upload .bp-tile-icon aria-hidden="true"}
-
-[Data contributing services](data-contributing.qmd){.stretched-link .bp-tile-title}
+::: {.bp-purpose-intro purpose="contributing"}
+Sharing data means logging in, describing your slides in the agreed standard, and moving them securely into the archive. These services do that.
 :::
 
+::: {.bp-service-rows}
+::: {purpose="contributing"}
+[Data transporter](data-transporter.qmd){.stretched-link}
+
+[In production]{.bp-status .bp-status-prod}
+
+Prepare and upload non-clinical data
+:::
+::: {purpose="access"}
+[Discovery](discovery.qmd){.stretched-link}
+
+[In development]{.bp-status .bp-status-dev}
+
+Search datasets by their metadata
+:::
+::: {purpose="exploration"}
+[Grafana](grafana.qmd){.stretched-link}
+
+[In development]{.bp-status .bp-status-dev}
+
+Live dashboard of incoming data
+:::
+::: {purpose="exploration access"}
+[Landing pages](landing-pages.qmd){.stretched-link}
+
+[In development]{.bp-status .bp-status-dev}
+
+A public page per dataset
+:::
+::: {purpose="access contributing"}
+[LS AAI](lsaai.qmd){.stretched-link}
+
+[In production]{.bp-status .bp-status-prod}
+
+Your login for every service
+:::
+::: {purpose="exploration access contributing"}
+[Metadata standard](metadata-standard.qmd){.stretched-link}
+
+[In development]{.bp-status .bp-status-dev}
+
+How every dataset is described
+:::
+::: {purpose="exploration contributing"}
+[Metadata standard browser](metadata-browser.qmd){.stretched-link}
+
+[In development]{.bp-status .bp-status-dev}
+
+Browse the standard, build schemas
+:::
+::: {purpose="exploration"}
+[Metrics](metrics.qmd){.stretched-link}
+
+[In development]{.bp-status .bp-status-dev}
+
+Figures on what the archive holds
+:::
+::: {purpose="access contributing"}
+[Perun](perun.qmd){.stretched-link}
+
+[In production]{.bp-status .bp-status-prod}
+
+Links your login to your organisation
+:::
+::: {purpose="access"}
+[REMS](rems.qmd){.stretched-link}
+
+[In production]{.bp-status .bp-status-prod}
+
+Apply for access to a dataset
+:::
+::: {purpose="access contributing"}
+[Repository](repository.qmd){.stretched-link}
+
+[In production]{.bp-status .bp-status-prod}
+
+Stores the data; upload and download
+:::
+::: {purpose="exploration access contributing"}
+[Service Desk](service-desk.qmd){.stretched-link}
+
+[In production]{.bp-status .bp-status-prod}
+
+Help with any service
+:::
+::: {purpose="contributing"}
+[SlideTap](slidetap.qmd){.stretched-link}
+
+[In production]{.bp-status .bp-status-prod}
+
+Prepare and upload clinical data
+:::
 :::

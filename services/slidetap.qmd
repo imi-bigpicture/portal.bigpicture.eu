@@ -1,9 +1,41 @@
 ---
-title: Slidetap
+title: SlideTap
 ---
 
-Slidetap is the curation tool for reviewing, correcting, DICOMizing and anonymizing datasets before submission. Use it for clinical uploads: see the [Submission manual (clinical)](../datasets/submission/index.qmd).
+::: {.bp-facts}
+Status
+: [In production]{.bp-status .bp-status-prod}
 
-## Used for
+What it is
+: The toolkit for preparing clinical pathology data and uploading it to BigPicture. It helps you curate metadata, pseudonymise slides and metadata, check them against the [metadata standard](metadata-standard.qmd), and upload. "SlideTap" names both the curation app and the set of components that bp-submission-pipeline installs together.
 
-- [Data contributing services](data-contributing.qmd)
+Who it's for
+: Hospitals and research organisations contributing clinical data, and the technical staff who support them.
+
+Before you start
+: - You are onboarded as a BigPicture data contributor.
+  - You have an [LS AAI](lsaai.qmd) login, for your upload credentials.
+  - Installation currently needs help from the support team.
+
+How to get access
+: Each contributing site runs its own copy. Install it with bp-submission-pipeline (recommended): follow the [Submission manual (clinical)](../datasets/submission/index.qmd). Advanced users can install the [components separately](../datasets/submission/direct-components/index.qmd).
+
+Guides
+: - [Submission manual (clinical)](../datasets/submission/index.qmd)
+  - READMEs of the component repositories
+
+Terms and privacy
+: [Only the general BigPicture terms]{.bp-none}
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+Estimated response time
+: Best effort
+
+Related services
+: [LS AAI](lsaai.qmd), [Metadata standard](metadata-standard.qmd), [Metadata standard browser](metadata-browser.qmd), [Repository](repository.qmd), [Data transporter](data-transporter.qmd) (the non-clinical equivalent)
+
+Source code
+: [slidetap](https://github.com/imi-bigpicture/slidetap). bp-submission-pipeline and some other components are private to the consortium.
+:::

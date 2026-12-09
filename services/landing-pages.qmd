@@ -2,11 +2,38 @@
 title: Landing pages
 ---
 
-Every dataset has a public landing page that describes it, with sample images. No account is needed.
+::: {.bp-facts}
+Status
+: [In development]{.bp-status .bp-status-dev}
 
-[Browse the dataset landing pages](https://datasets.bigpicture.eu)
+What it is
+: A public web page for each dataset, made from the metadata submitted with it. It describes the dataset, shows its accession ID and DOI where there is one, and links to [REMS](rems.qmd) to apply for access. No login is needed.
 
-## Used for
+Who it's for
+: Anyone who wants to know what a dataset contains.
 
-- [Data exploration services](data-exploration.qmd)
-- [Data access services](data-access.qmd)
+Before you start
+: [Nothing needed]{.bp-none}
+
+How to get access
+: [Browse the dataset landing pages](https://datasets.bigpicture.eu)
+
+Guides
+: - [Browse the landing pages](../datasets/find/finding-a-dataset.qmd#browse-the-landing-pages)
+  - [Add a landing page](../datasets/submission/add-landing-page.qmd), for data contributors
+
+Terms and privacy
+: [Only the general BigPicture terms]{.bp-none}
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+Estimated response time
+: Best effort
+
+Related services
+: [Discovery](discovery.qmd), [REMS](rems.qmd), [Repository](repository.qmd)
+
+Source code
+: [Not documented yet]{.bp-none}
+:::

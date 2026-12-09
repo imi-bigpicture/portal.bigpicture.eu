@@ -1,0 +1,40 @@
+---
+title: Metadata standard browser
+---
+
+::: {.bp-facts}
+Status
+: [In development]{.bp-status .bp-status-dev}
+
+What it is
+: A website for exploring the [metadata standard](metadata-standard.qmd): its parts, how they relate, and their attributes. You can also download a custom machine-readable schema built on MetaFleX, for example as a model for [SlideTap](slidetap.qmd).
+
+  [Currently hosted as *bpmetrics*.]{.text-muted}
+
+Who it's for
+: Data contributors and data users who work with the metadata on a technical level.
+
+Before you start
+: [Nothing needed: the website is public]{.bp-none}
+
+How to get access
+: [Open the Metadata standard browser](https://bpmetrics-config.tools.balsever.se/)
+
+Guides
+: [None: the website explains itself]{.bp-none}
+
+Terms and privacy
+: [Only the general BigPicture terms]{.bp-none}
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+Estimated response time
+: Best effort
+
+Related services
+: [Metadata standard](metadata-standard.qmd), [SlideTap](slidetap.qmd)
+
+Source code
+: [Source code on GitHub](https://github.com/imi-bigpicture/bpmetrics)
+:::

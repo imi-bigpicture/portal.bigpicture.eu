@@ -1,0 +1,41 @@
+---
+title: Repository
+---
+
+::: {.bp-facts}
+Status
+: [In production]{.bp-status .bp-status-prod}
+
+What it is
+: The BigPicture data repository, where slides and their metadata are stored. It receives submissions, keeps the data secure, and gives approved users their downloads. It is built on the Sensitive Data Archive (SDA).
+
+Who it's for
+: Data contributors, who submit and store data, and data users, who download what they are approved for.
+
+Before you start
+: - An [LS AAI](lsaai.qmd) login with [Perun](perun.qmd) membership.
+  - To contribute: be a consortium member or have a contributing-partner (SCTP) agreement.
+  - To download: an approved application in [REMS](rems.qmd).
+
+How to get access
+: Get your upload or download credentials at [login.bp.nbis.se](https://login.bp.nbis.se/). Then follow the [Submission manual](../datasets/submission/index.qmd) or the [Download guide](../datasets/download/downloading-data.qmd).
+
+Guides
+: - [Submission manual (clinical)](../datasets/submission/index.qmd)
+  - [Download guide](../datasets/download/downloading-data.qmd)
+
+Terms and privacy
+: Data Submission Guideline and Data Sharing Agreement [(SharePoint, members)]{.text-muted} · [BigPicture privacy notice](https://bigpicture.eu/bigpicture-privacy-notice)
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+Estimated response time
+: Best effort
+
+Related services
+: [REMS](rems.qmd), [Discovery](discovery.qmd), [Landing pages](landing-pages.qmd), [Grafana](grafana.qmd), [LS AAI](lsaai.qmd), [Perun](perun.qmd)
+
+Source code
+: [neic-sda](https://github.com/neicnordic/neic-sda), [sda-cli](https://github.com/NBISweden/sda-cli)
+:::

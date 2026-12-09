@@ -2,10 +2,37 @@
 title: Grafana
 ---
 
-A live dashboard of data coming into the archive: datasets uploaded and ingested, the archive's growth over time, and a table of every ingested dataset.
+::: {.bp-facts}
+Status
+: [In development]{.bp-status .bp-status-dev}
 
-[Open the Archive status dashboard](https://grafana.bp.nbis.se/public-dashboards/c465fe145d7844b59d7eea87be8e199d#/){target="_blank"}
+What it is
+: A live dashboard of data coming into the archive: datasets uploaded and ingested, the archive's growth over time, and a table of every ingested dataset.
 
-## Used for
+Who it's for
+: Anyone, and data contributors checking that their upload arrived.
 
-- [Data exploration services](data-exploration.qmd)
+Before you start
+: [Nothing needed]{.bp-none}
+
+How to get access
+: [Open the Archive status dashboard](https://grafana.bp.nbis.se/public-dashboards/c465fe145d7844b59d7eea87be8e199d#/){target="_blank"}
+
+Guides
+: [None needed]{.bp-none}
+
+Terms and privacy
+: [Only the general BigPicture terms]{.bp-none}
+
+Support
+: [{{< var email.helpdesk >}}](mailto:{{< var email.helpdesk >}}){.bp-mail}
+
+Estimated response time
+: Best effort
+
+Related services
+: [Metrics](metrics.qmd), [Repository](repository.qmd)
+
+Source code
+: [Not documented yet]{.bp-none}
+:::
