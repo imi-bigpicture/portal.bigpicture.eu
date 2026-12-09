@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Hospitals and research organisations contributing clinical data, and the technical staff who support them.
 
-Provided by
-: Sectra
-
 Before you start
 : - You are onboarded as a BigPicture data contributor.
   - You have an [LS AAI](lsaai.qmd) login, for your upload credentials.

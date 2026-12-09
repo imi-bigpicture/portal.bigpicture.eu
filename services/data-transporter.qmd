@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Non-clinical data contributors, through the non-clinical node.
 
-Provided by
-: Deciphex
-
 Before you start
 : You are onboarded as a BigPicture data contributor.
 

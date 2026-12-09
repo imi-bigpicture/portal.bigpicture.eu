@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Anyone interested in the size and content of BigPicture.
 
-Provided by
-: Linköping University
-
 Before you start
 : [Nothing needed]{.bp-none}
 

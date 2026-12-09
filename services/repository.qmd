@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Data contributors, who submit and store data, and data users, who download what they are approved for.
 
-Provided by
-: NBIS
-
 Before you start
 : - An [LS AAI](lsaai.qmd) login with [Perun](perun.qmd) membership.
   - To contribute: be a consortium member or have a contributing-partner (SCTP) agreement.

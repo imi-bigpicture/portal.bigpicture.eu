@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Everyone: data contributors, data users, partners and anyone interested in BigPicture.
 
-Provided by
-: BigPicture
-
 Before you start
 : Say which service your question is about, what you tried, and any error message you saw.
 

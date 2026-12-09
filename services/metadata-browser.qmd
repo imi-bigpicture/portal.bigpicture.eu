@@ -14,9 +14,6 @@ What it is
 Who it's for
 : Data contributors and data users who work with the metadata on a technical level.
 
-Provided by
-: Radboudumc
-
 Before you start
 : [Nothing needed: the website is public]{.bp-none}
 

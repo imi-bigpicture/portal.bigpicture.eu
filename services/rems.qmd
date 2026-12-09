@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Researchers applying for data, and DAC members reviewing applications.
 
-Provided by
-: CSC
-
 Before you start
 : An [LS AAI](lsaai.qmd) login, with membership of your organisation's [Perun](perun.qmd) group.
 

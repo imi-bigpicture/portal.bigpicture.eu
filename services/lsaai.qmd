@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Data contributors, data users, and administrators and support staff.
 
-Provided by
-: Life Science RI, set up by CSC
-
 Before you start
 : An account at your institution, a research organisation or a commercial provider.
 

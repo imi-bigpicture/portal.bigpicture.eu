@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Data contributors preparing submissions, and data users reading the metadata they downloaded.
 
-Provided by
-: BigPicture metadata task force
-
 Before you start
 : [Nothing needed: the schemas are public]{.bp-none}
 

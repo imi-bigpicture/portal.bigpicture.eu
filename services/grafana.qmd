@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Anyone, and data contributors checking that their upload arrived.
 
-Provided by
-: NBIS
-
 Before you start
 : [Nothing needed]{.bp-none}
 

@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Everyone who uses BigPicture's services. Each organisation's Perun managers add and remove their own members.
 
-Provided by
-: Life Science RI, set up by CSC
-
 Before you start
 : An [LS AAI](lsaai.qmd) login.
 

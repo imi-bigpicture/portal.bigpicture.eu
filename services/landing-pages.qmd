@@ -12,9 +12,6 @@ What it is
 Who it's for
 : Anyone who wants to know what a dataset contains.
 
-Provided by
-: NBIS
-
 Before you start
 : [Nothing needed]{.bp-none}
 
