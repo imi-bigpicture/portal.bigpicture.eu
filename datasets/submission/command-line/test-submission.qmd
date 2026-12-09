@@ -1,0 +1,47 @@
+---
+title: Test submission (staging)
+agent-summary: 'Read before the real submission: how to run the whole submission on staging with a small test dataset first.'
+aliases:
+  - /datasets/submission/direct-upload/test-upload.html
+---
+
+Before the real submission, run the whole submission once on the **staging**
+environment with a small test dataset, so you don't have to re-upload terabytes
+if something is wrong.
+
+## Do it
+
+1. Pick **two images** and prepare their XML and data files per
+   [Prepare metadata](prepare-metadata.qmd). Validate the XML files per
+   [Validate metadata](validate-metadata.qmd).
+2. Use staging, not production, for everything on the next three pages:
+   - Log in at the [staging login portal](https://login.staging.bp.nbis.se/)
+     for the access token and for `s3cmd-inbox.conf`. This needs the
+     [LS AAI test-environment registration](../../lsaai-account.qmd#test-environment).
+   - Set `API_URL` to `https://metadata.staging.bp.nbis.se`, as shown in
+     [Get an access token](create-submission.qmd#get-an-access-token).
+3. Work through [Create the submission](create-submission.qmd),
+   [Upload the data files](upload.qmd) and
+   [Publish the submission](publish.qmd) with the test dataset.
+
+When the test submission is published, go through the same three pages again
+on production, with your full dataset.
+
+{{< include /datasets/submission/_staging-warning.qmd >}}
+
+::: {.callout-tip}
+## Verify
+
+Publishing the test submission returns its submission ID, with no missing or
+unexpected files. Only then submit the full dataset to production.
+:::
+
+## If something goes wrong
+
+- **Authentication or credential errors**: check that the access token and
+  `s3cmd-inbox.conf` both come from the
+  [staging login portal](https://login.staging.bp.nbis.se/), and that
+  `API_URL` points at staging.
+- **Publishing lists missing or unexpected files**: compare what you uploaded
+  with [List files in the submission](create-submission.qmd#list-files-in-the-submission),
+  then see [If publishing fails](publish.qmd#if-publishing-fails).

@@ -1,0 +1,134 @@
+---
+title: Prepare metadata
+agent-summary: 'Read when preparing the metadata XML files and laying out the data files for a command-line submission.'
+aliases:
+  - /datasets/submission/direct-upload/prepare-data.html
+---
+
+Before you create the submission, you need the metadata XML files that describe
+your dataset, and the data files laid out at the paths those XML files name.
+
+## The metadata XML files
+
+Your metadata must follow version 3.0.0 of the
+[BigPicture metadata standard](../../../services/metadata-standard.qmd). The
+SD Submit API reads the version from the `METADATA_STANDARD` element of
+`dataset.xml`, and all XML files in one submission must follow the XML schemas
+of that version.
+
+You send the XML files to the API on [Create the submission](create-submission.qmd).
+You don't upload them to the Inbox: publishing writes them there for you. The
+API recognises each file by its **file name**, so name the files exactly as
+below. Each file may be given only once.
+
+| File | Contains | Required |
+|------|----------|----------|
+| `dataset.xml` | Dataset | Yes |
+| `policy.xml` | Policy | Yes |
+| `image.xml` | Images | Yes |
+| `sample.xml` | Biological beings, cases (if present), specimens, blocks and slides | Yes |
+| `staining.xml` | Stainings | Yes |
+| `observation.xml` | Observations | Yes |
+| `observer.xml` | Observers | Optional |
+| `annotation.xml` | Annotations | Only with annotations |
+| `annotator.xml` | Annotators | Optional |
+| `annotation_task.xml` | Annotation tasks | Only with annotations |
+| `ontology.xml` | Ontologies | Only with annotations |
+| `landing_page.xml` | Landing page | Only for a clinical policy (see below) |
+| `rems.xml` | REMS configuration | Yes |
+| `organisation.xml` | Organisation | Yes |
+| `datacite.xml` | DataCite 4.5 XML | Optional; only to request a DOI |
+
+- `landing_page.xml` is required if the dataset's policy is clinical, and must
+  not be included for non-clinical datasets (see `type_of_dataset` in
+  `policy.xml`).
+- `image.xml` must include the full path of each DICOM image plus the
+  SHA256 checksum of the **unencrypted** file. The checksum of the encrypted
+  file is optional:
+
+  ```xml
+  <FILES>
+      <FILE filename="IMAGES/IMAGE_{alias}/*.dcm"
+            checksum_method="SHA256"
+            checksum="<encrypted_checksum>"
+            unencrypted_checksum="<unencrypted_checksum>"
+            filetype="dcm"/>
+  </FILES>
+  ```
+
+For a working example of every file, see the metadata standard 3.0 test files
+in [CSCfi/metadata-submitter](https://github.com/CSCfi/metadata-submitter/tree/4e2f3757f28414eb945e968559d87e21f11d06d6/tests/test_files/xml/bigpicture/3.0).
+
+### Generate the XML (optional) {#generate}
+
+You can write or export the XML files any way you like. One option is
+[`bigpicture-metadata-interface`](https://github.com/imi-bigpicture/bigpicture-metadata-interface/releases/tag/v3.0.0)
+v3.0.0 or later, which generates and manages the dataset metadata XML. It is a
+**private** repository, so you need [GitHub access](../index.qmd#access).
+Install it following the instructions in the repository's own README.
+
+## The data files
+
+Lay out the data files in a local folder, at the paths given by their
+`filename` attributes in the XML files. You upload these folders on
+[Upload the data files](upload.qmd), and publishing checks that every file the
+XML files name is there.
+
+```
+<your data folder>
+|--- IMAGES
+|    |--- IMAGE_{alias}
+|    |    |--- *.dcm            (DICOM files of an Image)
+|    |--- IMAGE_{alias}
+|    |    |--- *.dcm
+|--- ANNOTATIONS
+|    |--- *.geojson
+|--- ANNOTATION_TASKS
+|    |--- *.pdf, *.txt or *.md
+|--- ONTOLOGIES
+|    |--- *.json
+|--- LANDING_PAGE
+|    |--- THUMBNAILS            (optional)
+|    |    |--- *.jpg
+```
+
+- Each image folder is named **`IMAGE_{alias}`**, after the alias you give the
+  image in `image.xml`.
+- If the dataset has no annotations, the `ANNOTATIONS`, `ANNOTATION_TASKS`
+  and `ONTOLOGIES` folders and their XML files can be omitted.
+- Annotation, task and ontology files go directly in their folder, not in
+  sub-folders.
+- Keep the files unencrypted here. `sda-cli` encrypts them while it uploads.
+
+::: {.callout-warning}
+Thumbnails in the `LANDING_PAGE` folder are not ingested into the archive, but
+they **are copied to a public bucket, decrypted, and so become visible to the
+entire world**.
+:::
+
+::: {.callout-tip}
+## Verify
+
+From inside your data folder, list the top-level layout and confirm the
+expected subfolders are present:
+
+::: {.panel-tabset}
+## Windows
+```powershell
+Get-ChildItem -Directory
+```
+## macOS
+```bash
+ls -d */
+```
+## Linux
+```bash
+ls -d */
+```
+:::
+
+You should see `IMAGES`, plus `ANNOTATIONS`, `ANNOTATION_TASKS`, `ONTOLOGIES`
+and `LANDING_PAGE` if your dataset uses them.
+:::
+
+With the files in place, continue to [Validate metadata](validate-metadata.qmd).

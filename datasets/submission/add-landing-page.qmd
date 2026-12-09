@@ -105,8 +105,8 @@ Then validate the bundle — `make validate-upload DATASET=<dataset_dir>`
 (if using bp-submission-pipeline, [Validate the bundle](bp-submission-pipeline/validate.qmd)) — and check that its
 `landing_page.xml absent (optional; see #69)` warning is gone. A `FAIL` naming
 the thumbnails as unreferenced means `dataset.xml` has no `LANDING_PAGE_REF`
-(see the warning at the top). For a direct upload, see
-[Validate metadata](direct-upload/validate-metadata.qmd).
+(see the warning at the top). On the command-line path, see
+[Validate metadata](command-line/validate-metadata.qmd).
 
 ::: {.callout-warning}
 ## Thumbnails must be `.jpg` or `.png`

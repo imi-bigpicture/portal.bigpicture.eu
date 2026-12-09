@@ -1,13 +1,16 @@
 ---
 title: Validate metadata
-agent-summary: 'Read when checking metadata XML against the BigPicture schemas with xmllint before uploading.'
+agent-summary: 'Read when checking metadata XML against the BigPicture schemas with xmllint before creating the submission.'
+aliases:
+  - /datasets/submission/direct-upload/validate-metadata.html
 ---
 
 You can check whether your metadata will pass BigPicture's validation **before**
-you upload, using [`xmllint`](https://gnome.pages.gitlab.gnome.org/libxml2/xmllint.html)
+you create the submission, using [`xmllint`](https://gnome.pages.gitlab.gnome.org/libxml2/xmllint.html)
 and the official [BigPicture metadata schemas (metaflex)](https://github.com/imi-bigpicture/bigpicture-metaflex).
-This applies to the XML files in the `METADATA`, `LANDING_PAGE`, and `PRIVATE`
-folders.
+This applies to every metadata XML file from
+[Prepare metadata](prepare-metadata.qmd). The SD Submit API also validates
+the files when you create the submission, but errors are quicker to fix here.
 
 ## Install xmllint
 
@@ -89,7 +92,7 @@ xmllint --noout --schema xsd-files/BP.<filename>.xsd <filename>.xml
 For example, to check `dataset.xml`:
 
 ```bash
-xmllint --noout --schema xsd-files/BP.dataset.xsd METADATA/dataset.xml
+xmllint --noout --schema xsd-files/BP.dataset.xsd dataset.xml
 ```
 
 ::: {.callout-tip}
@@ -98,11 +101,11 @@ xmllint --noout --schema xsd-files/BP.dataset.xsd METADATA/dataset.xml
 A file that passes prints:
 
 ```
-METADATA/dataset.xml validates
+dataset.xml validates
 ```
 
 If you see schema errors instead, fix the reported lines and re-run before
 moving on — these are the same checks BigPicture applies on its side.
 :::
 
-Once every metadata file validates, continue to [Test upload (staging)](test-upload.qmd).
+Once every metadata file validates, continue to [Test submission (staging)](test-submission.qmd).

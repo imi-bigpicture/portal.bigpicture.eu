@@ -46,7 +46,7 @@ documentation, file it against the project that owns whatever broke:
 - **Pipeline behaviour** (the `bp-submission-pipeline` stack, its Make
   targets, or one of its bundled components): open an issue on
   [imi-bigpicture/bp-submission-pipeline](https://github.com/imi-bigpicture/bp-submission-pipeline/issues).
-- **`sda-cli`** (the upload client used by the direct path, and by the pipeline
+- **`sda-cli`** (the upload client used by the command-line path, and by the pipeline
   under the hood): open an issue on
   [NBISweden/sda-cli](https://github.com/NBISweden/sda-cli/issues).
 - **This manual** (missing steps, unclear instructions, broken links): open an

@@ -154,5 +154,5 @@ with orphan files — the submitter will reject it.
   named file and the specific schema error for the attribute or element that
   is out of place. To pinpoint the offending element by hand, validate the
   single file with `xmllint` against the metaflex XSDs — see
-  [Validate metadata](../direct-upload/validate-metadata.qmd) in the Direct upload
-  section.
+  [Validate metadata](../command-line/validate-metadata.qmd) on the
+  command-line path.
