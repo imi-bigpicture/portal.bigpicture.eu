@@ -20,7 +20,7 @@ an automated, guided flow, use that manual instead.
 :::
 ::: {.callout-warning}
 [Parts of this path](upload.qmd#notify-us) will be **deprecated** and no longer supported after **February 2027**.
-Instead use the [metadata submitter path](../metadata-submitter/prerequisites.qmd) for uploading the metadata and publishing the data.
+The [metadata submitter path](../metadata-submitter/prerequisites.qmd) will replace them, but it is staging only for now: use this path to submit to production.
 :::
 
 This page installs the two tools the direct path needs. Use **at least** the
