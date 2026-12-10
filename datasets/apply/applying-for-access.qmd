@@ -14,7 +14,12 @@ To register for an LS AAI account, follow [Set up your LS AAI account](../lsaai-
 
 ## Choose datasets and send the application
 
-To see what a dataset contains before you apply, [browse the datasets](https://datasets.bigpicture.eu/). Then, in REMS:
+First find the datasets you want. There are two ways, both explained in [Find a dataset](../find/finding-a-dataset.qmd):
+
+- [Browse the landing pages](https://datasets.bigpicture.eu/). No login is needed.
+- Search all datasets in [Discovery](https://discovery.bigpicture.eu/), with your LS AAI login. Its **Apply** button opens REMS.
+
+Then, in REMS:
 
 1. Choose the datasets you are interested in and add them to the cart.
 2. From the cart, apply for access.
