@@ -8,7 +8,7 @@ You **don’t** need the `bp-submission-pipeline` to submit to BigPicture. If yo
 
 > **WARNING:**
 >
-> [Parts of this path](../../../datasets/submission/direct-upload/upload.llms.md#notify-us) will be **deprecated** and no longer supported after **February 2027**. Instead use the [metadata submitter path](../../../datasets/submission/metadata-submitter/prerequisites.llms.md) for uploading the metadata and publishing the data.
+> [Parts of this path](../../../datasets/submission/direct-upload/upload.llms.md#notify-us) will be **deprecated** and no longer supported after **February 2027**. The [metadata submitter path](../../../datasets/submission/metadata-submitter/prerequisites.llms.md) will replace them, but it is staging only for now: use this path to submit to production.
 
 This page installs the two tools the direct path needs. Use **at least** the minimum version listed — older versions are missing commands this guide relies on.
 

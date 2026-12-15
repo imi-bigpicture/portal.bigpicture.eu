@@ -34,7 +34,7 @@ Email the [servicedesk](mailto:servicedesk@bigpicture.eu) to request it; they’
 |----|----|
 | [**1. bp-submission-pipeline**](../../datasets/submission/bp-submission-pipeline/prerequisites.llms.md) | You want a guided set-up: the pipeline installs and connects the components for you. |
 | [**2. Direct components**](../../datasets/submission/direct-components/index.llms.md) | You already run the components yourself and want to connect them your own way. |
-| [**3. Metadata submission**](../../datasets/submission/metadata-submitter/prerequisites.llms.md) | You have the metadata XML files ready and want to submit them yourself through the SD Submit API. |
+| [**3. Metadata submission**](../../datasets/submission/metadata-submitter/prerequisites.llms.md) | **Staging only for now.** You have the metadata XML files ready and want to test submitting them yourself through the metadata submitter. |
 | [**4. Direct data upload (sda-cli)**](../../datasets/submission/direct-upload/prerequisites.llms.md) | Submit your data files directly to the Inbox. You’re comfortable on the command line and don’t need a curation UI. |
 
 Paths 1 and 2 include the curation UI ([Slidetap](../../services/slidetap.llms.md)), a browser interface for reviewing and correcting metadata before submission. Path 3 makes use of Path 4 for the data upload and encryption steps.

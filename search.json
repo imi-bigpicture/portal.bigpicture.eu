@@ -957,7 +957,7 @@
     "href": "datasets/submission/index.html#choose-a-submission-path",
     "title": "Submission manual (clinical)",
     "section": "Choose a submission path",
-    "text": "Choose a submission path\n\n\n\nPath\nChoose this if…\n\n\n\n\n1. bp-submission-pipeline\nYou want a guided set-up: the pipeline installs and connects the components for you.\n\n\n2. Direct components\nYou already run the components yourself and want to connect them your own way.\n\n\n3. Metadata submission\nYou have the metadata XML files ready and want to submit them yourself through the SD Submit API.\n\n\n4. Direct data upload (sda-cli)\nSubmit your data files directly to the Inbox. You’re comfortable on the command line and don’t need a curation UI.\n\n\n\nPaths 1 and 2 include the curation UI (Slidetap), a browser interface for reviewing and correcting metadata before submission. Path 3 makes use of Path 4 for the data upload and encryption steps.",
+    "text": "Choose a submission path\n\n\n\nPath\nChoose this if…\n\n\n\n\n1. bp-submission-pipeline\nYou want a guided set-up: the pipeline installs and connects the components for you.\n\n\n2. Direct components\nYou already run the components yourself and want to connect them your own way.\n\n\n3. Metadata submission\nStaging only for now. You have the metadata XML files ready and want to test submitting them yourself through the metadata submitter.\n\n\n4. Direct data upload (sda-cli)\nSubmit your data files directly to the Inbox. You’re comfortable on the command line and don’t need a curation UI.\n\n\n\nPaths 1 and 2 include the curation UI (Slidetap), a browser interface for reviewing and correcting metadata before submission. Path 3 makes use of Path 4 for the data upload and encryption steps.",
     "crumbs": [
       "Submission manual (clinical)"
     ]
@@ -1130,7 +1130,7 @@
     "href": "datasets/submission/metadata-submitter/prerequisites.html#setting-up-accounts-and-tools",
     "title": "Prerequisites",
     "section": "Setting up accounts and tools",
-    "text": "Setting up accounts and tools\nIn this path you send the metadata XML files to the SD Submit API yourself, using the command line tools curl and jq. You also need an account for the BigPicture login portal.\n\n\n\nTool\nPurpose\n\n\n\n\ncurl\nSend requests to the SD Submit API\n\n\njq\nRead the JSON responses, and pick out the submission ID when creating the submission",
+    "text": "Setting up accounts and tools\nIn this path you send the metadata XML files to the metadata submitter yourself, using the command line tools curl and jq. You also need an account for the BigPicture login portal.\n\n\n\nTool\nPurpose\n\n\n\n\ncurl\nSend requests to the metadata submitter\n\n\njq\nRead the JSON responses, and pick out the submission ID when creating the submission",
     "crumbs": [
       "Path 3: Metadata submission",
       "Metadata submission: prerequisites"
@@ -1141,18 +1141,18 @@
     "href": "datasets/submission/metadata-submitter/prerequisites.html#login-portal-account",
     "title": "Prerequisites",
     "section": "Login portal account",
-    "text": "Login portal account\nYou get the access token for the API from the BigPicture login portal, which you log in to with your LS AAI account. Logging in requires multi-factor authentication (MFA). If your home organization doesn’t already provide MFA, set it up in LS AAI. Uploading to production also requires a signed Terms of Use.",
+    "text": "Login portal account\nYou get the access token for the API from the staging login portal, which you log in to with your LS AAI account. This needs the LS AAI test-environment registration. Logging in requires multi-factor authentication (MFA). If your home organization doesn’t already provide MFA, set it up in LS AAI.",
     "crumbs": [
       "Path 3: Metadata submission",
       "Metadata submission: prerequisites"
     ]
   },
   {
-    "objectID": "datasets/submission/metadata-submitter/prerequisites.html#authenticate-to-the-sd-submit-api",
-    "href": "datasets/submission/metadata-submitter/prerequisites.html#authenticate-to-the-sd-submit-api",
+    "objectID": "datasets/submission/metadata-submitter/prerequisites.html#authenticate-to-the-metadata-submitter",
+    "href": "datasets/submission/metadata-submitter/prerequisites.html#authenticate-to-the-metadata-submitter",
     "title": "Prerequisites",
-    "section": "Authenticate to the SD Submit API",
-    "text": "Authenticate to the SD Submit API\nGo to the BigPicture login portal and complete OIDC authentication.\nThen copy the access token shown “For uploading to the Inbox” and use it for all subsequent API calls in the authorization header. The same token is needed when publishing, since the API then uploads the metadata files to your Inbox on your behalf.\n# Set the JWT as env variable (access token copied above)\nexport TOKEN=\"...\"\n\n# Set the API URL as env variable\nexport API_URL=\"https://metadata-submitter.bp.nbis.se\"\n\n# To test a submission in the staging environment, use the url below:\n# export API_URL=\"https://metadata.staging.bp.nbis.se\"\n\n# If you have deployed the API locally for testing, uncomment the line below and set this as:\n# export API_URL=\"http://localhost:5431\"\n\n# Ensure the API recognizes the user based on the access token with:\ncurl --request GET \"$API_URL/v1/users\" \\\n     --header \"Authorization: Bearer $TOKEN\" | jq",
+    "section": "Authenticate to the metadata submitter",
+    "text": "Authenticate to the metadata submitter\nGo to the staging login portal and complete OIDC authentication.\nThen copy the access token shown “For uploading to the Inbox” and use it for all subsequent API calls in the authorization header. The same token is needed when publishing, since the API then uploads the metadata files to your Inbox on your behalf.\n# Set the JWT as env variable (access token copied above)\nexport TOKEN=\"...\"\n\n# Set the API URL (staging) as env variable\nexport API_URL=\"https://metadata.staging.bp.nbis.se\"\n\n# If you have deployed the API locally for testing, uncomment the line below and set this as:\n# export API_URL=\"http://localhost:5431\"\n\n# Ensure the API recognizes the user based on the access token with:\ncurl --request GET \"$API_URL/v1/users\" \\\n     --header \"Authorization: Bearer $TOKEN\" | jq",
     "crumbs": [
       "Path 3: Metadata submission",
       "Metadata submission: prerequisites"

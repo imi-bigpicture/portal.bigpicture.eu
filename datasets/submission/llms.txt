@@ -42,8 +42,8 @@ Each link is one page of the manual as Markdown, with the same content as the we
 
 ## Path 3: Metadata submission
 
-- [Metadata submission: prerequisites](https://portal.bigpicture.eu/datasets/submission/metadata-submitter/prerequisites.llms.md): Read when setting up curl, jq and a login portal account to submit metadata through the SD Submit API.
-- [Upload](https://portal.bigpicture.eu/datasets/submission/metadata-submitter/upload.llms.md): Read when creating, checking, updating and publishing a submission through the SD Submit API, and uploading its data files.
+- [Metadata submission: prerequisites](https://portal.bigpicture.eu/datasets/submission/metadata-submitter/prerequisites.llms.md): Read when setting up curl, jq and a staging login portal account to test a submission through the metadata submitter, which is staging only for now.
+- [Upload](https://portal.bigpicture.eu/datasets/submission/metadata-submitter/upload.llms.md): Read when creating, checking, updating and publishing a submission through the metadata submitter (staging only for now), and uploading its data files.
 
 ## Path 4: Direct upload (sda-cli)
 
