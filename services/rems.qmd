@@ -10,7 +10,7 @@ What it is
 : Where you apply for access to BigPicture datasets. The dataset's data access committee (DAC) reviews your application in REMS. Once it is approved, your permission is passed on automatically to the download services.
 
 Who it's for
-: Researchers applying for data, and DAC members reviewing applications.
+: Researchers in the BigPicture consortium applying for data, and DAC members reviewing applications.
 
 Before you start
 : An [LS AAI](lsaai.qmd) login, with membership of your organisation's [Perun](perun.qmd) group.
