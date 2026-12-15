@@ -4,6 +4,12 @@ You apply for access to BigPicture datasets in [REMS](https://bp-rems.sd.csc.fi/
 
 This page explains what applying involves. The data access committee (DAC) reviews every application, and you can download a dataset only after your application for it has been approved.
 
+## Who can apply
+
+For now, only researchers in the BigPicture consortium can apply. BigPicture data is not yet available to researchers outside the consortium.
+
+If you are outside the consortium and want to use a dataset, contact the [Service Desk](mailto:servicedesk@bigpicture.eu).
+
 ## Log in with LS AAI
 
 You log in to REMS with your [LS AAI](../../services/lsaai.llms.md) account. LS AAI is your BigPicture account; you also use it later to get your credentials for downloading.
