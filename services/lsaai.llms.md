@@ -19,7 +19,7 @@ How to get access
 
 Guides  
 - [LS Login registration guide](https://www.lifescience-ri.eu/ls-login-and-registration-guide/)
-- [LS AAI Registration Guide for BigPicture](?var:url.lsaai-guide) (SharePoint, members)
+- [Set up your LS AAI account](../datasets/lsaai-account.llms.md)
 
 Terms and privacy  
 [Acceptable usage policy](https://www.lifescience-ri.eu/acceptable-usage-policy-and-conditions-of-use/) · [Privacy notice](https://www.lifescience-ri.eu/ls-login-privacy-notice/)
