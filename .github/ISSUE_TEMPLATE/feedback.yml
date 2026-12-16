@@ -1,0 +1,42 @@
+# Opened from the Feedback button on every portal page (_includes/feedback.html),
+# which fills in `page` (and the title) from the URL. Field ids are part of that
+# link: rename one here and rename it there too.
+name: Give feedback on a page
+description: You couldn't find what you needed, or a page doesn't match how it works in practice.
+title: "Feedback: "
+labels: ["user feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Issues here are **public**. Don't include personal or patient data.
+        To ask a question about your own submission or access request, email
+        the servicedesk at servicedesk@bigpicture.eu instead.
+
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The portal page your feedback is about.
+      placeholder: https://portal.bigpicture.eu/...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback?
+      options:
+        - I can't find the information I need
+        - This doesn't match how it works in practice
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: What were you looking for, or what is different in practice?
+    validations:
+      required: true

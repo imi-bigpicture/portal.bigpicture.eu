@@ -198,3 +198,4 @@ format:
       - _includes/sidebar-toggle.html  # Hide/Menu button for the docked sidebar (desktop only)
       - _includes/home-choices.html    # home page: scroll to the chosen links
       - _includes/services-filter.html # services/index.qmd: filter by purpose (#access etc.)
+      - _includes/feedback.html        # Feedback button: email or GitHub issue form (#129)
