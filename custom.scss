@@ -381,6 +381,68 @@ main.content {
   .bp-sidebar-toggle { display: none; }
 }
 
+// Feedback: the button and its two links from _includes/feedback.html, fixed
+// at the bottom right of every page. The panel opens upwards.
+.bp-feedback {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1030;
+
+  > summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid $primary;
+    border-radius: 0.5rem;
+    background: $body-bg;
+    color: $primary;
+    font: 600 0.85rem/1.2 inherit;
+    list-style: none;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+
+    &::-webkit-details-marker { display: none; }
+    &:hover, &:focus-visible { background: $primary; color: $body-bg; }
+  }
+
+  &[open] > summary { background: $primary; color: $body-bg; }
+}
+
+.bp-feedback-panel {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.5rem);
+  width: min(20rem, calc(100vw - 2rem));
+  padding: 1rem;
+  border: 1px solid $border-color;
+  border-radius: 0.75rem;
+  background: $body-bg;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+
+  p { margin-bottom: 0.75rem; font-size: 0.9rem; }
+}
+
+.bp-feedback-link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.6rem;
+  border-radius: 0.5rem;
+  color: $primary;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+
+  i { font-size: 1.1rem; }
+  &:hover, &:focus-visible { background: rgba($primary, 0.08); }
+}
+
+@media print {
+  .bp-feedback { display: none; }
+}
+
 // Tiles: a grid of cards, each one link (services pages). The whole tile is the
 // click target, via Bootstrap's .stretched-link on the title.
 .bp-tiles {
