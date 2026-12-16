@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-cccbe3d8617fde3b35779c75a789573e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-fd84b37cfc31e7d586f7e3664d96c067.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -679,6 +679,63 @@ Note
 
   window.addEventListener('hashchange', filter);
   filter();
+})();
+</script>
+<!--
+  Feedback button on every page (#129): email the servicedesk, or open the
+  GitHub issue form (.github/ISSUE_TEMPLATE/feedback.yml), which labels the
+  issue "user feedback". Both are plain links, so they work without JavaScript;
+  the script below only adds the current page to them.
+  The email address repeats email.helpdesk from _variables.yml, because
+  shortcodes don't run in includes. Styles are in custom.scss, under "Feedback".
+-->
+<details class="bp-feedback">
+  <summary><i class="bi bi-chat-left-text" aria-hidden="true"></i> Feedback</summary>
+  <div class="bp-feedback-panel">
+    <p>Missing something, or is a page out of date?</p>
+    <a class="bp-feedback-link" data-feedback="github" target="_blank" rel="noopener" href="https://github.com/imi-bigpicture/portal.bigpicture.eu/issues/new?template=feedback.yml">
+      <i class="bi bi-github" aria-hidden="true"></i>
+      <span>Open an issue on GitHub</span>
+    </a>
+    <a class="bp-feedback-link" data-feedback="email" href="mailto:servicedesk@bigpicture.eu?subject=Portal%20feedback">
+      <i class="bi bi-envelope" aria-hidden="true"></i>
+      <span>Email the servicedesk</span>
+    </a>
+  </div>
+</details>
+<script>
+(function () {
+  var box = document.querySelector('.bp-feedback');
+  if (!box) return;
+  var email = box.querySelector('[data-feedback="email"]');
+  var github = box.querySelector('[data-feedback="github"]');
+  var q = encodeURIComponent;
+
+  // Filled in when the panel opens, so the URL includes the current #section.
+  function fill() {
+    var page = location.href;
+    var title = document.title;
+    email.href = 'mailto:servicedesk@bigpicture.eu'
+      + '?subject=' + q('Portal feedback: ' + title)
+      + '&body=' + q('Page: ' + page + '\r\n\r\n');
+    github.href = 'https://github.com/imi-bigpicture/portal.bigpicture.eu/issues/new'
+      + '?template=feedback.yml'
+      + '&title=' + q('Feedback: ' + title)
+      + '&page=' + q(page);
+  }
+
+  box.addEventListener('toggle', function () { if (box.open) fill(); });
+
+  // Close on Escape (focus back on the button) and on a click elsewhere.
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && box.open) {
+      box.open = false;
+      box.querySelector('summary').focus();
+    }
+  });
+  document.addEventListener('click', function (e) {
+    if (box.open && !box.contains(e.target)) box.open = false;
+  });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
