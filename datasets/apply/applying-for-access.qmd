@@ -1,5 +1,7 @@
 ---
 title: Apply in REMS
+aliases:
+  - ../index.html
 ---
 
 You apply for access to BigPicture datasets in [REMS](https://bp-rems.sd.csc.fi/).
